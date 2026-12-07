@@ -6158,5 +6158,520 @@
     "abstract": "Neural audio codecs provide promising acoustic features for speech synthesis, with representative streaming codecs like Mimi providing high-quality acoustic features for real-time Text-to-Speech (TTS) applications. However, Mimi's decoder, which employs a hybrid transformer and convolution architecture, introduces significant latency bottlenecks on edge devices due to the the compute intensive nature of deconvolution layers which are not friendly for mobile-CPUs, such as the most representative framework XNNPACK. This paper introduces T-Mimi, a novel modification of the Mimi codec decoder that replaces its convolutional components with a purely transformer-based decoder, inspired by the TS3-Codec architecture. This change dramatically reduces on-device TTS latency from 42.1ms to just 4.4ms. Furthermore, we conduct quantization aware training and derive a crucial finding: the final two transformer layers and the concluding linear layers of the decoder, which are close to the waveform, are highly sensitive to quantization and must be preserved at full precision to maintain audio quality.",
     "arxiv_url": "https://arxiv.org/abs/2601.20094v1",
     "arxiv_checked": true
+  },
+  "curriculumlearningwithcontrastivelossforlightweightspeakerverification": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "curvaturedrivensynchrosqueezingtransformafinescalebidirectionalmethodfortimefrequencyrepresentation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "ddmambadualscaleconstraineddeformableconvolutionwithmambaformedicalimagesegmentation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "ddptdistillationanddynamicprompttuningforimprovingcomplexreasoninginlargelanguagemodels": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "diversityisallyouneedselfsupervisedhypergraphlearningformitigatingpopularitybiasinconversationalrecommendersystem": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "djnormadecompositionbasedjointnormalizationframeworkfornonstationarytimeseriesforecasting": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dkfmaamultiagentframeworkfordualsourceknowledgefusioninitinfrastructureoperationsandmaintenance": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dlcrrdifferentiallearningandcausalrepresentationrestorationmodelforeventcausalityidentification": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dlmdcamethodforcontrollabletextgeneration": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dloraaduallowrankadaptationframeworkforcostefficientpersonalizedfederatedlearning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dmmjaadynamicmultimodalfusionandmultiscalemodelingframeworkwithjumpawarenessforindustrialequipmentrulprediction": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dmpttsdisentangledmultimodalpromptingforcontrollabletexttospeechwithchainedguidance": {
+    "abstract": "Controllable text-to-speech (TTS) systems face significant challenges in achieving independent manipulation of speaker timbre and speaking style, often suffering from entanglement between these attributes. We present DMP-TTS, a latent Diffusion Transformer (DiT) framework with explicit disentanglement and multi-modal prompting. A CLAP-based style encoder (Style-CLAP) aligns cues from reference audio and descriptive text in a shared space and is trained with contrastive learning plus multi-task supervision on style attributes. For fine-grained control during inference, we introduce chained classifier-free guidance (cCFG) trained with hierarchical condition dropout, enabling independent adjustment of content, timbre, and style guidance strengths. Additionally, we employ Representation Alignment (REPA) to distill acoustic-semantic features from a pretrained Whisper model into intermediate DiT representations, stabilizing training and accelerating convergence. Experiments show that DMP-TTS delivers stronger style controllability than open-source baselines while maintaining competitive intelligibility and naturalness. Code and demos will be available at https://y61329697.github.io/DMP-TTS/.",
+    "arxiv_url": "https://arxiv.org/abs/2512.09504v1",
+    "arxiv_checked": true
+  },
+  "dmsgfvitdynamicmultiscalevisiontransformerwithinfusedgatedfusionforhandwrittentextrecognition": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dmtcacollaborativedualmmwaveradarsystemforsmartspaces": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dnfduallayernestedfingerprintingforlargelanguagemodelintellectualpropertyprotection": {
+    "abstract": "The rapid growth of large language models raises pressing concerns about intellectual property protection under black-box deployment. Existing backdoor-based fingerprints either rely on rare tokens -- leading to high-perplexity inputs susceptible to filtering -- or use fixed trigger-response mappings that are brittle to leakage and post-hoc adaptation. We propose \\textsc{Dual-Layer Nested Fingerprinting} (DNF), a black-box method that embeds a hierarchical backdoor by coupling domain-specific stylistic cues with implicit semantic triggers. Across Mistral-7B, LLaMA-3-8B-Instruct, and Falcon3-7B-Instruct, DNF achieves perfect fingerprint activation while preserving downstream utility. Compared with existing methods, it uses lower-perplexity triggers, remains undetectable under fingerprint detection attacks, and is relatively robust to incremental fine-tuning and model merging. These results position DNF as a practical, stealthy, and resilient solution for LLM ownership verification and intellectual property protection.",
+    "arxiv_url": "https://arxiv.org/abs/2601.08223v3",
+    "arxiv_checked": true
+  },
+  "dnlmarkdualnoiselayerbasedrobustwatermarkingagainstimageediting": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dnnbasedonlinesourcecountingbasedonspatialgeneralizedmagnitudesquaredcoherence": {
+    "abstract": "The number of active sound sources is a key parameter in many acoustic signal processing tasks, such as source localization, source separation, and multi-microphone speech enhancement. This paper proposes a novel method for online source counting by detecting changes in the number of active sources based on spatial coherence. The proposed method exploits the fact that a single coherent source in spatially white background noise yields high spatial coherence, whereas only noise results in low spatial coherence. By applying a spatial whitening operation, the source counting problem is reformulated as a change detection task, aiming to identify the time frames when the number of active sources changes. The method leverages the generalized magnitude-squared coherence as a measure to quantify spatial coherence, providing features for a compact neural network trained to detect source count changes framewise. Simulation results with binaural hearing aids in reverberant acoustic scenes with up to 4 speakers and background noise demonstrate the effectiveness of the proposed method for online source counting.",
+    "arxiv_url": "https://arxiv.org/abs/2601.21114v1",
+    "arxiv_checked": true
+  },
+  "dnsdatadrivennonlinearsmootherforcomplexmodelfreeprocess": {
+    "abstract": "We propose data-driven nonlinear smoother (DNS) to estimate a hidden state sequence of a complex dynamical process from a noisy, linear measurement sequence. The dynamical process is model-free, that is, we do not have any knowledge of the nonlinear dynamics of the complex process. There is no state-transition model (STM) of the process available. The proposed DNS uses a recurrent architecture that helps to provide a closed-form posterior of the hidden state sequence given the measurement sequence. DNS learns in an unsupervised manner, meaning the training dataset consists of only measurement data and no state data. We demonstrate DNS using simulations for smoothing of several stochastic dynamical processes, including a benchmark Lorenz system. Experimental results show that the DNS is significantly better than a deep Kalman smoother (DKS) and an iterative data-driven nonlinear state estimation (iDANSE) smoother.",
+    "arxiv_url": "https://arxiv.org/abs/2602.08560v1",
+    "arxiv_checked": true
+  },
+  "dobiasbenchmarksgeneraliseevidencefromvoicebasedevaluationofgenderbiasinspeechllms": {
+    "abstract": "Recent work in benchmarking bias and fairness in speech large language models (SpeechLLMs) has relied heavily on multiple-choice question answering (MCQA) formats. The model is tasked to choose between stereotypical, anti-stereotypical, or neutral/irrelevant answers given an input speech prompt and an optional text prompt. Such MCQA benchmarks implicitly assume that model performance is consistent across other MCQA tasks, voices, and other task formats such as more realistic, long-form evaluations. In this paper, we probe that assumption. We fine-tune three SpeechLLMs using LoRA adapters to induce specific MCQA behaviours: preference for stereotypical, anti-stereotypical, or neutral/uncertain answers. We then evaluate whether these behaviours generalise to another, distinct MCQA benchmark, and more critically to long-form, creative generation tasks. Our results show that performance on MCQA bias benchmarks fails to reliably predict performances across other MCQA benchmarks, and more importantly across long-form tasks. We conclude that current MCQA bias benchmarks show limited evidence of cross-task generalisation in the speech domain, and also propose an evaluation suite for measuring behaviour transferability in future models and benchmarks.",
+    "arxiv_url": "https://arxiv.org/abs/2510.01254v2",
+    "arxiv_checked": true
+  },
+  "dofoundationalaudioencodersunderstandmusicstructure": {
+    "abstract": "In music information retrieval (MIR) research, the use of pretrained foundational audio encoders (FAEs) has recently become a trend. FAEs pretrained on large amounts of music and audio data have been shown to improve performance on MIR tasks such as music tagging and automatic music transcription. However, their use for music structure analysis (MSA) remains underexplored: only a small subset of FAEs has been examined for MSA, and the impact of factors such as learning methods, training data, and model context length on MSA performance remains unclear. In this study, we conduct comprehensive experiments on 11 types of FAEs to investigate how these factors affect MSA performance. Our results demonstrate that FAEs using self-supervised learning with masked language modeling on music data are particularly effective for MSA. These findings pave the way for future research in FAE and MSA.",
+    "arxiv_url": "https://arxiv.org/abs/2512.17209v2",
+    "arxiv_checked": true
+  },
+  "domultimodalllmspossesscompositionalzeroshotrecognitioncapabilities": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dospeechllmslearncrossmodalembeddingspaces": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "doweneedemafordiffusionbasedspeechenhancementtowardamagnitudepreservingnetworkarchitecture": {
+    "abstract": "We study diffusion-based speech enhancement using a Schrodinger bridge formulation and extend the EDM2 framework to this setting. We employ time-dependent preconditioning of network inputs and outputs to stabilize training and explore two skip-connection configurations that allow the network to predict either environmental noise or clean speech. To control activation and weight magnitudes, we adopt a magnitude-preserving architecture and learn the contribution of the noisy input within each network block for improved conditioning. We further analyze the impact of exponential moving average (EMA) parameter smoothing by approximating different EMA profiles post training, finding that, unlike in image generation, short or absent EMA consistently yields better speech enhancement performance. Experiments on VoiceBank-DEMAND and EARS-WHAM demonstrate competitive signal-to-distortion ratios and perceptual scores, with the two skip-connection variants exhibiting complementary strengths. These findings provide new insights into EMA behavior, magnitude preservation, and skip-connection design for diffusion-based speech enhancement.",
+    "arxiv_url": "https://arxiv.org/abs/2505.05216v3",
+    "arxiv_checked": true
+  },
+  "dowereallyneedselfattentionforstreamingautomaticspeechrecognition": {
+    "abstract": "Transformer-based architectures are the most used architectures in many deep learning fields like Natural Language Processing, Computer Vision or Speech processing. It may encourage the direct use of Transformers in the constrained tasks, without questioning whether it will yield the same benefits as in standard tasks. Given specific constraints, it is essential to evaluate the relevance of transformer models. This work questions the suitability of transformers for specific domains. We argue that the high computational requirements and latency issues associated with these models do not align well with streaming applications. Our study promotes the search for alternative strategies to improve efficiency without sacrificing performance. In light of this observation, our paper critically examines the usefulness of transformer architecture in such constrained environments. As a first attempt, we show that the computational cost for Streaming Automatic Speech Recognition (ASR) can be reduced using deformable convolution instead of Self-Attention. Furthermore, we show that Self-Attention mechanisms can be entirely removed and not replaced, without observing significant degradation in the Word Error Rate.",
+    "arxiv_url": "https://arxiv.org/abs/2601.19960v1",
+    "arxiv_checked": true
+  },
+  "doyouhearwhatimeanquantifyingtheinstructionperceptiongapininstructionguidedexpressivetexttospeechsystems": {
+    "abstract": "Instruction-guided text-to-speech (ITTS) enables users to control speech generation through natural language prompts, offering a more intuitive interface than traditional TTS. However, the alignment between user style instructions and listener perception remains largely unexplored. This work first presents a perceptual analysis of ITTS controllability across two expressive dimensions (adverbs of degree and graded emotion intensity) and collects human ratings on speaker age and word-level emphasis attributes. To comprehensively reveal the instruction-perception gap, we provide a data collection with large-scale human evaluations, named Expressive VOice Control (E-VOC) corpus. Furthermore, we reveal that (1) gpt-4o-mini-tts is the most reliable ITTS model with great alignment between instruction and generated utterances across acoustic dimensions. (2) The 5 analyzed ITTS systems tend to generate Adult voices even when the instructions ask to use child or Elderly voices. (3) Fine-grained control remains a major challenge, indicating that most ITTS systems have substantial room for improvement in interpreting slightly different attribute instructions.",
+    "arxiv_url": "https://arxiv.org/abs/2509.13989v6",
+    "arxiv_checked": true
+  },
+  "doaestimationformmwavefmcwradarwithtworeceivingantennas": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dockposeunderwaterdockposeestimationusingadaptivengramcontextandreconstructiondrivenlearning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "doclayoutelevatingtheroleofcomplexlayoutunderstandingindocumentvisualquestionanswering": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "doctoragentrlamultiagentcollaborativereinforcementlearningsystemformultiturnclinicaldialogue": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "doesdirectionalitymattergrangercausalitymeetsgraphneuralnetworksforfmribasedmentaldisorderdiagnosis": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "doeshighfrequencymatteraremotesensingchangedetectionnetworkwithhighfrequencyselectionandhighorderrecursion": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "doesthepretrainingofanembeddinginfluenceitsencodingofage": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domaleveragingdiffusionlanguagemodelswithadaptivepriorforintentclassificationandslotfilling": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domainadaptationoffewshotbioacousticeventdetectionindifferentenvironments": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domaindistillationwithtransformerforunsuperviseddomainadaptation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domaingeneralizationviadistillingfromdomaindeconfusedclipfeatures": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domainpartitioningmeetsparameterefficientfinetuninganovelmethodforimprovedlanguagequeriedaudiosourceseparation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domainadaptivemodelmergingacrossdisconnectedmodes": {
+    "abstract": "Learning across domains is challenging when data cannot be centralized due to privacy or heterogeneity, which limits the ability to train a single comprehensive model. Model merging provides an appealing alternative by consolidating knowledge from multiple specialized models into one, avoiding data sharing and reducing retraining cost. In this work, we present DMM, a data-free model merging framework designed to handle highly divergent models. DMM proceeds in three steps. First, domain-specific models are trained independently. Second, models with high similarity are merged using standard techniques to ensure stability. Third, we synthesize pseudo-data from normalization statistics and distill knowledge from divergent models into the merged model through a lightweight refinement guided by these samples. This approach preserves rare but critical knowledge while maintaining stability. Extensive experiments on unimodal and multimodal benchmarks show that DMM achieves state-of-the-art performance over existing merging methods.",
+    "arxiv_url": "https://arxiv.org/abs/2603.05957v2",
+    "arxiv_checked": true
+  },
+  "domainadversarialeatwithlorafinetuningforesdd2026challenge": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domainawareschedulingforasrfinetuning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domaingeneralizablerelationawareknowledgetracingforcoldstarteducationsystem": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domaingeneralizableremotesensingbuildingchangedetectionviadatarandomizationandfeaturecontrastivelearning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domaininformedindependentvectoranalysisformultisubjectfmrianalysis": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "domaininvariantmixeddomainsemisupervisedmedicalimagesegmentationwithclusteredmaximummeandiscrepancyalignment": {
+    "abstract": "Deep learning has shown remarkable progress in medical image semantic segmentation, yet its success heavily depends on large-scale expert annotations and consistent data distributions. In practice, annotations are scarce, and images are collected from multiple scanners or centers, leading to mixed-domain settings with unknown domain labels and severe domain gaps. Existing semi-supervised or domain adaptation approaches typically assume either a single domain shift or access to explicit domain indices, which rarely hold in real-world deployment. In this paper, we propose a domain-invariant mixed-domain semi-supervised segmentation framework that jointly enhances data diversity and mitigates domain bias. A Copy-Paste Mechanism (CPM) augments the training set by transferring informative regions across domains, while a Cluster Maximum Mean Discrepancy (CMMD) block clusters unlabeled features and aligns them with labeled anchors via an MMD objective, encouraging domain-invariant representations. Integrated within a teacher-student framework, our method achieves robust and precise segmentation even with very few labeled examples and multiple unknown domain discrepancies. Experiments on Fundus and M&Ms benchmarks demonstrate that our approach consistently surpasses semi-supervised and domain adaptation methods, establishing a potential solution for mixed-domain semi-supervised medical image segmentation.",
+    "arxiv_url": "https://arxiv.org/abs/2601.16954v1",
+    "arxiv_checked": true
+  },
+  "domaininvariantrepresentationlearningofbirdsounds": {
+    "abstract": "Passive acoustic monitoring (PAM) is crucial for bioacoustic research, enabling non-invasive species tracking and biodiversity monitoring. Citizen science platforms provide large annotated datasets from focal recordings, where the target species is intentionally recorded. However, PAM requires monitoring in passive soundscapes, creating a domain shift between focal and passive recordings, challenging deep learning models trained on focal recordings. To address domain generalization, we leverage supervised contrastive learning by enforcing domain invariance across same-class examples from different domains. Additionally, we propose ProtoCLR, an alternative to SupCon loss which reduces the computational complexity by comparing examples to class prototypes instead of pairwise comparisons. We conduct few-shot classification based on BIRB, a large-scale bird sound benchmark to assess pre-trained bioacoustic models. Our findings suggest that ProtoCLR is a better alternative to SupCon.",
+    "arxiv_url": "https://arxiv.org/abs/2409.08589v8",
+    "arxiv_checked": true
+  },
+  "dominationstrategiesforfreeridingincrosssiloflbasedcaching": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dominodominantpathbasedcompensationforhardwareimpairmentsinmodernwifisensing": {
+    "abstract": "WiFi sensing faces a critical reliability challenge due to hardware-induced RF distortions, especially with modern, market-dominant WiFi cards supporting 802.11ac/ax protocols. These cards employ sensitive automatic gain control and separate RF chains, introducing complex and dynamic distortions that render existing compensation methods ineffective. In this paper, we introduce Domino, a new framework that transforms channel state information (CSI) into channel impulse response (CIR) and leverages it for precise distortion compensation. Domino is built on the key insight that hardware-induced distortions impact all signal paths uniformly, allowing the dominant static path to serve as a reliable reference for effective compensation through delay-domain processing. Real-world respiration monitoring experiments show that Domino achieves at least 2x higher mean accuracy over existing methods, maintaining robust performance with a median error below 0.24 bpm, even using a single antenna in both direct line-of-sight and obstructed scenarios.",
+    "arxiv_url": "https://arxiv.org/abs/2509.13807v1",
+    "arxiv_checked": true
+  },
+  "dopplerradiancefieldguidedantennaselectionforimprovedgeneralizationinmultiantennawifibasedhumanactivityrecognition": {
+    "abstract": "With the IEEE 802.11bf Task Group introducing amendments to the WLAN standard for advanced sensing, interest in using Wi-Fi Channel State Information (CSI) for remote sensing has surged. Recent findings indicate that learning a unified three-dimensional motion representation through Doppler Radiance Fields (DoRFs) derived from CSI significantly improves the generalization capabilities of Wi-Fi-based human activity recognition (HAR). Despite this progress, CSI signals remain affected by asynchronous access point (AP) clocks and additive noise from environmental and hardware sources. Consequently, even with existing preprocessing techniques, both the CSI data and Doppler velocity projections used in DoRFs are still susceptible to noise and outliers, limiting HAR performance. To address this challenge, we propose a novel framework for multi-antenna APs to suppress noise and identify the most informative antennas based on DoRF fitting errors, which capture inconsistencies among Doppler velocity projections. Experimental results on a challenging small-scale hand gesture recognition dataset demonstrate that the proposed DoRF-guided Wi-Fi-based HAR approach significantly improves generalization capability, paving the way for robust real-world sensing deployments.",
+    "arxiv_url": "https://arxiv.org/abs/2509.15129v1",
+    "arxiv_checked": true
+  },
+  "dopplerbasedpseudoreciprocityinfddforleomumimo": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dpanetdualpyramidattentionnetworkformultivariatetimeseriesforecasting": {
+    "abstract": "Long-term time series forecasting (LTSF) is hampered by the challenge of modeling complex dependencies that span multiple temporal scales and frequency resolutions. Existing methods, including Transformer and MLP-based models, often struggle to capture these intertwined characteristics in a unified and structured manner. We propose the Dual Pyramid Attention Network (DPANet), a novel architecture that explicitly decouples and concurrently models temporal multi-scale dynamics and spectral multi-resolution periodicities. DPANet constructs two parallel pyramids: a Temporal Pyramid built on progressive downsampling, and a Frequency Pyramid built on band-pass filtering. The core of our model is the Cross-Pyramid Fusion Block, which facilitates deep, interactive information exchange between corresponding pyramid levels via cross-attention. This fusion proceeds in a coarse-to-fine hierarchy, enabling global context to guide local representation learning. Extensive experiments on public benchmarks show that DPANet achieves state-of-the-art performance, significantly outperforming prior models. Code is available at https://github.com/hit636/DPANet.",
+    "arxiv_url": "https://arxiv.org/abs/2509.14868v2",
+    "arxiv_checked": true
+  },
+  "dpdegaussdynamicprobabilisticgaussiandecompositionforegocentric4dscenereconstruction": {
+    "abstract": "Egocentric video is crucial for next-generation 4D scene reconstruction, with applications in AR/VR and embodied AI. However, reconstructing dynamic first-person scenes is challenging due to complex ego-motion, occlusions, and hand-object interactions. Existing decomposition methods are ill-suited, assuming fixed viewpoints or merging dynamics into a single foreground. To address these limitations, we introduce DP-DeGauss, a dynamic probabilistic Gaussian decomposition framework for egocentric 4D reconstruction. Our method initializes a unified 3D Gaussian set from COLMAP priors, augments each with a learnable category probability, and dynamically routes them into specialized deformation branches for background, hands, or object modeling. We employ category-specific masks for better disentanglement and introduce brightness and motion-flow control to improve static rendering and dynamic reconstruction. Extensive experiments show that DP-DeGauss outperforms baselines by +1.70dB in PSNR on average with SSIM and LPIPS gains. More importantly, our framework achieves the first and state-of-the-art disentanglement of background, hand, and object components, enabling explicit, fine-grained separation, paving the way for more intuitive ego scene understanding and editing.",
+    "arxiv_url": "https://arxiv.org/abs/2604.07986v1",
+    "arxiv_checked": true
+  },
+  "dpfandualpathfeatureadaptivenetworkforkpianomalydetection": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dpiexploitingparameterheterogeneityforinterferencefreefinetuning": {
+    "abstract": "Supervised fine-tuning (SFT) is a crucial step for adapting large language models (LLMs) to downstream tasks. However, conflicting objectives across heterogeneous SFT tasks often induce the \"seesaw effect\": optimizing for one task may degrade performance on others, particularly when model parameters are updated indiscriminately. In this paper, we propose a principled approach to disentangle and isolate task-specific parameter regions, motivated by the hypothesis that parameter heterogeneity underlies cross-task interference. Specifically, we first independently fine-tune LLMs on diverse SFT tasks and identify each task's core parameter region as the subset of parameters exhibiting the largest updates. Tasks with highly overlapping core parameter regions are merged for joint training, while disjoint tasks are organized into different stages. During multi-stage SFT, core parameters acquired in prior tasks are frozen, thereby preventing overwriting by subsequent tasks. To verify the effectiveness of our method, we conducted intensive experiments on multiple public datasets. The results showed that our dynamic parameter isolation strategy consistently reduced data conflicts and achieved consistent performance improvements compared to multi-stage and multi-task tuning baselines.",
+    "arxiv_url": "https://arxiv.org/abs/2601.17777v1",
+    "arxiv_checked": true
+  },
+  "dplaclightweightadaptiveclippingfordifferentiallyprivatefederatedfinetuningoflanguagemodels": {
+    "abstract": "Federated learning (FL) enables the collaborative training of large-scale language models (LLMs) across edge devices while keeping user data on-device. However, FL still exposes sensitive information through client-provided gradients. Differentially private stochastic gradient descent (DP-SGD) mitigates this risk by clipping each client's contribution to a threshold $C$ and adding noise proportional to $C$. Existing adaptive clipping techniques dynamically adjust $C$ but demand tedious hyperparameter tuning, which can erode the privacy budget. In this paper, we introduce DP-LAC, a method that first estimates an initial clipping threshold within an order of magnitude of the optimum using private histogram estimation, and then adapts this threshold during training without consuming additional privacy budget or introducing new hyperparameters. Empirical results show that DP-LAC outperforms both state-of-the-art adaptive clipping methods and vanilla DP-SGD, achieving an average accuracy gain of $6.6\\%$.",
+    "arxiv_url": "https://arxiv.org/abs/2605.10272v1",
+    "arxiv_checked": true
+  },
+  "dpmmcflclusteredfederatedlearningviadirichletprocessmixturemodelnonparametricclustering": {
+    "abstract": "Clustered Federated Learning (CFL) improves performance under non-IID client heterogeneity by clustering clients and training one model per cluster, thereby balancing between a global model and fully personalized models. However, most CFL methods require the number of clusters K to be fixed a priori, which is impractical when the latent structure is unknown. We propose DPMM-CFL, a CFL algorithm that places a Dirichlet Process (DP) prior over the distribution of cluster parameters. This enables nonparametric Bayesian inference to jointly infer both the number of clusters and client assignments, while optimizing per-cluster federated objectives. This results in a method where, at each round, federated updates and cluster inferences are coupled, as presented in this paper. The algorithm is validated on benchmark datasets under Dirichlet and class-split non-IID partitions.",
+    "arxiv_url": "https://arxiv.org/abs/2510.07132v2",
+    "arxiv_checked": true
+  },
+  "dporegularizedregressionforageprediction": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dptnetdualpathtransformernetworkwithhierarchicalfusionforeegbasedenvelopereconstruction": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dqudfdeflatingquadraticbehaviorinunsigneddistancefunctionsforhighfidelitysurfacereconstruction": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "drroleplayroleplayllmwithdirectpreferenceoptimizationandretrievalaugmentedgeneration": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dragwithinpriordistributiontextconditionedpointbasedimageeditingwithindistributionconstraints": {
+    "abstract": "Diffusion-based point editing methods have gained significant traction in image editing tasks due to their ability to manipulate image semantics and fine details by applying localized perturbations on the manifold of noise latent. However, these approaches face several limitations. Traditional point-based editing relies on pairs of handle and target points to define motion trajectories, which can introduce ambiguity or unnecessary alterations. Furthermore, when the distance between the handle and target points is large, the accumulated perturbations often cause the noise latent deviation from inversion score trajectory, resulting in unnatural artifacts. To address these issues in global editing tasks, we introduce a CLIP-based model to evaluate and guide intermediate editing steps, ensuring that the generated results remain both semantically aligned. Additionally, we propose a prior-preservation loss that constrains the optimized latent code to stay within the sampling space of the diffusion prior, improving consistency with the original data distribution, to ensure the model generates images along a familiar score trajectory. For fine-grained tasks, we present a directionally-weighted point tracking mechanism that steers the editing process toward the target direction within similar feature regions. This improves both the tracking accuracy and generation quality, while also reducing the editing time.",
+    "arxiv_url": "https://arxiv.org/abs/2605.13349v1",
+    "arxiv_checked": true
+  },
+  "drawmarkdefeatingregenerationattacksbyembeddingwatermarkintopredictednoiseofdiffusionmodels": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dreamfragmentinstanceawaretextto3dgenerationforcompositionalmultiobjectsceneswithcomplexinteractions": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dreamdualperspectivereasoningandattributionbasedrefinementforconversationalqueryrewriting": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dreamvartamingreinforcedvisualautoregressivemodelforhighfidelitysubjectdrivenimagegeneration": {
+    "abstract": "Recent advances in subject-driven image generation using diffusion models have attracted considerable attention for their remarkable capabilities in producing high-quality images. Nevertheless, the potential of Visual Autoregressive (VAR) models, despite their unified architecture and efficient inference, remains underexplored. In this work, we present DreamVAR, a novel framework for subject-driven image synthesis built upon a VAR model that employs next-scale prediction. Technically, multi-scale features of the reference subject are first extracted by a visual tokenizer. Instead of interleaving these conditional features with target image tokens across scales, our DreamVAR pre-fills the full subject feature sequence prior to predicting target image tokens. This design simplifies autoregressive dependencies and mitigates the train-test discrepancy in multi-scale conditioning scenario within the VAR paradigm. DreamVAR further incorporates reinforcement learning to jointly enhance semantic alignment and subject consistency. Extensive experiments demonstrate that DreamVAR achieves superior appearance preservation compared to leading diffusion-based methods.",
+    "arxiv_url": "https://arxiv.org/abs/2601.22507v1",
+    "arxiv_checked": true
+  },
+  "drivingsceneamultitaskonlinefeedforward3dgaussiansplattingmethodfordynamicdrivingscenes": {
+    "abstract": "Real-time, high-fidelity reconstruction of dynamic driving scenes is challenged by complex dynamics and sparse views, with prior methods struggling to balance quality and efficiency. We propose DrivingScene, an online, feed-forward framework that reconstructs 4D dynamic scenes from only two consecutive surround-view images. Our key innovation is a lightweight residual flow network that predicts the non-rigid motion of dynamic objects per camera on top of a learned static scene prior, explicitly modeling dynamics via scene flow. We also introduce a coarse-to-fine training paradigm that circumvents the instabilities common to end-to-end approaches. Experiments on nuScenes dataset show our image-only method simultaneously generates high-quality depth, scene flow, and 3D Gaussian point clouds online, significantly outperforming state-of-the-art methods in both dynamic reconstruction and novel view synthesis.",
+    "arxiv_url": "https://arxiv.org/abs/2510.24734v1",
+    "arxiv_checked": true
+  },
+  "drmarkenhancingprintedcamerawatermarkingrobustnessvianoisedecompositionanddichromaticreflectionmodel": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "drmtstdualretentionenhancedtransformerwithmultiscaleandmultivariatemixingfortimeseriesforecasting": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dsadirectionandsignalignmentforcontributionevaluationinfederatedlearning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dsfrnetdistributionguidednighttimeimagescatteringflareremoval": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dsgdualsemanticguidancefromllmtotokendistillationforfewshotincrementallearning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dsgbenchadiversestrategicgamebenchmarkforevaluatingllmbasedagentsincomplexdecisionmakingenvironments": {
+    "abstract": "Large language model (LLM)-based agents are increasingly applied to complex strategic environments that demand long-horizon reasoning, multi-agent interaction, and decision-making under uncertainty. However, common existing benchmarks either assess isolated skills, lack environmental diversity, or rely on broad overall metrics. To address these issues, we introduce DSGBench, a more rigorous evaluation platform for strategic decision-making tasks. Firstly, it incorporates six complex strategic games which serve as ideal testbeds due to their long-term and multi-dimensional decision-making demands and flexibility in customizing tasks with various difficulty levels and targets. Secondly, DSGBench employs a fine-grained evaluation scoring system which examines the decision-making capabilities by looking into the performance in five specific dimensions, offering a comprehensive assessment in a better-designed fashion. Furthermore, DSGBench also incorporates an automated decision-tracking mechanism which enables in-depth analysis of agent behaviour patterns and the turning points in their strategies. We evaluate six popular LLM agents, including open-source and closed-source models, and observe distinct strengths and limitations among various tasks. Through decision trajectory analysis, we further identify systemic limitations in different LLMs. These findings offer valuable insights for model selection and future LLM-based agent development.",
+    "arxiv_url": "https://arxiv.org/abs/2503.06047v2",
+    "arxiv_checked": true
+  },
+  "dsnetdualstreamharmonizationnetworkforimageenhancement": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dspastdisentangledrepresentationsforspatialaudioreasoningwithlargelanguagemodels": {
+    "abstract": "Reasoning about spatial audio with large language models requires a spatial audio encoder as an acoustic front-end to obtain audio embeddings for further processing. Such an encoder needs to capture all information required to detect the type of sound events, as well as the direction and distance of their corresponding sources. Accomplishing this with a single audio encoder is demanding as the information required for each of these tasks is mostly independent of each other. As a result, the performance obtained with a single encoder is often worse than when using task-specific audio encoders. In this work, we present DSpAST, a novel audio encoder based on SpatialAST that learns disentangled representations of spatial audio while having only 0.2% additional parameters. Experiments on SpatialSoundQA with the spatial audio reasoning system BAT demonstrate that DSpAST significantly outperforms SpatialAST.",
+    "arxiv_url": "https://arxiv.org/abs/2509.13927v2",
+    "arxiv_checked": true
+  },
+  "dspcdualstageprogressivecompressionframeworkforefficientlongcontextreasoning": {
+    "abstract": "Large language models (LLMs) have achieved remarkable success in many natural language processing (NLP) tasks. To achieve more accurate output, the prompts used to drive LLMs have become increasingly longer, which incurs higher computational costs. To address this prompt inflation problem, prompt compression has been proposed. However, most existing methods require training a small auxiliary model for compression, incurring a significant amount of additional computation. To avoid this, we propose a two-stage, training-free approach, called Dual-Stage Progressive Compression (DSPC). In the coarse-grained stage, semantic-related sentence filtering removes sentences with low semantic value based on TF-IDF. In the fine-grained stage, token importance is assessed using attention contribution, cross-model loss difference, and positional importance, enabling the pruning of low-utility tokens while preserving semantics. We validate DSPC on LLaMA-3.1-8B-Instruct and GPT-3.5-Turbo under a constrained token budget and observe consistent improvements. For instance, in the FewShot task of the Longbench dataset, DSPC achieves a performance of 49.17 by using only 3x fewer tokens, outperforming the best state-of-the-art baseline LongLLMLingua by 7.76.",
+    "arxiv_url": "https://arxiv.org/abs/2509.13723v2",
+    "arxiv_checked": true
+  },
+  "dspfusiondepthandsemanticpriorguidedmultifocusimagefusionwithvisionfoundationmodels": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dsrmstransunetadecentralizednonshiftedtransunetforshallowwateracousticsourcerangeestimation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dsrrecenhancinggenerativerecommendationthroughdynamicexpertselectionandsemanticidredirection": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dssrdecouplingsalientandsubtlerepresentationsundermissingmodalitiesformultimodalemotionrecognition": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dstcsdualstudentteacherframeworkwithsegmentanythingmodelforsemisupervisedpubicsymphysisfetalheadsegmentation": {
+    "abstract": "Segmentation of the pubic symphysis and fetal head (PSFH) is a critical procedure in intrapartum monitoring and is essential for evaluating labor progression and identifying potential delivery complications. However, achieving accurate segmentation remains a significant challenge due to class imbalance, ambiguous boundaries, and noise interference in ultrasound images, compounded by the scarcity of high-quality annotated data. Current research on PSFH segmentation predominantly relies on CNN and Transformer architectures, leaving the potential of more powerful models underexplored. In this work, we propose a Dual-Student and Teacher framework combining CNN and SAM (DSTCS), which integrates the Segment Anything Model (SAM) into a dual student-teacher architecture. A cooperative learning mechanism between the CNN and SAM branches significantly improves segmentation accuracy. The proposed scheme also incorporates a specialized data augmentation strategy optimized for boundary processing and a novel loss function. Extensive experiments on the MICCAI 2023 and 2024 PSFH segmentation benchmarks demonstrate that our method exhibits superior robustness and significantly outperforms existing techniques, providing a reliable segmentation tool for clinical practice.",
+    "arxiv_url": "https://arxiv.org/abs/2601.19446v1",
+    "arxiv_checked": true
+  },
+  "dsvctgsdynamicsparseviewctreconstructionbasedongaussiansplattingandpriortransfer": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dsvmunetenhancingvmunetwithdualselfdistillationformedicalimagesegmentation": {
+    "abstract": "Vision Mamba models have been extensively researched in various fields, which address the limitations of previous models by effectively managing long-range dependencies with a linear-time overhead. Several prospective studies have further designed Vision Mamba based on UNet(VM-UNet) for medical image segmentation. These approaches primarily focus on optimizing architectural designs by creating more complex structures to enhance the model's ability to perceive semantic features. In this paper, we propose a simple yet effective approach to improve the model by Dual Self-distillation for VM-UNet (DSVM-UNet) without any complex architectural designs. To achieve this goal, we develop double self-distillation methods to align the features at both the global and local levels. Extensive experiments conducted on the ISIC2017, ISIC2018, and Synapse benchmarks demonstrate that our approach achieves state-of-the-art performance while maintaining computational efficiency. Code is available at https://github.com/RoryShao/DSVM-UNet.git.",
+    "arxiv_url": "https://arxiv.org/abs/2601.19690v2",
+    "arxiv_checked": true
+  },
+  "dswpadualstagewatermarkingpartitioningframeworkforefficientandrobustmultibitwatermarkinginlargelanguagemodels": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dtapdvcdynamictemporalanchorboxesforparalleldensevideocaptioning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dtopagentamultiagentframeworkfordynamictopkchunkretrievalinragpipeline": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dtpedocumenttreeparsingforefficientdocumentlevelrelationextractionwithllmbaseddatarefinement": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dtr4catdualthresholdretrievalwithabilitygapupperboundforcomputerizedadaptivetesting": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dtstdualtransformerformultivariatetimeseriesforecasting": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dttbsrganbaseddttnetwithropetransformerenhancementformusicsourcerestoration": {
+    "abstract": "Music source restoration (MSR) aims to recover unprocessed stems from mixed and mastered recordings. The challenge lies in both separating overlapping sources and reconstructing signals degraded by production effects such as compression and reverberation. We therefore propose DTT-BSR, a hybrid generative adversarial network (GAN) combining rotary positional embeddings (RoPE) transformer for long-term temporal modeling with dual-path band-split recurrent neural network (RNN) for multi-resolution spectral processing. Our model achieved 3rd place on the objective leaderboard and 4th place on the subjective leaderboard on the ICASSP 2026 MSR Challenge, demonstrating exceptional generation fidelity and semantic alignment with a compact size of 7.1M parameters.",
+    "arxiv_url": "https://arxiv.org/abs/2602.19825v2",
+    "arxiv_checked": true
+  },
+  "dualcontrastivedocumentclusteringwithmultirepresentation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualcontrastivelearningforsemisuperviseddomainadaptationinbimodaldepressionrecognition": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualcorrelationadaptivehierarchicalspatiotemporaltransformerforstockpriceforecasting": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualdatascalingforrobusttwostageuserdefinedkeywordspotting": {
+    "abstract": "In this paper, we propose DS-KWS, a two-stage framework for robust user-defined keyword spotting. It combines a CTC-based method with a streaming phoneme search module to locate candidate segments, followed by a QbyT-based method with a phoneme matcher module for verification at both the phoneme and utterance levels. To further improve performance, we introduce a dual data scaling strategy: (1) expanding the ASR corpus from 460 to 1,460 hours to strengthen the acoustic model; and (2) leveraging over 155k anchor classes to train the phoneme matcher, significantly enhancing the distinction of confusable words. Experiments on LibriPhrase show that DS-KWS significantly outperforms existing methods, achieving 6.13\\% EER and 97.85\\% AUC on the Hard subset. On Hey-Snips, it achieves zero-shot performance comparable to full-shot trained models, reaching 99.13\\% recall at one false alarm per hour.",
+    "arxiv_url": "https://arxiv.org/abs/2510.10740v1",
+    "arxiv_checked": true
+  },
+  "dualprototypelearningandmultistreamperturbationforrobustsemisupervisedmedicalimagesegmentation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualastastguidedexemplarretrievalforincontextlearninginmultistepreasoning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualbranchfeaturefusedandmultisemanticalignedhashingforsupervisedcrossmodalretrieval": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualbranchspatiallightingnetworkforphotometricstereo": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualbranchspiralintersectnetworkformultimodalsentimentanalysis": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualchannelpersonalizedfederatedbundlerecommendation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualcriterionsampleselectionfornoisylabelsintegratingneighborhoodpredictiondivergenceandlossvalues": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualdecodernetworkwithtopologypromptingandedgerefinementforvascularsegmentationinxrayangiography": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualdomain3dmeshwatermarkingwithadaptivevertexgrouping": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualdomainfeaturemodulationforlightweightimagesuperresolution": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualdomainneuraloperatorsfordiscretizationinvariantmrireconstruction": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
   }
 }
