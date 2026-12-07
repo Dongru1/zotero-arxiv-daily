@@ -4,6 +4,13 @@ from zotero_arxiv_daily.construct_email import render_email, get_stars, get_bloc
 from tests.canned_responses import make_sample_paper
 
 
+def test_render_email_includes_review_scores():
+    paper = make_sample_paper(score=7.5, tldr="A great paper.", rating_summary="8, 6 (avg 7.0)")
+    html = render_email([paper])
+    assert "Rating:" in html
+    assert "8, 6 (avg 7.0)" in html
+
+
 def test_render_email_with_papers():
     papers = [make_sample_paper(score=7.5, tldr="A great paper.", affiliations=["MIT"])]
     html = render_email(papers)

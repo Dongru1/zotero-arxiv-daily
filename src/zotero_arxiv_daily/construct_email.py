@@ -77,7 +77,7 @@ def _page_links(paper: Paper) -> list[tuple[str, str]]:
     return links
 
 
-def get_block_html(title:str, authors:str, rate:str, tldr:str, pdf_url:str, affiliations:str=None, page_links:list[tuple[str, str]] | None = None):
+def get_block_html(title:str, authors:str, rate:str, tldr:str, pdf_url:str, affiliations:str=None, page_links:list[tuple[str, str]] | None = None, rating:str | None = None):
     buttons = []
     for label, url in page_links or []:
         buttons.append(
@@ -90,6 +90,12 @@ def get_block_html(title:str, authors:str, rate:str, tldr:str, pdf_url:str, affi
     title_html = title
     if page_links:
         title_html = f'<a href="{page_links[0][1]}" style="color: #333; text-decoration: none;">{title}</a>'
+    rating_row = ""
+    if rating:
+        rating_row = (
+            '<tr><td style="font-size: 14px; color: #333; padding: 8px 0;">'
+            f"<strong>Rating:</strong> {rating}</td></tr>"
+        )
     block_template = """
     <table border="0" cellpadding="0" cellspacing="0" width="100%" style="font-family: Arial, sans-serif; border: 1px solid #ddd; border-radius: 8px; padding: 16px; background-color: #f9f9f9;">
     <tr>
@@ -109,6 +115,7 @@ def get_block_html(title:str, authors:str, rate:str, tldr:str, pdf_url:str, affi
             <strong>Relevance:</strong> {rate}
         </td>
     </tr>
+    {rating_row}
     <tr>
         <td style="font-size: 14px; color: #333; padding: 8px 0;">
             <strong>TLDR:</strong> {tldr}
@@ -129,6 +136,7 @@ def get_block_html(title:str, authors:str, rate:str, tldr:str, pdf_url:str, affi
         tldr=tldr,
         buttons="".join(buttons),
         affiliations=affiliations,
+        rating_row=rating_row,
     )
 
 def get_stars(score:float):
@@ -172,7 +180,7 @@ def render_email(papers:list[Paper], intro:str | None = None) -> str:
                 affiliations += ', ...'
         else:
             affiliations = 'Unknown Affiliation'
-        parts.append(get_block_html(p.title, authors, rate, p.tldr, p.pdf_url, affiliations, _page_links(p)))
+        parts.append(get_block_html(p.title, authors, rate, p.tldr, p.pdf_url, affiliations, _page_links(p), p.rating_summary))
 
     content = '<br>' + '</br><br>'.join(parts) + '</br>'
     if intro:

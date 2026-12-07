@@ -13,7 +13,7 @@ from loguru import logger
 from .base import BaseRetriever, register_retriever
 from ..conference_programs import ListedPaper, load_conference_programs
 from ..deadline import TimeBudgetExceeded, expired, remaining
-from ..openreview_state import OpenReviewState, project_root
+from ..openreview_state import OpenReviewState, persist_enabled, project_root
 from ..protocol import Paper
 
 
@@ -511,44 +511,56 @@ class OpenReviewRetriever(BaseRetriever):
         )
 
     def attach_ratings(self, papers: list[Paper]) -> None:
-        """Fill public review scores for papers that will be shown.
+        """Fill public review scores for OpenReview forums on this page.
 
-        A forum with no visible reviews leaves ``rating_summary`` empty.
-        A failed request for one paper does not stop the rest.
+        Scores come from one paginated official-review query per venue year.
+        A venue without that invitation, or a paper that is not an OpenReview
+        forum, keeps an empty ``rating_summary``.
         """
-        if not any(paper.source == "openreview" and paper.external_id for paper in papers):
+        forums = [paper for paper in papers if _is_openreview_forum(paper)]
+        if not forums:
             return
-        if not self._token:
-            try:
-                self._login()
-            except (RuntimeError, requests.RequestException) as exc:
-                logger.warning(f"Skipping OpenReview ratings: {exc}")
-                return
-        for paper in papers:
-            if paper.source != "openreview" or not paper.external_id:
-                continue
-            try:
-                paper.rating_summary = self._rating_summary(paper.external_id)
-            except (RuntimeError, requests.RequestException) as exc:
-                logger.warning(f"Skipping rating for {paper.external_id}: {exc}")
+        missing = [paper for paper in forums if (paper.external_id or "") not in self.state.ratings]
+        if missing:
+            if not self._token:
+                try:
+                    self._login()
+                except (RuntimeError, requests.RequestException) as exc:
+                    logger.warning(f"Skipping OpenReview ratings: {exc}")
+                    missing = []
+            fetched = False
+            for invitation in _review_invitations(missing):
+                try:
+                    self._load_official_reviews(invitation)
+                    fetched = True
+                except (RuntimeError, requests.RequestException) as exc:
+                    logger.warning(f"Skipping ratings for {invitation}: {exc}")
+            if fetched and persist_enabled(self.retriever_config.get("persist_state")):
+                self.state.save()
+        for paper in forums:
+            paper.rating_summary = format_rating_summary(self.state.ratings.get(paper.external_id or ""))
 
-    def _rating_summary(self, forum_id: str) -> str | None:
-        payload = self._request("GET", "/notes", params={"forum": forum_id, "limit": 100})
-        scores: list[float] = []
-        for note in (payload or {}).get("notes") or []:
-            if note.get("id") == forum_id:
-                continue
-            content = note.get("content") or {}
-            for field in _RATING_FIELDS:
-                score = _parse_rating(self._content_value(content, field))
-                if score is not None:
-                    scores.append(score)
-                    break
-        if not scores:
-            return None
-        average = sum(scores) / len(scores)
-        noun = "review" if len(scores) == 1 else "reviews"
-        return f"{average:.1f} / {len(scores)} {noun}"
+    def _load_official_reviews(self, invitation: str) -> None:
+        pending: dict[str, list[float]] = {}
+        offset = 0
+        while True:
+            payload = self._request(
+                "GET",
+                "/notes",
+                params={"invitation": invitation, "limit": self.page_size, "offset": offset},
+            )
+            notes = (payload or {}).get("notes") or []
+            if not notes:
+                break
+            for note in notes:
+                forum_id = str(note.get("forum") or "")
+                score = _review_score(note)
+                if forum_id and score is not None and forum_id not in self.state.ratings:
+                    pending.setdefault(forum_id, []).append(score)
+            if len(notes) < self.page_size:
+                break
+            offset += self.page_size
+        self.state.ratings.update(pending)
 
 
 def pages_for_count(count: int, page_size: int) -> int:
@@ -623,6 +635,48 @@ def _arxiv_from_content(content: dict[str, Any]) -> str | None:
         if isinstance(value, str) and "arxiv.org/abs/" in value:
             return value.split()[0]
     return None
+
+
+def _is_openreview_forum(paper: Paper) -> bool:
+    return bool(paper.external_id and "openreview.net/forum?id=" in (paper.url or ""))
+
+
+def _review_invitations(papers: list[Paper]) -> list[str]:
+    invitations = []
+    seen = set()
+    labels = {label.lower(): name for name, label in VENUE_LABELS.items()}
+    for paper in papers:
+        venue = (paper.venue or "").strip().lower()
+        key = labels.get(venue, venue)
+        patterns = VENUE_PATTERNS.get(key)
+        if not patterns or not paper.conference_year:
+            continue
+        for pattern in patterns:
+            invitation = pattern.format(year=paper.conference_year) + "/-/Official_Review"
+            if invitation not in seen:
+                seen.add(invitation)
+                invitations.append(invitation)
+    return invitations
+
+
+def _review_score(note: dict[str, Any]) -> float | None:
+    content = note.get("content") or {}
+    for field in _RATING_FIELDS:
+        value = content.get(field)
+        if isinstance(value, dict):
+            value = value.get("value")
+        score = _parse_rating(value)
+        if score is not None:
+            return score
+    return None
+
+
+def format_rating_summary(scores: list[float] | None) -> str | None:
+    if not scores:
+        return None
+    shown = ", ".join(str(int(score)) if score == int(score) else f"{score:g}" for score in scores)
+    average = sum(scores) / len(scores)
+    return f"{shown} (avg {average:.1f})"
 
 
 def _parse_rating(value: Any) -> float | None:

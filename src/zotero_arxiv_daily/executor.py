@@ -425,6 +425,7 @@ class Executor:
         top_ids = [paper.external_id or paper.title for paper in top]
         state = OpenReviewState.load(project_root()) if self._persist_openreview_state() else OpenReviewState()
         send_mail = state.mailed.get(mailed_key) != top_ids
+        self._attach_openreview_ratings(ranked)
         if send_mail:
             attach_arxiv_links(top)
         published.append(PageRecord(
@@ -442,7 +443,7 @@ class Executor:
             top,
             subject=f"会议精选 {title} {today}",
             intro=f"{len(ranked)} papers ranked by relevance. This email includes the first {len(top)}.",
-            with_ratings=True,
+            with_ratings=False,
         )
         if self._persist_openreview_state():
             state.mailed[mailed_key] = top_ids

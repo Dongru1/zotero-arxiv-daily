@@ -367,45 +367,49 @@ def test_pages_for_count_rounds_up():
     assert 57 * 60 <= delay <= 58 * 60 + 10
 
 
-def test_attach_ratings_averages_public_reviews(config):
+def _rated_paper(note_id: str, **kwargs):
     from zotero_arxiv_daily.protocol import Paper
 
+    return Paper(
+        source="openreview",
+        title=kwargs.get("title", "Rated paper"),
+        authors=["Ann"],
+        abstract="abs",
+        url=f"https://openreview.net/forum?id={note_id}",
+        external_id=note_id,
+        venue=kwargs.get("venue", "ICLR"),
+        conference_year=kwargs.get("conference_year", "2026"),
+    )
+
+
+def test_attach_ratings_reads_official_reviews_by_forum(config):
     retriever = _configure(config)
     retriever._token = "token"
+    calls = []
 
     def fake_request(method, path, **kwargs):
-        assert kwargs["params"]["forum"] == "note1"
+        calls.append(kwargs["params"])
+        assert kwargs["params"]["invitation"] == "ICLR.cc/2026/Conference/-/Official_Review"
         return {"notes": [
-            {"id": "note1", "content": {"title": {"value": "Paper"}}},
-            {"id": "r1", "content": {"rating": {"value": "8: Accept"}}},
-            {"id": "r2", "content": {"overall_recommendation": {"value": "6: Weak Accept"}}},
-            {"id": "c1", "content": {"comment": {"value": "nice"}}},
+            {"id": "r1", "forum": "note1", "content": {"rating": {"value": "8: Accept"}}},
+            {"id": "r2", "forum": "note1", "content": {"overall_recommendation": {"value": "6: Weak Accept"}}},
+            {"id": "c1", "forum": "note1", "content": {"comment": {"value": "nice"}}},
         ]}
 
     retriever._request = fake_request
-    paper = Paper(
-        source="openreview",
-        title="Rated paper",
-        authors=["Ann"],
-        abstract="abs",
-        url="https://openreview.net/forum?id=note1",
-        external_id="note1",
-    )
-    hidden = Paper(
-        source="openreview",
-        title="Hidden",
-        authors=["Ann"],
-        abstract="abs",
-        url="https://openreview.net/forum?id=note2",
-        external_id="note2",
-    )
+    paper = _rated_paper("note1")
+    program_only = _rated_paper("icassp-1", title="Program")
+    program_only.url = "https://cmsworkshops.com/ICASSP2026/papers/accepted_papers.php"
+    retriever.attach_ratings([paper, program_only])
+    assert paper.rating_summary == "8, 6 (avg 7.0)"
+    assert program_only.rating_summary is None
+    assert len(calls) == 1
 
-    def flaky_request(method, path, **kwargs):
-        if kwargs["params"]["forum"] == "note2":
-            raise RuntimeError("reviews are private")
-        return fake_request(method, path, **kwargs)
 
-    retriever._request = flaky_request
-    retriever.attach_ratings([paper, hidden])
-    assert paper.rating_summary == "7.0 / 2 reviews"
-    assert hidden.rating_summary is None
+def test_attach_ratings_uses_cached_scores_without_request(config):
+    retriever = _configure(config)
+    retriever.state.ratings["note1"] = [8.0, 6.0, 6.0, 3.0]
+    retriever._request = lambda *args, **kwargs: (_ for _ in ()).throw(AssertionError("cached"))
+    paper = _rated_paper("note1")
+    retriever.attach_ratings([paper])
+    assert paper.rating_summary == "8, 6, 6, 3 (avg 5.8)"

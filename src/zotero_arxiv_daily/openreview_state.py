@@ -25,6 +25,7 @@ class OpenReviewState:
     mailed: dict[str, list[str]] = field(default_factory=dict)
     indexed_titles: set[str] = field(default_factory=set)
     indexed_urls: set[str] = field(default_factory=set)
+    ratings: dict[str, list[float]] = field(default_factory=dict)
 
     @classmethod
     def _from_payload(cls, payload: dict) -> "OpenReviewState":
@@ -40,6 +41,11 @@ class OpenReviewState:
             mailed={str(key): list(value) for key, value in (payload.get("mailed") or {}).items()},
             indexed_titles={str(title) for title in payload.get("indexed_titles") or []},
             indexed_urls={str(url) for url in payload.get("indexed_urls") or []},
+            ratings={
+                str(forum_id): [float(score) for score in scores]
+                for forum_id, scores in (payload.get("ratings") or {}).items()
+                if isinstance(scores, list)
+            },
         )
 
     def merge(self, other: "OpenReviewState") -> None:
@@ -48,6 +54,7 @@ class OpenReviewState:
         self.mailed.update(other.mailed)
         self.indexed_titles.update(other.indexed_titles)
         self.indexed_urls.update(other.indexed_urls)
+        self.ratings.update(other.ratings)
 
     @classmethod
     def load(cls, root: Path | None = None) -> "OpenReviewState":
@@ -79,6 +86,7 @@ class OpenReviewState:
             "mailed": {key: value for key, value in sorted(self.mailed.items())},
             "indexed_titles": sorted(self.indexed_titles),
             "indexed_urls": sorted(self.indexed_urls),
+            "ratings": dict(sorted(self.ratings.items())),
         }
         path.write_text(json.dumps(payload, indent=2) + "\n")
         return path
