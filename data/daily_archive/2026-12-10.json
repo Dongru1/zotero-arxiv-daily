@@ -1,0 +1,761 @@
+[
+  {
+    "title": "SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing",
+    "authors": [
+      "Guibin Chen",
+      "Xiaoguang Xuan",
+      "Hongwen Sun",
+      "Chengfang Luo",
+      "Zheng Chen",
+      "Baoxuan Gu",
+      "Zhengcong Fei",
+      "Hao Zhang",
+      "Yiyong Xiao",
+      "Jiacheng Xu",
+      "Sheng Chen",
+      "Chaojie Wang",
+      "Dongai Liu",
+      "Zhiheng Xu",
+      "Yuzhe Jin",
+      "Yao Peng",
+      "Jiangping Yang",
+      "Xinghui Li",
+      "Mingshan Chang",
+      "Yiming Wang",
+      "Xiansong Lai",
+      "Shiwen Tu",
+      "Tuanhui Li",
+      "Jingchen Wu",
+      "Fenghao Zhu",
+      "Peiqi Jiao",
+      "Youqiang Zhang",
+      "Peng Zhao",
+      "Chaofeng Ao",
+      "Yuhao Feng",
+      "Max W. Y. Lam",
+      "Chien-Hung Liu",
+      "Qisheng Lin",
+      "Shuai Yuan",
+      "Minwei Gu",
+      "Yahui Zhou"
+    ],
+    "abstract": "We present SkyAudio-V1, a unified model for full-scene audio understanding, generation, and editing. SkyAudio-V1 combines an audio tokenizer designed to support understanding, reconstruction, and generation with a Transfusion backbone. It handles speech, music, sound effects, and complex acoustic scenes that combine multiple audio elements. Its speech generation capabilities span over 400 languages and 26 Chinese dialects, supporting both standalone speech and speech embedded in rich acoustic scenes with background sounds and music. The model generates audio with durations ranging from 3 seconds to 5 minutes. Beyond generation, SkyAudio-V1 supports over 70 distinct editing task types, spanning both single- and multi-audio editing, with input clips serving as editing targets or references that guide the requested changes. Evaluations across a broad suite of public benchmarks demonstrate strong performance on speech synthesis and audio editing benchmarks, with competitive results across other audio domains. We further introduce SkyAudio-EditBench, a comprehensive benchmark for single- and multi-audio editing across diverse audio domains and complex mixed-audio scenes. The benchmark is publicly available at https://github.com/SkyworkAI/SkyAudio-V1.",
+    "url": "https://arxiv.org/abs/2612.11830",
+    "pdf_url": "https://arxiv.org/pdf/2612.11830v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "authors": [
+      "Jiaqi Li",
+      "Yutong Bian",
+      "Yanglin Zhang",
+      "Zihao Wang",
+      "Wancheng Niu",
+      "Luoyuan Zhang",
+      "Junjie Ma",
+      "Yingda Shen",
+      "Yuxiang Wang",
+      "Zhizheng Wu"
+    ],
+    "abstract": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA training into a Thinker-Talker frontend that makes turn-taking and barge-in decisions every 80 ms, letting speaking, tool calling, and listening run concurrently in real time. Across Full-Duplex-Bench v1.0, v1.5, and v3, $\\tau$-Voice, VoiceBench, and OpenAudioBench, AmphionLive-1.0-9B delivers low latency with natural turn-taking and leads evaluated open full-duplex models on tool use. We open-source the dataset, models, and the AmphionLive agent harness, which integrates directly into DeepSeek Harness, Pi, Claude Code, and Codex CLI. The release is at https://github.com/AmphionTeam/AmphionLive and the live demo page is at https://amphionlive.github.io",
+    "url": "https://arxiv.org/abs/2612.13684",
+    "pdf_url": "https://arxiv.org/pdf/2612.13684v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Beyond Intelligibility: Minute-Long Lip-to-Speech",
+    "authors": [
+      "Hayata Yuasa",
+      "Hiroki Nishizawa",
+      "Hirokatsu Kataoka",
+      "Shigeo Morishima"
+    ],
+    "abstract": "Lip-to-speech (L2S), which synthesizes synchronized speech from lip movements, plays a crucial role in assistive communication and audio reconstruction for silent video. While large-scale datasets and generative models have pushed L2S toward lower WER (Word Error Rates) and tighter lip synchronization, evaluation benchmarks remain limited to short utterances and constrained scenarios, obscuring semantic drift and cross-utterance contradictions in longer speech. In practice, however, clear, synchronized audio is insufficient without preserving the speaker's message across continuous speech, making content-level evaluation essential. To address this, we introduce AVOLA-360 (Audio-Visual One-minute Lip-to-speech Assessment), a benchmark of 360 one-minute videos across three scenarios: presentations, monologues, and dialogues. It also defines three content metrics: semantic fidelity, discourse coherence, and linguistic fluency. To improve content quality, we introduce C3LS (Cascaded LLM-Integrated Lip-to-Speech), an L2S pipeline combining Visual Speech Recognition (VSR), context-aware LLM refinement, and LTTS (Lip and Text-to-Speech) for lip-synchronized speech generation, along with its streaming mode, C3LS-stream, which mitigates API latency for real-time applications. Experiments show that AVOLA-360 exposes model errors hidden by short, constrained benchmarks. Meanwhile, C3LS achieves a state-of-the-art VSR WER of 15.53% on LRS3 among methods using only public labeled video, and outperforms prior methods in speech quality, naturalness, and content preservation, even under real-time inference with C3LS-stream.",
+    "url": "https://arxiv.org/abs/2612.12748",
+    "pdf_url": "https://arxiv.org/pdf/2612.12748v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+    "authors": [
+      "Ziqi Wang",
+      "Boyan Han",
+      "Yiwei Wang",
+      "Junsong Yuan",
+      "Yujun Cai"
+    ],
+    "abstract": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or examine audio-text reliance at an aggregate level, leaving audio-type-specific utilization mechanisms largely unexplored. However, high accuracy on nonspeech tasks may reflect reliance on textual priors rather than audio evidence, potentially overstating audio utilization. In this work, we investigate the speech-nonspeech utilization gap by tracing audio information from encoding to final predictions through representation probing and causal information-flow analysis in LALMs. We find that nonspeech information remains decodable after audio encoding but encounters distinct bottlenecks during language-model processing: insufficient audio-to-text integration for music and ineffective answer readout for sound. Based on these findings, we propose bottleneck-targeted adaptation (BTA), which jointly adapts early and late language-model layers using LoRA and diagnosis-guided training objectives to address the corresponding bottlenecks. Experiments across three LALMs show that BTA improves average in-distribution nonspeech accuracy and audio contribution on MMAU-Pro and MMAR by 7.0 and 3.9 percentage points, while also achieving out-of-distribution accuracy gains on AIR-Bench and largely preserving speech performance with only 43-55% of the trainable parameters required by conventional LoRA. The code is available at: https://github.com/ziqiwang0908/Not-All-Audio-Counts.",
+    "url": "https://arxiv.org/abs/2612.13543",
+    "pdf_url": "https://arxiv.org/pdf/2612.13543v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS",
+    "authors": [
+      "Gauri Tripathi",
+      "Akash Paswan",
+      "Adarsh Arigala",
+      "Srinivasan Umesh"
+    ],
+    "abstract": "Mel-spectrograms are widely used as acoustic targets for alignment-free flow-matching text-to-speech (TTS). We explore continuous neural codec latents as an alternative, demonstrating improvements in synthesis quality and training convergence with AudioDec. Within A-DMA, we replace mel-spectrogram targets with continuous AudioDec latents and reconstruct speech through a frozen codec decoder. On LibriSpeech-PC test-clean, the AudioDec-based system achieves 1.74% word error rate and 4.16 UTMOS, compared with 2.24% and 4.05 for the mel-based baseline. A 23-listener study further supports improved perceived speech quality, with MOS increasing from 3.90 to 4.14. Under the adopted frame-based batching configuration, the system reaches the baseline's final word error rate in approximately 180k rather than 400k updates. Improvements in intelligibility and predicted quality also extend to noisy and bandwidth-degraded reference conditions. Reconstruction studies across AudioDec, EnCodec, and DAC, together with a learned DAC bottleneck experiment, provide complementary analysis of acoustic target selection. These results demonstrate the potential of continuous AudioDec targets and motivate acoustic target design as a practical direction for improving alignment-free TTS.",
+    "url": "https://arxiv.org/abs/2612.12071",
+    "pdf_url": "https://arxiv.org/pdf/2612.12071v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions",
+    "authors": [
+      "Yijie Li",
+      "Xinyu Liang",
+      "Pol Grau Jurado",
+      "Fredrik Cumlin",
+      "Christoffer Ottersten",
+      "Victor Ungureanu",
+      "Christian Schuldt",
+      "Saikat Chatterjee"
+    ],
+    "abstract": "Descriptive speech quality assessment (SQA) bridges numerical ratings with natural-language reasoning but is severely constrained by the cost of human annotation. To overcome this scalability limit, we introduce an automated dataset construction framework, leveraging controlled synthetic degradations, multi-dimensional pseudo-labeling via pretrained SQA models, and LLM-driven text generation. Using this framework, we create AutoSQA-1k, a 1,000-hour multilingual dataset comprising 246k speech clips. We validate this dataset by fine-tuning a large audio language model and compare it against the human-annotated QualiSpeech baseline. Results show that training on AutoSQA-1k yields absolute Pearson correlation coefficient (PCC) gains of 0.055 to 0.312 across six unseen human-rated datasets. Further, our experiments suggest improvement in noise and distortion detection, as well as interval of occurrence.",
+    "url": "https://arxiv.org/abs/2612.12166",
+    "pdf_url": "https://arxiv.org/pdf/2612.12166v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction",
+    "authors": [
+      "Haoshen Wang",
+      "Shuai Wang",
+      "Nizhuan Wang",
+      "Wai Ting Siok"
+    ],
+    "abstract": "Dysarthria is a motor speech disorder that impairs speech intelligibility through imprecise articulation and atypical timing. Dysarthric speech reconstruction (DSR) aims to restore intelligibility so that listeners can recover the speaker's intended message. However, recognition--synthesis cascades can propagate transcription errors, while direct speech-to-speech systems face the joint challenge of recovering the intended words from impaired speech and rendering them with clear articulation, appropriate duration, and natural prosody. To address this, we propose Continuous-Prefix Dysarthric Speech Reconstruction (CP-DSR), a modular framework that uses linguistic alignment to guide pre-trained text-to-speech (TTS) models while retaining acoustic cues from the source speech. Specifically, using connectionist temporal classification (CTC) alignment, we discard blank-aligned frames and pool the encoder features within each run of identical non-blank labels into one vector, reducing the influence of prolonged sounds. A speech adaptor maps these vectors to a continuous prefix, allowing each TTS backbone to generate speech with its learned timing and prosody. We further refine the generator with group relative policy optimization (GRPO), rewarding reconstructions whose ASR transcripts more closely match the intended words. We evaluate CP-DSR with four pre-trained TTS backbones on TORGO. All four variants outperform the strongest baseline, fine-tuned ASR--TTS, with the best variant achieving 30.43\\% word error rate (WER) versus 40.51\\% for the baseline. This variant also outperforms the strongest published comparator on UASpeech isolated-word reconstruction (57.38\\% vs.\\ 62.19\\% WER) and achieves the lowest overall character error rate (41.88\\%) among the reconstruction systems compared on Mandarin CDSD.",
+    "url": "https://arxiv.org/abs/2612.12745",
+    "pdf_url": "https://arxiv.org/pdf/2612.12745v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "SWORD: Word-Level Fusion of Enhancement Variants for Noise-Robust Semantic Speech Transmission",
+    "authors": [
+      "Omer Guz",
+      "Sharon Gannot",
+      "Michael Fire"
+    ],
+    "abstract": "Semantic speech communication sends a transcript and a short description of the speaker's voice instead of the sound, which needs much less bandwidth than compressed audio. In noise, however, the recognizer mishears words, and the listener hears a fluent sentence with wrong words. We present SWORD, which makes this transcript more accurate without retraining the recognizer. SWORD transcribes the recording and several enhanced versions of it with the same recognizer. Wherever the transcripts disagree, a small learned model picks the word best supported by the versions and the audio. We tested SWORD on about 22.5 hours of English read speech (10,929 recordings), from clean audio to severe noise of nine types, including unseen speakers, at four recognizer sizes. With the second-smallest recognizer, SWORD's word error rate is 1.8 to 4.0 percentage points below that of beam search, and 3.2 to 12.0 points below it in severe noise. It also outperforms a recent enhancement-based method and a learned system-combination method. At no recognizer size and in no noise range is SWORD significantly worse than the recognizer's standard decodings, and its gain is largest in severe noise and with smaller recognizers. SWORD sends about 370 bytes per recording, 4 to 33 times fewer than two audio codecs, in exchange for longer processing at the sender. Potential applications include voice communication over satellite links, congested cellular networks, and field radios. The code will be released as open source upon acceptance.",
+    "url": "https://arxiv.org/abs/2612.11801",
+    "pdf_url": "https://arxiv.org/pdf/2612.11801v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "authors": [
+      "Jie Jin",
+      "Ziyin Ma",
+      "Min Yin",
+      "Jinyu Chen",
+      "Haigang Song",
+      "Zhaoyi Zhang",
+      "Shude Yang",
+      "Yu Yao"
+    ],
+    "abstract": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.3, and speaks 4.4 s earlier than thinking first. The released 29B system scores 97.1% judged on the audio it actually speaks, above every OpenAI realtime model on the public leaderboard. We also describe how the roles are trained to cooperate, where the structure helps and where it does not, and engineering lessons. Weights, code and evaluation scripts are released (Apache-2.0).",
+    "url": "https://arxiv.org/abs/2612.12517",
+    "pdf_url": "https://arxiv.org/pdf/2612.12517v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Conversation FM: Tuning into Any Conversation in Acoustic Spaces",
+    "authors": [
+      "Liu Yang",
+      "Jinzhu Chen",
+      "Kamran Ali",
+      "Fan Bai",
+      "Shyamnath Gollakota"
+    ],
+    "abstract": "We present Conversation FM, a novel system that separates every conversation in a shared acoustic space into its own stream using audio alone, so that users and AI agents can tune into the conversation they choose, like a radio station. Our key insight is that people in the same conversation coordinate when they speak and what they say, while people in different conversations do not. Conversation FM separates speakers with a single compact microphone array, transcribes each stream with word-level timestamps, and uses a small fine-tuned language model to group speakers into conversations. It estimates the number of conversations on the fly, handles groups of variable size, including a person on a phone call, and follows people as they move between conversations. We deploy Conversation FM in a car and compare mounting the array on the ceiling and on the dashboard, where occupants at the same angle must be separated by distance. In about 2.5 h of natural, concurrent conversations among up to four people in the car, Conversation FM reduces the word error rate with two to four simultaneous talkers from over 90% to 7.8-16.1%, and gets every conversation right in 85.4% and 82.5% of decisions with the ceiling and dashboard arrays, including phone calls, merges, splits and switches. Its 0.6B-parameter grouping model also outperforms a 552B-parameter language model across multiple conditions. System demo: https://youtu.be/2xAdnHCugEQ",
+    "url": "https://arxiv.org/abs/2612.12241",
+    "pdf_url": "https://arxiv.org/pdf/2612.12241v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
+    "authors": [
+      "Anas Belfadil",
+      "Ismail Berrada"
+    ],
+    "abstract": "Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken by more than 35 million people who routinely interleave Arabic, French, and English without a codified orthography -- epitomizes this divide. Progress is impeded by two coupled bottlenecks: general-purpose multilingual tokenizers severely fragment dialectal morphology, inflating decoding latency, while surface edit-distance metrics such as Word Error Rate (WER) conflate benign spelling and script variation with acoustic recognition failure. Here we address modeling and evaluation jointly by pairing a dialect-adapted, open-weight speech recognition family (fihrIA-ASR; 0.6B and 1.7B parameters) with a human-validated, span-level Semantic Error Rate (SER) framework. Trained on 1.51 million decontaminated clips (~10,000 hours) under a consistent bilingual script convention, our 89,000-token Darija tokenizer cuts subword fertility by 42% (2.29 to 1.32 tokens per word) and accelerates server inference by 1.65x at unchanged accuracy. Across 2,006 native-speaker annotations, large language model (LLM) SER correlates strongly with human judgment (Spearman rho = 0.71), reduces calibration error nearly seven-fold relative to WER (4.8 versus 33.2 percentage points), and outperforms 11 competing metrics. On held-out and external benchmarks, fihrIA-ASR 1.7B outperforms larger open-weight systems such as mistralai/Voxtral-Mini-4B-Realtime-Arabic (6.09% mean SER; 6.24% and 8.71% CER on DarijaCS Prism and Probe) while running 7x faster, and our 4-bit 0.6B counterpart transcribes speech at 6x real time on a laptop CPU -- providing a transferable blueprint for equitable, low-latency speech technology across unstandardized languages.",
+    "url": "https://arxiv.org/abs/2612.11785",
+    "pdf_url": "https://arxiv.org/pdf/2612.11785v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Does Bias Jump at the Modality Boundary in LLM-based ASR?",
+    "authors": [
+      "Bo Su",
+      "Ziyao Chen",
+      "Ruiyang Xu",
+      "Shimeng Dai",
+      "Xinyu Qiu",
+      "Chuhong Xu",
+      "Zhe-chen Guo"
+    ],
+    "abstract": "Speech recognition performs unevenly across speaker groups, but it is unclear how these disparities change when speech representations enter a language model. We study this transition in LLM-based ASR, where a trainable projector connects a frozen speech encoder to a frozen language model, by probing representations from the encoder through the projector into the language model. We control temporal resolution, probe capacity, and feature width, normalise disparity by recognition error, and include an untrained projector as a reference. Recognition improves through the encoder, but disparity shows no consistent increase across the projector. Projector outputs do not resemble readable text under nearest token lookup, and apparent group differences in insertion errors are driven by individual speakers. Matched probes and speaker-level analysis are therefore essential before attributing disparity to the modality boundary.",
+    "url": "https://arxiv.org/abs/2612.12426",
+    "pdf_url": "https://arxiv.org/pdf/2612.12426v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids",
+    "authors": [
+      "David D. Yuan",
+      "Juze Zhang",
+      "Heng Yu",
+      "Ali Sartaz Khan",
+      "Nihar Mudigonda",
+      "Logan Wang",
+      "Yue Zhao",
+      "Ehsan Adeli"
+    ],
+    "abstract": "Speech language models now hold fluent spoken conversations, but speech alone does not determine how an embodied agent should move. Voice largely sets when to move, yet what kind of behavior to produce depends on whether the agent is speaking or listening, and how much to move varies between people. We present LISMO, which gives a frozen voice language model a controllable whole body, on avatars and humanoid robots alike. The agent's and its partner's speech are routed by role into the voice model, and four motion experts for the face, upper body, hands, and lower body attend to it through one-way shared attention; the voice model is unchanged, and instructions it processes reach the body without a separate text encoder. An annotation-free activity level, computed from motion, controls how much each region moves in each role. Motion is generated in 4 s chunks of block-causal latents with rectified flow and is never revised once emitted, as required for execution on a robot. On held-out conversations, LISMO more than halves the upper-body velocity Fr\\'echet distance of the closest of three released conversational models (6.0 vs. 14.0), is the only one whose speaking motion is synchronized with its own speech, and follows a person's activity level when given it ($R^2$ 0.51-0.78 vs. at most 0.28 without it). The same motion is retargeted to three humanoid robots and tracked on two, with its activity control preserved.",
+    "url": "https://arxiv.org/abs/2612.12202",
+    "pdf_url": "https://arxiv.org/pdf/2612.12202v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "StreamMT-Bench: Benchmarking Multi-Turn Multimodal Dialogue over Long-Horizon Video Streams",
+    "authors": [
+      "Junhao Chen",
+      "Bowen Wang",
+      "Zhiqian Yang",
+      "Yupei Guo",
+      "Misato Naito",
+      "Ken Miyamoto",
+      "Shotaro Miwa",
+      "Yuta Nakashima"
+    ],
+    "abstract": "Multimodal assistants are expected to follow ongoing activities and respond to questions as visual and spoken information unfolds. However, existing benchmarks do not jointly assess multimodal grounding and conversational continuity over long video streams. We introduce **StreamMT-Bench**, a benchmark for multi-turn long-form question answering over streaming long-horizon videos. We construct timestamped dialogues through Monte Carlo tree search over a video event graph, balancing conversational quality and temporal coverage. During evaluation, models see only evidence available by each question timestamp and use their own preceding answers as history. We assess answer completeness and accuracy with atomic facts and responsiveness with request processing delay. Experiments show that StreamMT-Bench remains challenging and that performance depends on how evidence is organized over time, across modalities, and across turns. Structured streaming memory with a 4K context can match or exceed uniform sampling with a 16K context at much lower delay. Visual and spoken evidence are complementary, but their combined benefit depends on memory organization. Models gain little from their own dialogue history, whereas reference answers consistently help, suggesting that earlier errors can propagate across turns.",
+    "url": "https://arxiv.org/abs/2612.12526",
+    "pdf_url": "https://arxiv.org/pdf/2612.12526v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+    "authors": [
+      "Md Mubtasim Ahasan",
+      "Pranjal Kumar Nandi",
+      "Aman Chadha",
+      "Amin Ahsan Ali",
+      "Md Mofijul Islam",
+      "A K M Mahbubur Rahman"
+    ],
+    "abstract": "Embodied agents use gestures while speaking and listening, and thus require online motion generation conditioned only on the observed speech. However, existing methods often leak future information through their speech encoding and motion decoding. A bidirectional encoder, such as HuBERT, run over the whole window, gives every frame access to later speech despite a causal mask, and a symmetric motion decoder makes each frame depend on motion generated after it. To measure such leaks, we propose an end-to-end look-ahead audit that replaces the audio after a cut point with noise and finds the first output frame that changes. Using this approach, we show that even state-of-the-art causal models depend on future speech, one of them by at least 6.9 s. We also propose UpBeat, a streaming co-speech motion model with zero audio look-ahead, built on causally streamed speech representations and a causal residual-VQ motion decoder. To address the missing future context, we introduce on-policy privileged distillation, which trains UpBeat on its own guided rollouts with a token-level KL divergence to an offline teacher that observes the future speech context, while UpBeat observes only past speech. At inference, uncertainty-adaptive guidance lets the model rely more on speech when unsure what comes next. In addition, we build E3D-Online, an online conversational benchmark with speaking and listening subsets and a signed lead/lag timing metric. Our experiments show that on E3D-Online, UpBeat doubles the speech-motion retrieval accuracy of the strongest prior method, EMAGE (33.2% vs. 16.6%), although EMAGE observes 2 s of future speech. It also removes the 67 ms lag of our online baseline without distillation. On BEAT2, UpBeat outperforms StreamTalk run with zero look-ahead in FGD, and its beat consistency is closer to real motion than that of the offline EMAGE and LoM.",
+    "url": "https://arxiv.org/abs/2612.12298",
+    "pdf_url": "https://arxiv.org/pdf/2612.12298v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "FoleyStream: Real-Time Streaming Audio Generation for Long Videos",
+    "authors": [
+      "Mengmeng Ge",
+      "Takashi Isobe",
+      "Weinong Wang",
+      "Dong Zhou",
+      "Dong Li",
+      "Emad Barsoum"
+    ],
+    "abstract": "Both audio and visual modalities are crucial for representing interactive real-world scenarios, with acoustic feedback (e.g., Foley sounds) providing essential cues about interactions and environmental states. For streaming video, the accompanying audio should be generated incrementally and synchronized with visual events. However, existing video-to-audio (V2A) models primarily perform offline synthesis using bidirectional diffusion conditioned on fully observed video clips. Extending them to streaming generation poses challenges: (1) designing causal architectures for multimodal V2A generation; (2) preserving generation quality through causal training; (3) maintaining and updating audiovisual caches for long-horizon coherence; and (4) aligning audio onsets and semantics with local visual events. In this paper, we propose FoleyStream, a chunk-level causal framework for real-time V2A generation. Through architectural restructuring and causal training, FoleyStream inherits the acoustic priors of existing bidirectional V2A models and learns to synthesize audio autoregressively. To maintain long-horizon coherence, we introduce Multi-Modal Caching with separate caches for audio and visual histories. At each autoregressive step, audio history for acoustic continuity and visual history for motion and event context are integrated through attention to guide audio generation, while the audio cache is refreshed using current visual input. We further introduce an Audio-Visual Alignment Loss to encourage semantic consistency and fine-grained temporal synchronization between generated audio and visual events. FoleyStream can also be integrated with existing causal video models.",
+    "url": "https://arxiv.org/abs/2612.12604",
+    "pdf_url": "https://arxiv.org/pdf/2612.12604v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge",
+    "authors": [
+      "Lina Na",
+      "Aref Farhadipour",
+      "Teodora Vukovic",
+      "Srikanth Madikeri",
+      "Petr Motlicek",
+      "Volker Dellwo"
+    ],
+    "abstract": "We present the UZH-CL system for the MISP 2026 Challenge on open-vocabulary, tri-modal (text, audio, and visual) query-by-example keyword spotting (QEKS). To overcome the fragility of audio-only systems in noisy environments, we replace the lightweight front-end of the official baseline with the audio and vision encoders of the Qwen3-Omni foundation model. Because the low token rate of Qwen3-Omni compresses temporal information, we introduce a learnable gated fusion module that integrates WavLM-Large features. The cross-modal matcher is optimized via a four-stage noise curriculum, culminating in a targeted out-of-vocabulary fine-tuning phase. Furthermore, we explore an alternative front-end adaptation using parameterefficient Wavelet Prompt Tuning. Evaluated on the blind Challenge Eval set, our best single model achieves an Area Under the Curve (AUC) of 0.8994 and 0.9365 on the inset and outset conditions, respectively, securing first place on the official primary ranking and demonstrating the efficacy of large-scale multimodal foundation models for keyword spotting. To support future research, our code is publicly available.",
+    "url": "https://arxiv.org/abs/2612.12641",
+    "pdf_url": "https://arxiv.org/pdf/2612.12641v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Ermis Voice: Listening and Turn-Boundary Control for CPU-Based Telephone Voice Agents",
+    "authors": [
+      "Lucas Rafael Stefanel Gris",
+      "Frederico Santos De Oliveira",
+      "Daniel Casanova",
+      "Beatriz Almeida Fel\\'icio",
+      "Alef Iury Ferreira",
+      "Raul C\\'esar Reis Mata"
+    ],
+    "abstract": "Running telephone voice agents on commodity CPUs requires resolving most turns locally without a cloud LLM. Because Ermis Voice handles 99.3% of caller turns in its local voice and decision layers -- cutting voice-layer compute cost to US$ 0.0002-0.0014/min on 16-vCPU AMD EPYC Turin servers -- task success is bounded by listening (recognising short answers and dictated data over degraded 8 kHz mu-law lines) and turn-boundary control (not cutting hesitations). Chasing raw response latency undermines both: on human speech (eot-bench), the fastest-deciding profile (latency) closes 45.0% of mid-turn pauses prematurely versus 17.8% for the balanced production default, despite close calibrated latencies and a tie on simulated calls. We evaluate this across 2,039 simulated calls and 1,492 human-recorded samples in Brazilian Portuguese and English. On 240 calls paired with a text oracle, 13% (32/240, 95% CI 9.6-18.2%) failed only with audio versus 2% with perfect text (p < 0.05), while an English negative control -- an untuned 16 kHz recogniser on 8 kHz audio -- dropped completion to 39.1% (13% with untuned Zipformer) and raised interruptions to 46.5% even with 90.9% tool-selection accuracy. On 92 paired calls, the three-layer hierarchy cut LLM calls from 58% to 0.7% of turns (~80x lower LLM cost, 0.59 s lower median turn latency) with no significant difference in task success (65.2% vs. 59.8%, p = 0.38). In production, the API sustained 16 concurrent calls at p50 0.36 s / p95 0.43 s and completed 48/48 calls with Gemini 2.5 Flash answering every turn (1.1 s median). Validity limits: latency and synthesis were not varied in the same experiments, eot-bench thresholds are tuned post-hoc (exceeding the false-cut budget in 40-50% of held-out splits, as with published detectors), and production load tests ran in-cloud without live PSTN transit.",
+    "url": "https://arxiv.org/abs/2612.12906",
+    "pdf_url": "https://arxiv.org/pdf/2612.12906v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR",
+    "authors": [
+      "Taichi Nishimura",
+      "Murugan Rajenthiran",
+      "Clarence Dsouza",
+      "Amay Trivedi",
+      "Shota Nakada",
+      "Jihun Choi"
+    ],
+    "abstract": "In this paper, we propose cbias, an open-source toolkit for reproducible comparison of contextual biasing (CB) methods in automatic speech recognition (ASR). CB improves the recognition of context-specific words using a keyword list. However, existing CB methods are difficult to compare because studies differ in base ASR models, keyword lists, datasets, and evaluation metrics. To address this issue, cbias implements seven representative CB methods spanning four categories, with six methods supported on Whisper-large-v3 and five on Parakeet-CTC-0.6B. We evaluate these methods on LibriSpeech and Contextual Earnings-22 using shared keyword lists and common evaluation metrics. Our experiments reveal that the effectiveness of CB methods depends on the base ASR model, domain, and keyword list size. Methods that work well on LibriSpeech do not necessarily perform well on real-world earnings calls, and improvements in keyword recognition can come at the cost of substantial degradation in non-keyword recognition. Among the evaluated methods, LM shallow fusion consistently improves both overall and biased word error rates across the two ASR models and datasets. cbias also provides a unified API that enables researchers to evaluate new CB methods under the same conditions.",
+    "url": "https://arxiv.org/abs/2612.12661",
+    "pdf_url": "https://arxiv.org/pdf/2612.12661v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits",
+    "authors": [
+      "Zihao Wang",
+      "Zebiao Zhou"
+    ],
+    "abstract": "We present VoxNexus-MT-0.6B, a compact encoder-decoder model for direct translation across 33 languages and script variants. Structural compression, direction-aware multilingual supervision, and complementary supervised and reward-based refinement yield strong many-to-many translation with 631 million parameters. On matched language subsets of FLORES and WMT24++, the model outperforms the evaluated mainstream open-source translation models with up to 2B parameters on aggregate COMETKiwi-XXL, XCOMET-XXL, and MetricX-24-XL scores. Quantization-aware training produces two compact deployment variants: Q4_0, which closely approaches BF16 translation quality, and SPT1 (Sparse-Pair Ternary 1-bit), a novel mixed-precision format with 1.016-bit MLP weights that preserves much of the model's translation quality under extreme compression. We report translation quality, storage tradeoffs, and single-thread mobile inference performance.",
+    "url": "https://arxiv.org/abs/2612.13263",
+    "pdf_url": "https://arxiv.org/pdf/2612.13263v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
+    "authors": [
+      "Cekura Team",
+      "Dileep Chagam",
+      "Luis Ojeda Aguiar",
+      "Shashij Gupta"
+    ],
+    "abstract": "Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone line a model that completes a call four times in five is not usable, and the values it writes through its tools matter as much as what it says. Cekura Bench covers 82 scenarios in two workflows, clinic scheduling and a compliance-heavy Medicare intake line. Each is a live multi-turn audio call against an agent whose tools are mock backends, so the arguments it passes are graded exactly. Interruptions, silences and noise are attached to lines of the caller's conditional script rather than to times, so a given event is scheduled at the same point in the dialogue for every system. An audit of recordings and transcripts found the scripted interruption, silence or cough executed in 460 of 468 calls. A scenario counts only when all three of its independent calls pass an outcome judge, a deterministic tool-call check and an infrastructure check (pass^3). We evaluate 11 realtime speech configurations and a cascaded reference in one shared open-source agent, over 2,952 calls. Three configurations passing 80 to 92% of scheduling scenarios on every attempt pass 4 to 9% of Medicare scenarios, and on Medicare 86% of the realtime configurations' failed calls are calls the outcome judge accepted and the tool check rejected. With a three-second pause inside a spoken phone number, 16 of 36 calls send a different number to the lookup tool, while most other scripted events co-occur with few failures. Against a cascaded reference, three realtime configurations are within statistical noise, one of them (a system we reran) numerically ahead, and the other eight score significantly lower (seven after a Holm correction). Test cases, agent code and recordings of every call are public.",
+    "url": "https://arxiv.org/abs/2612.12131",
+    "pdf_url": "https://arxiv.org/pdf/2612.12131v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "OmniVol: Cross-Modal Budget Allocation for Omni-LLMs",
+    "authors": [
+      "Chaeyoung Jung",
+      "Teja Gollapudi",
+      "Renjie Tao",
+      "Siddhant Arora",
+      "Kai Sun",
+      "Xin Luna Dong",
+      "Seungwhan Moon",
+      "Haibin Wu",
+      "Joon Son Chung",
+      "Anuj Kumar",
+      "Ahmed Aly",
+      "Yue Liu",
+      "Zhaojiang Lin"
+    ],
+    "abstract": "Keyframe selection has been actively studied in Video-LLMs as a means of efficient inference, but its extension to Omni-LLMs, which additionally consume an audio stream, remains largely unexplored. A naive extension falls short, since the two streams cost different numbers of tokens for the same time span and their relative importance shifts from clip to clip. We propose OmniVol, a two-stage input selection method operating before the modality encoders, so that discarded input incurs neither encoding latency nor memory cost. Speech-priority selection first detects and reserves budget for speech regions, after which audio-visual (AV) max-volume selection greedily picks segments from either stream, whichever adds the most volume in a shared AV space. Because both modalities draw on a single budget, the split between them emerges per video rather than being fixed in advance. OmniVol is training-free and query-agnostic, and extends naturally to causal, online selection. On three representative Omni-LLMs across three AV benchmarks, it outperforms existing input selection methods, with the margin widening as the budget tightens.",
+    "url": "https://arxiv.org/abs/2612.12505",
+    "pdf_url": "https://arxiv.org/pdf/2612.12505v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Evaluating and Optimizing Scene Constraints in Video Generation",
+    "authors": [
+      "Wenhao Che",
+      "Bolun Chu",
+      "Haolang Lu",
+      "Guoshun Nan",
+      "Junning Liu",
+      "Yuanlong Yu",
+      "Jialin Zhuang"
+    ],
+    "abstract": "Text-to-video models often generate visually convincing videos that nonetheless fail to satisfy the scene conditions implied by the prompt: objects change identity, events occur in the wrong order, or actions produce no coherent outcome. We study this gap as constraint fidelity and introduce SceneBench, a benchmark that converts a generation goal into atomic, evidence-based checks over scene composition, dynamics, and presentation. SceneBench separates the collection of visual evidence from the decision on each constraint, enabling diagnostic rather than purely holistic evaluation. We also present SceneAlign, a training-free and model-agnostic method that represents a goal as a structured scene specification, searches over alternative specifications with proxy guidance, and refines them using feedback from generated videos. The specification optimized on a single source generator is transferred unchanged to four additional generators. Across five generators, SceneAlign raises the five-dimension macro-average from 0.616 to 0.737, with the largest gains on constraints involving state transitions, event order, and causal outcomes. The improvements are uneven: motion quality and some previously satisfied constraints can regress. These results position structured scene specifications as a practical interface between language-level goals and verifiable video behavior.",
+    "url": "https://arxiv.org/abs/2612.13012",
+    "pdf_url": "https://arxiv.org/pdf/2612.13012v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning",
+    "authors": [
+      "Lin Zhao",
+      "Xinru Jiang",
+      "Zhengang Li",
+      "Hyeonho Jeong",
+      "Hongwu Peng",
+      "Haoran You",
+      "Ohiremen Dibua",
+      "Yan Kang",
+      "Xue Lin",
+      "Yifan Gong"
+    ],
+    "abstract": "Streaming generation faces a trade-off: larger temporal chunks can improve temporal coherence, while smaller chunks reduce output latency. Plan-then-synthesis designs offer a way to ease this tension by using compact long-range plans to guide synthesis in shorter chunks. However, real-time long streaming poses two challenges: waiting for the full plan delays output, while using all accumulated plans increases cost and extends the plan context beyond the lengths seen during training. To address these challenges, we present Plan2Stream, a two-stage system that continuously plans ahead of synthesis, so synthesis begins once the first plan chunk is ready and each short synthesis chunk receives future guidance throughout denoising. Our Training-Aligned Rolling Guidance and Plan-Aligned RoPE keep the plan context bounded and temporally aligned with synthesis while preserving the short-clip training layout. To enable high-quality output in real time, we jointly distill both stages for four-step generation using an on-policy hybrid formulation that unifies distinct audio and video objectives through their respective conditional moments. We extend training to long self-generated rollouts and use a distributed runtime to overlap planning, synthesis, and decoding for continuous output. Plan2Stream supports eight text-, image-, and audio-conditioned tasks with a single model, and generates hour-scale streams with an end-to-end throughput of 58 FPS at $640 \\times 352$ and 24 FPS at $960 \\times 544$.",
+    "url": "https://arxiv.org/abs/2612.12018",
+    "pdf_url": "https://arxiv.org/pdf/2612.12018v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Hiding a Voice From Speaker Encoders: Adversarial Protection Trained Over Measured Room Channels large Evaluated Through Channel Models, Human Listeners and a Real Air Gap",
+    "authors": [
+      "Bhavishay Sheoran",
+      "Mayank Goswami"
+    ],
+    "abstract": "Adversarial perturbations can prevent speaker encoders from extracting talker identity. Existing protection methods use projected gradient descent, Expectation over Transformation (EOT), and room impulse responses, but typically optimize without measured room responses. We investigate whether the channel model used during optimization matters. We measured four acoustic channels using exponential sine sweeps and consumer devices. Protection was trained on three channels and tested on the fourth using an independently trained encoder and an evaluation-specific threshold. At epsilon = 0.004 (SNR 23.9 dB, PESQ 2.07, ESTOI 0.86), the identification rate decreased from 98% to 28% across 20 speakers, four held-out channels, and five runs. Compared with simulated channels matched in number, reverberation time, and post-processing, measured-channel training reduced encoder similarity by an additional 0.045 (95% CI: 0.036-0.054) at equal budget and 0.039 at equal SNR. However, approximately 80% of this advantage came from spectral coloring shared by the measured responses, partly introduced by deconvolution. Adding this coloring to simulated responses reduced the difference to 0.007, while a larger simulated set performed even better. In a feasibility test using one clip re-recorded in four rooms without this processing, protection reduced similarity in every room, but the adversary still succeeded in three. In a listening test with 28 participants, protected speech received lower quality ratings (4.15 to 2.97 out of 5) and was less often identified as the same talker (76% to 60%), while word intelligibility remained unchanged.",
+    "url": "https://arxiv.org/abs/2612.11755",
+    "pdf_url": "https://arxiv.org/pdf/2612.11755v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation",
+    "authors": [
+      "Qirui Chen",
+      "Lunjie Zhu",
+      "Yumeng Zhang",
+      "Jun Zhang"
+    ],
+    "abstract": "Joint audio-video diffusion transformers have achieved remarkable generation quality, but they suffer from high computational costs. In particular, attention consumes 66% of the denoising time in MiniMax-H3. Since video tokens form over 98% of the sequence, their computation dominates this cost. Existing sparse attention methods overlook the role of audio in joint generation, while current joint audio-video acceleration techniques require expensive additional training. Through empirical analysis, we reveal a clear spatial pattern: when attending to distant frames, a video token concentrates its attention primarily on its own spatial stripe. Motivated by this insight, we introduce StripeAttn, a training-free sparse attention for joint audio-video generation that keeps text and audio attention exact and sparsifies only the attention among video tokens. Specifically, StripeAttn achieves this through three core designs: (i) continuous temporal stripes combined with a local window to preserve local motion and maintain audio-video consistency across frames; (ii) a multimodal routing module that utilizes text, audio, and video queries to retrieve semantically aligned video blocks to provide additional spatial contexts; and (iii) a zero-copy Paged FlashAttention-3 execution that directly accesses scattered keys, translating theoretical sparsity into actual wall-clock speedup. We evaluate StripeAttn on MiniMax-H3 across every denoising step. StripeAttn outperforms all competing methods with a 1.767x end-to-end speedup. Furthermore, it maintains high generation quality across benchmarks, yielding the lowest KVD and FAD and the best TV-IB, CLIP, and CLAP while preserving its audio-visual synchrony on JavisBench-mini. Crucially, it improves 12 of 16 dimensions on VBench, raising the Total score from 80.74% to 82.21%.",
+    "url": "https://arxiv.org/abs/2612.12344",
+    "pdf_url": "https://arxiv.org/pdf/2612.12344v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Listen, Look Up, Learn: Towards Recursively Self-Improving Automatic Speech Recognition",
+    "authors": [
+      "Donghang Wu",
+      "Yizhou Peng",
+      "Aulia Adila",
+      "Kunat Pipatanakul",
+      "Anocha Sutaveephamochanon",
+      "Yixian Tan",
+      "Jonathan Heng",
+      "Eng-Siong Chng"
+    ],
+    "abstract": "An ideal speech recognizer should get better at listening by listening in the domain it serves. The key is to independently detect its own errors and learn to avoid repeating them in future transcriptions. To this end, we introduce RSI-ASR to investigate whether an automatic speech recognition (ASR) model can achieve recursive self-improvement (RSI) from unlabelled speech without relying on external models for data filtering or training supervision. Specifically, RSI-ASR builds on the ability of an ASR model to recover words it initially misrecognized when given plausible alternatives. With candidates from a domain dictionary, the model re-decodes the original audio, replaces uncertain words with high-confidence corrections, and masks unresolved words in the training loss. The model trained on these refined pseudo-labels then detects and corrects errors in the next round. Experimental results show that RSI-ASR consistently improves recognition across four ASR models and two distinct domains. Without dictionary assistance at inference time, RSI-ASR reduces word error rate by 3.61--10.24 percentage points compared with the original models using dictionary-assisted decoding.",
+    "url": "https://arxiv.org/abs/2612.12673",
+    "pdf_url": "https://arxiv.org/pdf/2612.12673v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Measuring What Matters: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe",
+    "authors": [
+      "Trung-Hieu Hoang",
+      "Ernest Lim",
+      "Matthew Thompson",
+      "Xincheng Tan",
+      "Priya Gupta",
+      "Ines Mezerreg",
+      "Xiang Ji",
+      "Michael A. Sanchez",
+      "Yossi Matias",
+      "Avinatan Hassidim",
+      "Dale R. Webster",
+      "Jackie M. Barr",
+      "Quang Duong",
+      "Yun Liu"
+    ],
+    "abstract": "Consumer agentic health advocacy applications rely on medical ambient AI scribes to faithfully capture the most clinically relevant information from audio recordings. Standard Automatic Speech Recognition metrics like Word Error Rate (WER) treat all errors equally, and does not distinguish clinically benign phrasing variations from critical medical errors that could introduce misleading information to downstream agents and potentially cause harm. We present a pair of LLM-as-a-Judge metrics tailored for clinical conversations: Critical Medical Word Error (CMWE) capturing errors that alter the clinical meaning of the conversation by evaluating discrepancies within their surrounding conversational context, and Critical Medical Fact Error (CMFE) quantifying how these transcription discrepancies impact the user-facing take-home messages. The proposed metrics are adopted to evaluate Scribe Agent - an agentic ambient medical AI scribe system. Across 200 real-life doctor-patient medical dialogues, CMWE and CMFE not only successfully identify critical transcription errors and highlight the performance gap but also offer deeper insights for clinical decision-making. Beyond demonstrating promising results, we detail our design decisions and underlying experiments to highlight key limitations of alternatives and emphasize the need for understanding metric robustness, establishing a foundation for future fact-based LLM-as-a-Judge metric studies.",
+    "url": "https://arxiv.org/abs/2612.12392",
+    "pdf_url": "https://arxiv.org/pdf/2612.12392v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal Diffusion Language Models",
+    "authors": [
+      "Federico Melis",
+      "Thomas Bertolani",
+      "Leonardo Zini",
+      "Alberto Compagnoni",
+      "Sara Sarto",
+      "Marcella Cornia",
+      "Lorenzo Baraldi"
+    ],
+    "abstract": "Diffusion language models are emerging as a compelling alternative to autoregressive models, and their multimodal variants now address visual understanding and image generation. At inference time, however, each denoising step works in isolation, discarding the continuous representations it has just computed. Existing remedies either learn a channel across steps on text-only models, or intervene within the current step without reusing past computation. In this work, we propose Denoising Residuals, a training-free mechanism built on a simple principle: keep what the model has computed, drop when it was computed. Denoising Residuals carries each attention output to the next denoising step after subtracting the denoising progress it encodes. We show that this temporal signal differs between masked and decoded tokens, and estimate it with one clock per token state, leaving weights and architecture untouched. On five multimodal diffusion models, Denoising Residuals improves mathematical and scientific reasoning by up to 7.2 points on average and instruction following for every model, consistently improves reasoning when decoding multiple tokens per step, and can also be applied to image generation. Source code will be made publicly available.",
+    "url": "https://arxiv.org/abs/2612.11920",
+    "pdf_url": "https://arxiv.org/pdf/2612.11920v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Constraining Autoregressive Language Models to Attested Token Transitions with a Corpus-Built Graph",
+    "authors": [
+      "Ping Chen",
+      "Chengtao Lin",
+      "Wei Ding"
+    ],
+    "abstract": "Finite-corpus language modeling offers an opportunity to make local generation constraints explicit rather than learn them entirely through model parameters. We integrate Token-Merged Graphs (TMGs), deterministic transition memories that merge all occurrences of a token and retain attested directed bigrams, into autoregressive language modeling. The integration combines graph-informed embedding initialization, training-time support masking, and a word-piece trie at evaluation and decoding. The WikiText-103 graph occupies 43.4MB and covers 95.8% of shared test transitions, versus 84.3% for WikiText-2; BookCorpus demonstrates sublinear growth at approximately 1.3B-token construction scale. On PTB, WikiText-2, and WikiText-103, 93--136M-parameter models achieve covered-position constrained perplexities of 14.45, 11.61, and 13.57 with low three-seed variation. Three-seed PTB controls favor graph initialization over random and window-1 word2vec in both constrained settings, with an 8.7--13.9% reduction under TMG-only scoring; the constraint also applies after unmasked training. Our coverage-aware evaluation separates position selection from support renormalization on a fixed checkpoint. The resulting interface provides compact, inspectable corpus-specific local control and an empirical protocol for evaluating support-constrained language models.",
+    "url": "https://arxiv.org/abs/2612.12206",
+    "pdf_url": "https://arxiv.org/pdf/2612.12206v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Interpretable Specifications for Sequential Refinement of LLM Output",
+    "authors": [
+      "Samuel Chege Maina",
+      "Felermino D. M. A. Ali",
+      "Elizabeth A. Ankrah"
+    ],
+    "abstract": "Cross-lingual deployment of large language models requires adapting task instructions across languages, potentially inducing instruction interpretation drift: the loss of constraints, required elements, and prohibitions despite high surface-level semantic similarity. Detecting drift is insufficient; effective deployment requires mechanisms to repair it. We introduce Specification-Guided Output Refinement (SGOR), which improves cross-lingual instruction compliance by operating directly on generated outputs. SGOR encodes instructions as structured specifications covering task type, constraints, required elements, prohibitions, output structure, and pragmatic requirements, including implicit organizational, audience, and cultural expectations. Given a target-language output, SGOR extracts the specification, assesses compliance, identifies gaps, and iteratively refines the output using Sequential Monte Carlo sampling over causally ordered stages. Rao-Blackwellisation, adaptive tempering, compliance-gap-informed proposals, and systematic resampling improve inference efficiency under limited particle budgets. We evaluate SGOR against three controlled ablation baselines across five languages and three generator models. In matched-item comparisons using identical initial outputs, SGOR achieves the highest mean gain in instruction-following fidelity and the lowest variance. However, a simpler iterative baseline (DCI) remains competitive at approximately one-third of the cost. SGOR's advantage is concentrated in challenging cases involving low-quality initial outputs, multi-hop reasoning, and culturally grounded tasks. Moreover, achievable gains depend more on initial output quality than on the refinement strategy. These findings motivate quality-gated routing, reserving computationally expensive refinement for cases where it offers the greatest benefit.",
+    "url": "https://arxiv.org/abs/2612.11784",
+    "pdf_url": "https://arxiv.org/pdf/2612.11784v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+    "authors": [
+      "Xiaoyu Liu",
+      "Yongdong Luo",
+      "Yuhao Chen",
+      "YiFan Zhang",
+      "Minghua Wu",
+      "Xiawu Zheng",
+      "Yibo Hu",
+      "Meiguang Jin",
+      "Chaoyou Fu"
+    ],
+    "abstract": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 human-verified tasks across eight capability categories, stratified by three difficulty levels and strong versus weak inter-image dependencies. We evaluate ten representative MLLMs under four protocols: Direct, Tool, Tool Search, and Code. The tool-based protocols expose 61 single- and multi-image visual tools. Beyond final-answer accuracy, our flexible process-level evaluation measures trajectory intent, step correctness, and tool-use efficiency while accommodating equivalent operations and valid execution orders. Results reveal a substantial capability gap: the strongest model reaches only 62.86% accuracy, while specialized TWI models remain below 29%. Tool access is not uniformly beneficial, improving GPT-5.4 Thinking by 11.16 percentage points but reducing Thyme by 4.92 points. Moreover, most models severely underuse multi-image tools relative to expert trajectories, and higher-quality trajectories consistently align with better final-answer accuracy. Together, these findings show that effective TWMI depends not on tool access alone, but on an agent's ability to select and coordinate appropriate visual operations across images. Code is available at https://github.com/lxysl/TWMI-Bench.",
+    "url": "https://arxiv.org/abs/2612.13699",
+    "pdf_url": "https://arxiv.org/pdf/2612.13699v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Appearance and Voice-Attribute Embeddings for Cross-Lingual Face-Voice Association",
+    "authors": [
+      "Min-Yu Tsai",
+      "Chung-Che Wang"
+    ],
+    "abstract": "We describe our system for the Face-voice Association across LAnguages and Gender (FLAG) 2027 Challenge. We keep the baseline FOP network and change its inputs and training recipe: besides the official identity embeddings, a second group of models uses CLIP image embeddings and self-supervised WavLM hidden states, which may keep attributes shared by faces and voices. The score averages ten seeds per group plus a fixed gender-consistency term on no_gender trials. The average equal error rate is 28.24% on development (baseline 36.92%) and 33.70% on evaluation (baseline 35.32%), where only the no_gender tracks improve. Submitted code: https://github.com/Daniel-Tsai-9487/flag2027-face-voice",
+    "url": "https://arxiv.org/abs/2612.12696",
+    "pdf_url": "https://arxiv.org/pdf/2612.12696v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Active Speaker Detection in Crowded Collaborative Classroom Environments",
+    "authors": [
+      "Sebastian Janampa",
+      "Wenjing Shi",
+      "Sylvia Celedon-Pattichis",
+      "Marios Pattichis"
+    ],
+    "abstract": "Active speaker detection (ASD) is extremely challenging in real-life collaborative classroom environments. In collaborative classroom environments, students are arranged into 4 to 5 small groups of 3-5 students, who interact within their group. The classroom setup generates significant crosstalk that is not present in current ASD datasets. In this paper, we develop a new real-life classroom dataset for testing the performance of ASD models for cases with significant crosstalk from 20-25 speakers and face occlusions. We also introduce a new lightweight model, LRX-ASD, with significantly fewer parameters and requiring significantly lower computational resources than current ASD methods. We show that our proposed method performs similarly to state-of-the-art models on existing datasets, while outperforming all other methods on our real-life classroom dataset. Code available at https://github.com/SebastianJanampa/LRX-ASD",
+    "url": "https://arxiv.org/abs/2612.11818",
+    "pdf_url": "https://arxiv.org/pdf/2612.11818v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets",
+    "authors": [
+      "Roland Bertin-Johannet",
+      "Rufin VanRullen"
+    ],
+    "abstract": "Global Latent Workspace (GLW) architectures are multimodal systems that connect pretrained specialist representations through a shared latent space. Previous work has demonstrated extensive robustness to input corruption and transfer of learned capabilities, but their performance on large-scale naturalistic multimodal datasets remains insufficiently characterized. Here, we evaluate GLW at ImageNet-scale, with five heterogeneous frozen specialists across vision, language and symbolic modalities. Our benchmark covers ImageNet classification, spatially controlled class-conditioned image generation, text-to-image generation, and image captioning. To assess whether jointly learning multiple translation directions compromises performance, we compare the GLW with dedicated unidirectional baselines. GLW outperforms selected baselines in spatial control and text-to-image generation, and remains competitive with an architecture-matched ImageNet classifier and a dedicated captioning baseline. We then compare GLW with other recent shared-latent approaches, finding that GLW achieves the best results in image classification, text-to-image generation, and spatially controlled image generation, while remaining competitive in image captioning. A similar qualitative outcome is obtained on an independently established image-text-audio benchmark. Thus, we show that GLW can connect several frozen specialists across multiple modalities, and provide competitive multimodal representations on ImageNet-scale naturalistic datasets.",
+    "url": "https://arxiv.org/abs/2612.13190",
+    "pdf_url": "https://arxiv.org/pdf/2612.13190v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "IB-Mixer: Information Bottleneck Guided Model Composition for Text-Driven Human Interaction Motion Generation",
+    "authors": [
+      "Mingkang Ma",
+      "Jianfu Zhang",
+      "Liqing Zhang",
+      "Yiyi Zhang"
+    ],
+    "abstract": "A two-person motion prompt can describe an individual action precisely while leaving the shared interaction vague. A generator that follows the shared caption may then omit an action specified for one person. IB-Mixer addresses this problem when composing individual-motion and interaction-motion diffusion models. Two variational encoders compress the predictions of the frozen models into text-aware features. A learned mixer uses these features to weight the original motion predictions at each active denoising step. We evaluate cue retention by holding the person-level captions fixed and progressively removing detail from the interaction caption. Across 100 InterHuman-derived prompt groups at four weakened levels, pooled Individual Alignment rises from 0.391 to 0.506 and Overall Alignment from 0.212 to 0.282 relative to MixerMDM. On the full InterHuman/HumanML3D protocol, Overall Alignment rises from 0.335 to 0.348. With DDIM50 sampling on one RTX 4090, latency increases from 4.18 to 4.56 s.",
+    "url": "https://arxiv.org/abs/2612.12408",
+    "pdf_url": "https://arxiv.org/pdf/2612.12408v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Fully Automated Text-Image Synthesis for Robust Text-Based Person Retrieval",
+    "authors": [
+      "Delong Liu",
+      "Haiwen Li",
+      "Zhaohui Hou",
+      "Weishu Chen",
+      "Fei Su",
+      "Zhicheng Zhao"
+    ],
+    "abstract": "Text-based Person Retrieval (TPR) faces critical challenges in practical applications, including zero-shot adaptation, few-shot adaptation, and robustness issues. To address these challenges, we propose a Text-Image Pairs Synthesis (TIPS) framework, which is capable of generating high-fidelity and diverse pedestrian text-image pairs in various real-world scenarios. Firstly, two task-specific adaptations of a diffusion model are used to develop a Seed Person Image Generator (SPG) and an Identity Preservation Generator (IDPG), thus generating person image sets that preserve the same identity. Secondly, a general TIPS approach utilizing LLM-driven text prompt synthesis is constructed to produce person images in conjunction with SPG and IDPG. Meanwhile, a Multi-modal Large Language Model (MLLM) is employed to filter images to ensure data quality and generate diverse captions. Furthermore, a Test-Time Augmentation (TTA) strategy is introduced, which combines textual and visual features via dual-encoder inference to consistently improve performance without architectural modifications. Extensive experiments conducted on TPR datasets demonstrate consistent performance improvements of three representative TPR methods across zero-shot, few-shot, and generalization settings.",
+    "url": "https://arxiv.org/abs/2612.12379",
+    "pdf_url": "https://arxiv.org/pdf/2612.12379v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+    "authors": [
+      "Dingcheng Zhen",
+      "Qian Qiao",
+      "Bo Hu",
+      "Tan Yu",
+      "Xinsheng Wang"
+    ],
+    "abstract": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A key challenge is to faithfully follow the motion of each incoming frame while maintaining consistent character appearance across time, achieving real-time throughput under strict latency constraints. With Dual-Stream Asymmetric Attention, each frame query reads only the time-aligned latent from the driving stream. It also attends to the reference image, the first target frame as an attention sink, and a short window of target frames. The four denoising steps run in two pipeline stages on separate GPUs. With Stage-Local Forcing, both steps of each stage reuse the cleanest target history already in its local cache. The first step thus reads history one denoising step cleaner than its query without an extra forward pass or a cross-GPU cache transfer. Within Stage-Local Forcing, we introduce Cross-Timestep Fine-Tuning to learn this cross-timestep dependency before distillation, by jointly training on two copies of the same target sequence noised at the two timesteps of each stage. We synthesize paired training videos by animating two characters in the same scene using a shared source performance. On four RTX PRO 6000 GPUs, Loxi-Edit sustains 41 FPS at 480 x 832, with a mean steady-state latency of 397 ms per frame on a 24 fps input stream. It achieves the highest MLLM-Scores on the short- and long-video benchmarks: 4.397 and 4.372, respectively. In a blind study on 30 selected clips, its first-choice share among the three streaming methods is 64.4%",
+    "url": "https://arxiv.org/abs/2612.12697",
+    "pdf_url": "https://arxiv.org/pdf/2612.12697v2",
+    "arxiv_url": null
+  },
+  {
+    "title": "VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces",
+    "authors": [
+      "Zetong Zhao",
+      "Pengyu Wang",
+      "Benfeng Xu",
+      "Shaohan Wang",
+      "Zheren Fu",
+      "Licheng Zhang"
+    ],
+    "abstract": "Long-form video understanding remains challenging for multimodal large language models. Videos often exceed practical context windows, while question-relevant evidence is sparse, temporally dispersed, and may depend on fine-grained visual details. We find that a file-system workspace offers a simple and effective way to address these challenges. We introduce VideoFS, which materializes each video into a searchable, time-organized textual workspace that provides a low-cost representation of the full timeline. Rather than repeatedly processing the entire video, the agent iteratively searches and reads the workspace to locate relevant evidence and follows temporal addresses to navigate the timeline. Because textual materialization inevitably loses visual information, VideoFS incorporates visual verification, allowing the agent to revisit the corresponding source frames when textual evidence is insufficient. To fairly evaluate agent methods, we compare complete systems using the same backbone and tool models within each setting. Across three backbones, VideoFS matches or outperforms the strongest baselines on Video-MME v2 while maintaining low online latency, and leads the strongest baseline by 8.4 points on LVBench. Ablations show that temporal addresses improve evidence navigation, while visual verification mitigates the information loss introduced by textual materialization.",
+    "url": "https://arxiv.org/abs/2612.12509",
+    "pdf_url": "https://arxiv.org/pdf/2612.12509v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "ECO: Evidence-Centric Optimization for Robust Reasoning under Joint Audio-Visual Corruption",
+    "authors": [
+      "Kyeongha Rho",
+      "Tae Wook Haam",
+      "Jongmin Choi",
+      "Kangwook Jang",
+      "Joon Son Chung"
+    ],
+    "abstract": "Audio-visual large language models remain vulnerable when audio and video are jointly corrupted. We find that these failures lie less in the model's reasoning than in the evidence it states. The model overlooks or distorts cues that remain observable and then reasons coherently from these flawed premises, and chain-of-thought (CoT) prompting even lowers its accuracy. We propose Evidence-Centric Optimization (ECO), a two-stage training framework that targets this evidence for robust reasoning under joint input corruption. First, Corroborated CoT builds supervised fine-tuning targets from claims about the corrupted input that the paired clean input corroborates, excluding clean-only premises and reducing corruption-induced errors. Second, evidence-centric reinforcement learning branches rollouts at the evidence-reasoning boundary, credits each evidence description by the success rate of its reasoning continuations, and compares each continuation only with those sharing its evidence. An auxiliary evidence-gain term further credits evidence by how much it raises the probability of the correct answer, providing an evidence signal even when sampled outcomes tie. With all evaluation corruption types held out from training, ECO achieves the best corrupted-input accuracy on four audio-visual benchmarks without sacrificing clean accuracy, and outperforms GRPO by a larger margin on the zero-shot benchmarks.",
+    "url": "https://arxiv.org/abs/2612.11808",
+    "pdf_url": "https://arxiv.org/pdf/2612.11808v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes",
+    "authors": [
+      "Fu Li (Oracle)"
+    ],
+    "abstract": "We develop Attention Dynamics and Context Spectroscopy (ADCS), a quantitative theoretical framework that establishes contextual relationships among discrete tokens through attention dynamics and represents their evolution in a continuous frequency domain. Using complementary statistical and neural probes, we demonstrate that dataset characteristics can be quantitatively identified through their projections into probe-specific spectral response spaces. This formulation establishes a foundation for interpreting contextual information processing in large language models. We treat attention trajectories as the dynamical objects and construct normalized context line shapes from their accumulated phase response. The theory establishes continuity, order sensitivity, contraction, spectral overlap, mixture geometry, and multi-probe fingerprints. As a first application, four instruments (Bayesian, Pythia, SmolLM2, and SmolVLM) characterize 41 controlled conditions through 164 group spectra. The statistical reference distinguishes context count from statistical separation. On matched records, the probes reveal different spectral relationships among the same groups; controlled contrasts resolve statistical, textual, and visual characteristics. The measurements generalize dataset analysis from nominal diversity to complementary spectral maps. This foundation motivates context-focused LLM training, characteristic model fingerprints, and expert-resolved spectroscopy.",
+    "url": "https://arxiv.org/abs/2612.11863",
+    "pdf_url": "https://arxiv.org/pdf/2612.11863v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "V-Socrate: Socratic Multi-Agent Keyframe Selection for Long Video Understanding",
+    "authors": [
+      "Jiepeng Zhou",
+      "Huanyao Zhang",
+      "Jin Cui",
+      "Shen Li",
+      "Jiaye Lin",
+      "Yongqiang Zhao",
+      "Hongzhen Huang",
+      "Linyu Li",
+      "Guang Liu"
+    ],
+    "abstract": "Multimodal large language models encode videos as visual tokens, but hour-long inputs quickly exceed practical context and compute budgets, motivating compact, question-relevant keyframe selection as a practical strategy for long-video question answering. Many training-free selectors use one-shot relevance or coverage scores and may miss temporally sparse evidence. Iterative video agents reduce this risk but often couple evidence acquisition with answering or use proprietary LLMs as selectors, limiting open-source reproducibility. We therefore present V-Socrate, a training-free, duration-aware explore-then-verify framework that decouples candidate-frame exploration from full-resolution visual verification. In Phase I, the Selection Agent directly explores the raw video and proposes candidate frame IDs; in Phase II, an independent Reflector Agent inspects the corresponding frames at full resolution and either returns targeted feedback for re-exploration or confirms the set for the frozen downstream VLM. Experiments across three open-source VLMs on LongVideoBench and Video-MME show that V-Socrate generally improves accuracy while passing fewer frames to the downstream VLM. With Qwen3-VL-8B, it reaches 66.19 on LongVideoBench, outperforming the strongest frame-selection baseline by 3.21 points while using 12.5% fewer frames than Uniform. On Video-MME, it reaches 67.22 overall and outperforms Uniform by 1.33 points across the 1,800 medium- and long-video questions. It also outperforms existing video-agent pipelines under matched open-source backbones.",
+    "url": "https://arxiv.org/abs/2612.13126",
+    "pdf_url": "https://arxiv.org/pdf/2612.13126v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "TempoSteer: Learning to Compose Time with Lexical Direction Steering for LLM-Based Time Series Forecasting",
+    "authors": [
+      "Zihao Tan",
+      "Sijin Yu",
+      "Yaodong Wang",
+      "Xin Zhang"
+    ],
+    "abstract": "Large language models have learned broad knowledge and transferable sequence representations through large-scale pretraining. This creates new opportunities for long-term time series forecasting. However, existing methods often use fixed tokenization schemes. These schemes impose rigid temporal groupings and may separate related observations. Directly projecting numerical values into the model space also provides only a weak connection to the lexical structures learned during pretraining. As a result, the semantic priors of the LLM are not fully utilized. We propose TempoSteer, a unified framework for learning both temporal composition and lexical-space guidance. Its Learnable Temporal Interface softly composes observations into compact temporal tokens. It also synthesizes future values from the LLM hidden states. Temporal Lexical Direction Steering extracts compact temporal signatures and maps them to contrastive lexical directions. The resulting instance-specific steering captures directional change, variability, periodicity, and irregularity. Experiments on eight real-world benchmarks show that TempoSteer achieves state-of-the-art overall forecasting performance. Zero-shot evaluations further demonstrate strong cross-dataset transferability.",
+    "url": "https://arxiv.org/abs/2612.12285",
+    "pdf_url": "https://arxiv.org/pdf/2612.12285v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Mafia-MD: Forecasting Human Decisions from Multimodal Group Discussion",
+    "authors": [
+      "Daniil Storonkin",
+      "Viacheslav Naumov",
+      "Vasily Klucharev",
+      "Ilya Makarov",
+      "Andrey Savchenko"
+    ],
+    "abstract": "Mafia-MD links multimodal group discussion to subsequent actions recorded by an online Mafia platform. The corpus contains 2,937 naturally occurring Russian-language games, 93,882 audiovisual speech clips and approximately 1,438 hours of eligible speech-clip coverage. Its benchmark predicts whether a participant's first vote differs from their earlier nomination, using only observations before voting. This provides an action-based target for learning participant-aligned representations and testing what they add beyond public events and language. Target-transcript models improve a strong TabM baseline by 2.77 and 2.53 AUROC points on two same-platform, game-disjoint cohorts. Adding other-player transcripts and expanded public history through a separate branch gives a further 1.50 and 1.83 points; matched input controls show a positive speech increment on replication, while the historical estimate remains uncertain. A frozen-model audit retains a 3.53-point transcript gain on 50 exploratory account-disjoint games. The visual study tests behavioral responsiveness, capture conditions, within-person changes, temporal processing and adaptation. Visual features respond to speaking and laughter and capture recording conditions, yet their tested additions to state or transcript models give no consistent forecasting gain. The public data release contains embeddings and clip metadata. Baseline code and result summaries accompany the release. The data release is hosted at https://huggingface.co/datasets/SODA2207/MafiaMD .",
+    "url": "https://arxiv.org/abs/2612.11768",
+    "pdf_url": "https://arxiv.org/pdf/2612.11768v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Which Mandarin Speakers Should Validate a Dialect Detector? Estimating Local False Alarms at a Fixed Recall",
+    "authors": [
+      "Qiyang Sun",
+      "Bang Zeng",
+      "Yupei Li",
+      "Jiabin Xue",
+      "Hao Yang",
+      "Yannan Wang",
+      "Bj\\\"orn W. Schuller"
+    ],
+    "abstract": "Chinese encompasses many regional varieties, and Mandarin subdialects closely resemble Standard Mandarin in vocabulary and pronunciation. Retrieving regional speech from mixed archives therefore incurs Mandarin false alarms that researchers must review at a target recall. Because existing benchmarks omit Mandarin or pool all Mandarin speakers together, whether false-alarm estimates from cross-region Mandarin transfer to target-region speakers remains unclear. We design a speaker-disjoint protocol at fixed recall to diagnose validation shifts on KeSpeech using HuBERT and a Qwen3-ASR probe. At 50% recall, local and cross-region rates differ by up to 26.2 percentage points across all eight varieties on HuBERT and up to 20.6 points in two-detector audits on Jiang-Huai and Ji-Lu, reversing direction between detectors in Ji-Lu. Replacing half of Qwen's local training-negative speakers reversed this gap across all three refits, flipping which version cuts reviews above 84% local Mandarin. Fifteen local speakers per fold beat 84-109 cross-region speakers in over 91% of trials, whereas metadata and rereading proxies stay below 1%.",
+    "url": "https://arxiv.org/abs/2612.12657",
+    "pdf_url": "https://arxiv.org/pdf/2612.12657v2",
+    "arxiv_url": null
+  },
+  {
+    "title": "DGTune: Dynamic Hierarchical Gradient Aggregation for Multi-Dimensional Tutor Model Optimization",
+    "authors": [
+      "Zhiwei Zhang",
+      "Jianrong Wang",
+      "Kequan Chen",
+      "Dengcheng Hu",
+      "Jianling Li"
+    ],
+    "abstract": "Large language models are increasingly adapted to serve as tutor models that provide guidance to students. Existing tutor model training methods often optimize a single pedagogical objective or provide optimization signals for only a limited subset of pedagogical dimensions, which may enhance the targeted capabilities at the expense of others. To address this problem, we propose DGTune, a tutor model training method that jointly optimizes tutoring ability across multiple pedagogical dimensions. Building on an existing pedagogical taxonomy, DGTune models tutor response quality along multiple interrelated pedagogical dimensions and constructs a separate optimization objective for each dimension. To capture the heterogeneous gradient relationships among these objectives, DGTune further incorporates Dynamic Hierarchical Conflict-Averse Aggregation (DHCA), which dynamically groups gradients according to their similarity and performs intra- and inter-group conflict-aware aggregation. Experiments across multiple datasets demonstrate that DGTune outperforms competing methods on most evaluated pedagogical dimensions.",
+    "url": "https://arxiv.org/abs/2612.12287",
+    "pdf_url": "https://arxiv.org/pdf/2612.12287v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Sparse Gradient Merging for Test-Time Adaptation of Vision-Language Models",
+    "authors": [
+      "Nicolas Richet",
+      "Nairouz Mrabah",
+      "Ismail Ben Ayed",
+      "Eric Granger"
+    ],
+    "abstract": "Pre-trained vision-language models like CLIP exhibit strong zero-shot generalization capabilities, yet their performance degrades at test time under distribution shift. While test-time adaptation (TTA) has made considerable progress in mitigating this gap, state-of-the-art TTA methods predominantly restrict updates to normalization-layer or prompt parameters, which offer limited representational capacity and confine adaptation to a narrow subset of the model. This restriction limits the degrees of freedom available for adaptation and may be insufficient for some distribution shifts. In this paper, we introduce test-time sparse gradient merging (TTSGM), a TTA method that aggregates gradient signals from multiple text templates to select and update a sparse set of parameters over the entire vision encoder. By merging template gradients through magnitude-based selection and sign aggregation, TTSGM ranks coordinates by mean absolute normalized gradient and assigns directions from the sign of the mean normalized gradient. This enables targeted adaptation beyond normalization layers without the instability of dense updates. Extensive experiments across corrupted-image and fine-grained classification benchmarks show that TTSGM outperforms state-of-the-art TTA methods, without requiring additional learnable parameters.",
+    "url": "https://arxiv.org/abs/2612.12865",
+    "pdf_url": "https://arxiv.org/pdf/2612.12865v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+    "authors": [
+      "David Hartmann",
+      "Anna Ricarda Luther",
+      "LK Seiling",
+      "Dimitri Staufer",
+      "Manuel Tonneau",
+      "Jan Batzner"
+    ],
+    "abstract": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends on a tool, its version, and its configuration, yet published studies mostly present scores as a property of the text. As Perspective shuts down at the end of 2026 and researchers move to other instruments, we ask under which conditions published results can still be validated. We argue that a score must be identifiable (named at the version, checkpoint, or query date) and reproducible (obtainable again, or archived with its text) before its validity can be assessed. We test these conditions in three studies. First, a census of 8,215 papers with 21,729 instrument uses shows that only 11.3% of uses are identifiable and 6.8% also report the configuration needed to reproduce them; excluding in-house models, only 24% are identifiable. Second, rescoring 52 datasets with archived scores shows that proprietary instruments drift without having a version (Perspective's German scores fell by 0.32 since 2024) and that instruments hardly separate the constructs they claim to measure. Third, a survey of 177 authors shows that most recorded instrument versions but did not report them, only 37% can still reproduce their own measurements, 53% assume scores from the same instrument are comparable over time, and 23% knew of Perspective's shutdown. These findings inform ToxTrace, a reporting schema that links every score to its instrument, version or query date, configuration, and construct, and converts to existing evaluation metadata formats. We release 386 million scores on 17 million texts from 520 datasets in this schema. We discuss the results in light of AI evaluation validity, claims of measurement universality, and corporate power over evaluation infrastructure.",
+    "url": "https://arxiv.org/abs/2612.13623",
+    "pdf_url": "https://arxiv.org/pdf/2612.13623v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+    "authors": [
+      "Zhicheng Zheng",
+      "Cheng Zhang",
+      "Shengping Yu",
+      "Tianxiang Zhao"
+    ],
+    "abstract": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we call the block boundary curse. After fine-tuning three block diffusion models, reverse accuracy on the same facts drops from 68-82% within a block to at most 0.8% across blocks. Under block-causal training, no loss predicts an earlier block from later text. Reordering fixes add this loss, but models complete partly masked targets from visible fragments. By contrast, mask-based fixes let earlier blocks attend forward, but in two-stream training with clean and noisy copies, later clean blocks already read the entity and echo it back. We propose FoldBlock, a fine-tuning method that mixes unchanged documents with single-stream reverse views. Each reverse view has no clean copy and folds a subsampled, shuffled set of later sentences before a heavily masked target block. Inference adds no parameters and keeps the native block-causal mask, decoder, and prefix KV cache. On six benchmarks, FoldBlock raises overall reverse recall from 0.8-5.3% to 55.7-63.1%, beating all native-mask baselines while keeping forward recall.",
+    "url": "https://arxiv.org/abs/2612.13531",
+    "pdf_url": "https://arxiv.org/pdf/2612.13531v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
+    "authors": [
+      "Abhinav Madahar",
+      "Emanuele La Malfa"
+    ],
+    "abstract": "An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and multilingual concept papers, we consider what adult aphasia patients demonstrated: specific mature cognitive capacities can survive severe linguistic impairment, particularly of grammar. Paediatric cases are outside our scope, leaving open whether language was necessary for acquiring those capacities. The adult cases do not establish a neural model's internal mechanism. We take no position on whether other research establishes that particular agents do not reason in language. Our argument is scoped to these adult cases and their implications: evaluation methodologies need not assume that reasoning within the model's layers takes place in natural language.",
+    "url": "https://arxiv.org/abs/2612.11743",
+    "pdf_url": "https://arxiv.org/pdf/2612.11743v1",
+    "arxiv_url": null
+  }
+]
