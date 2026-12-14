@@ -6673,5 +6673,540 @@
     "abstract": "",
     "arxiv_url": "",
     "arxiv_checked": true
+  },
+  "dualdriveahierarchicalfusionframeworkfordualmodelsafetyenhancedautonomousdriving": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualexpertnetdisparityawaresemanticdetailcomplementarityforcamouflagedobjectdetection": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualgeometrypriorfrequencynonlineargraphconvolutionalnetworkforhumanactionrecognition": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualgrainedroutingguidedmultiloraexpertsformultilinguallowresourcespeechrecognition": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualgranularityintracranialhemorrhagedetectionbasedonmultipleinstancelearning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualgraphprotocolinteractionawareflowrepresentationforaccurateunidirectionalencryptedtrafficclassification": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualguardtwostagealignmentpreservationforsafepeft": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualguidedgenerativeframeinterpolation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualguidedmultigranularityimplicitalignmentnetworkformedicalvisualquestionanswering": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualmodelinformationbasedcsireconstructioninhybridbeamformingmimoofdmsystems": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualpathcompressionforrealtimemultimodalclickbaitdetectionquantizationanddistillation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualpathjndanewframeworkforrobustandimperceptibleimagewatermarking": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualpathlatentdiffusionwithmultitaskinteractionforcttopettranslationandtumorsegmentation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualperspectivemultimodalsentimentanalysiswithmoefusionrepresentationlearningviasemanticresonanceanddivergence": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualregularizediterativeadaptiveapproachfordoaspectrumreconstructioninlimitedanglesector": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualspaceknowledgedistillationwithkeyquerymatchingforlargelanguagemodelswithvocabularymismatch": {
+    "abstract": "Large language models (LLMs) achieve state-of-the-art (SOTA) performance across language tasks, but are costly to deploy due to their size and resource demands. Knowledge Distillation (KD) addresses this by training smaller Student models to mimic larger Teacher models, improving efficiency without significant performance loss. Dual-Space Knowledge Distillation with Cross-Model Attention (DSKD-CMA) has emerged as a SOTA method for KD between LLMs with distinct tokenizers, yet its internal workings remain largely opaque. In this work, we systematically analyse the attention mechanism of DSKD-CMA through manual token alignment probing and heatmap visualisations, revealing both strengths and limitations. Building on this, we introduce a novel method, DSKD-CMA-GA, based on Generative Adversarial (GA) learning, to address the mismatched distributions between the keys and queries computed from distinct models. Experiments show modest but consistent ROUGE-L gains in text generation quality, particularly on out-of-distribution data (+0.37 on average), narrowing the gap between cross- and same-tokenizer KD.",
+    "arxiv_url": "https://arxiv.org/abs/2603.22056v2",
+    "arxiv_checked": true
+  },
+  "dualsteghighcapacityprovablysecuretextsteganographyinasymmetricresourcescenarioviadualscalellms": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dualstrategyenhancedconbimambaforneuralspeakerdiarization": {
+    "abstract": "Conformer and Mamba have achieved strong performance in speech modeling but face limitations in speaker diarization. Mamba is efficient but struggles with local details and nonlinear patterns. Conformer's self-attention incurs high memory overhead for long speech sequences and may cause instability in long-range dependency modeling. These limitations are critical for diarization, which requires both precise modeling of local variations and robust speaker consistency over extended spans. To address these challenges, we first apply ConBiMamba for speaker diarization. We follow the Pyannote pipeline and propose the Dual-Strategy-Enhanced ConBiMamba neural speaker diarization system. ConBiMamba integrates the strengths of Conformer and Mamba, where Conformer's convolutional and feed-forward structures are utilized to improve local feature extraction. By replacing Conformer's self-attention with ExtBiMamba, ConBiMamba efficiently handles long audio sequences while alleviating the high memory cost of self-attention. Furthermore, to address the problem of the higher DER around speaker change points, we introduce the Boundary-Enhanced Transition Loss to enhance the detection of speaker change points. We also propose Layer-wise Feature Aggregation to enhance the utilization of multi-layer representations. The system is evaluated on six diarization datasets and achieves state-of-the-art performance on four of them. The source code of our study is available at https://github.com/lz-hust/DSE-CBM.",
+    "arxiv_url": "https://arxiv.org/abs/2601.19472v1",
+    "arxiv_checked": true
+  },
+  "dualstreamfeaturefusionforspoofingdetectionunderaliasedinterferenceinuavcommunications": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "duotrackerconfidenceroutedeyetrackingfordigitalbiomarkersinclinicalscreening": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "duststormanomalydetectiononmarswitheventcamera": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dvpaligndualflowvisualgraphencodingwithdiagnosticdrivenpromptalignmentformedicalreportgeneration": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dvtaddiscriminativevisiontransformersforscalableunsupervisedanomalydetectionviasimpleselfdistillation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dwcpodynamicweightconstraintsformodelbasedpolicyoptimizationviawassersteinpolicyimprovementbounds": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dyinanddswipedifferentiablevariantsofclassicalfundamentalfrequencyestimators": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dylutuieadynamiclookuptableparadigmforefficientunderwaterimageenhancement": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynabitstokenawareweightactivationquantizationforlargevisionlanguagemodels": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicadaptivewaveletstatespacemodelforefficientlowlightimageenhancement": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicattentionawareshapingforoutofdistributiondetection": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicautomatonrefinementandplanningfornonmarkovianrl": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicbalancedcrossmodalattentionwithgatedsequencerestorationtowardsrobustmultimodalsentimentanalysis": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicbasisgenerationandmultiscalegaussianresponsefusionforrobustpointcloudregistration": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicbitplanearithmeticcodingmethodforquantizedspectralcoefficientsinusac": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicestimationlosscontrolinvariationalquantumsensingviaonlineconformalinference": {
+    "abstract": "Quantum sensing exploits non-classical effects to overcome limitations of classical sensors, with applications ranging from gravitational-wave detection to nanoscale imaging. However, practical quantum sensors built on noisy intermediate-scale quantum (NISQ) devices face significant noise and sampling constraints, and current variational quantum sensing (VQS) methods lack rigorous performance guarantees. This paper proposes an online control framework for VQS that dynamically updates the variational parameters while providing deterministic error bars on the estimates. By leveraging online conformal inference techniques, the approach produces sequential estimation sets with a guaranteed long-term risk level. Experiments on a quantum magnetometry task confirm that the proposed dynamic VQS approach maintains the required reliability over time, while still yielding precise estimates. The results demonstrate the practical benefits of combining variational quantum algorithms with online conformal inference to achieve reliable quantum sensing on NISQ devices.",
+    "arxiv_url": "https://arxiv.org/abs/2505.23389v1",
+    "arxiv_checked": true
+  },
+  "dynamicexplainablerecommendationwithmultifeatureandpersonalizedtesttimeinference": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicfeatureselectiononvariablefeaturesetsusingfeaturesoffeatures": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicfrequencydomaincurriculumlearninganovelframeworkforadaptiveimageforgerydetection": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicfusionforlargelanguagemodelscompression": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicgatingfusionandmultimodalcontrastivelearningforgraphbaseddiseasediagnosis": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicintrainterpartitionlearningforbuildingreconstructionfrompointclouds": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamickalmanfusionforrobustcontinuoussignlanguagerecognition": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamiclanguageadaptationandcollaborativememorymodelingforvisionlanguagetracking": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicmultiexpertprojectorswithstabilizedroutingformultilingualspeechrecognition": {
+    "abstract": "Recent advances in LLM-based ASR connect frozen speech encoders with Large Language Models (LLMs) via lightweight projectors. While effective in monolingual settings, a single projector struggles to capture the diverse acoustic-to-semantic mappings required for multilingual ASR. To address this, we propose SMEAR-MoE, a stabilized Mixture-of-Experts projector that ensures dense gradient flow to all experts, preventing expert collapse while enabling cross-lingual sharing. We systematically compare monolithic, static multi-projector, and dynamic MoE designs across four Indic languages (Hindi, Marathi, Tamil, Telugu). Our SMEAR-MoE achieves strong performance, delivering upto a 7.6% relative WER reduction over the single-projector baseline, while maintaining comparable runtime efficiency. Analysis of expert routing further shows linguistically meaningful specialization, with related languages sharing experts. These results demonstrate that stable multi-expert projectors are key to scalable and robust multilingual ASR.",
+    "arxiv_url": "https://arxiv.org/abs/2601.19451v1",
+    "arxiv_checked": true
+  },
+  "dynamicmultipathlearningforoutofdistributionnodeclassificationonheterophilicgraph": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicnoiseawaremultiloraframeworktowardsrealworldaudiodeepfakedetection": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicprototyperefinementforoutofdistributiondetectionbalancingcompactnessanddiversity": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicpuncturepositioningdetectionforthyroidnodulesvialocalglobaltemporalfusion": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicselfdistillationformerforweaklysupervisedsemanticsegmentation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicsemanticpathroutingwithlearnablepriorsforimagecaptioning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicsequencingandgnnbasedpostedpricedesignforcombinatorialauctions": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicspectrogramanalysiswithlocalawaregraphnetworksforaudioantispoofing": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicspikeandslabparticlefilteringfortopologytracking": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicstatespacemodelsforcrossmodalityfusion": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicsummarygenerationforinterpretablemultimodaldepressiondetection": {
+    "abstract": "Depression remains widely underdiagnosed and undertreated because stigma and subjective symptom ratings hinder reliable screening. To address this challenge, we propose a coarse-to-fine, multi-stage framework that leverages large language models (LLMs) for accurate and interpretable detection. The pipeline performs binary screening, five-class severity classification, and continuous regression. At each stage, an LLM produces progressively richer clinical summaries that guide a multimodal fusion module integrating text, audio, and video features, yielding predictions with transparent rationale. The system then consolidates all summaries into a concise, human-readable assessment report. Experiments on the E-DAIC and CMDC datasets show significant improvements over state-of-the-art baselines in both accuracy and interpretability.",
+    "arxiv_url": "https://arxiv.org/abs/2604.11334v1",
+    "arxiv_checked": true
+  },
+  "dynamicafaphotoplethysmographybasedatrialfibrillationburdenevolutionmodelinapostablationcohort": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynamicalisometrybasedrigorousfairneuralarchitecturesearch": {
+    "abstract": "Recently, the weight-sharing technique has significantly speeded up the training and evaluation procedure of neural architecture search. However, most existing weight-sharing strategies are solely based on experience or observation, which makes the searching results lack interpretability and rationality. In addition, due to the negligence of fairness, current methods are prone to make misjudgments in module evaluation. To address these problems, we propose a novel neural architecture search algorithm based on dynamical isometry. We use the fix point analysis method in the mean field theory to analyze the dynamics behavior in the steady state random neural network, and how dynamic isometry guarantees the fairness of weight-sharing based NAS. Meanwhile, we prove that our module selection strategy is rigorous fair by estimating the generalization error of all modules with well-conditioned Jacobian. Extensive experiments show that, with the same size, the architecture searched by the proposed method can achieve state-of-the-art top-1 validation accuracy on ImageNet classification. In addition, we demonstrate that our method is able to achieve better and more stable training performance without loss of generality.",
+    "arxiv_url": "https://arxiv.org/abs/2307.02263v2",
+    "arxiv_checked": true
+  },
+  "dynamicallyslimmablespeechenhancementnetworkwithmetricguidedtraining": {
+    "abstract": "To further reduce the complexity of lightweight speech enhancement models, we introduce a gating-based Dynamically Slimmable Network (DSN). The DSN comprises static and dynamic components. For architecture-independent applicability, we introduce distinct dynamic structures targeting the commonly used components, namely, grouped recurrent neural network units, multi-head attention, convolutional, and fully connected layers. A policy module adaptively governs the use of dynamic parts at a frame-wise resolution according to the input signal quality, controlling computational load. We further propose Metric-Guided Training (MGT) to explicitly guide the policy module in assessing input speech quality. Experimental results demonstrate that the DSN achieves comparable enhancement performance in instrumental metrics to the state-of-the-art lightweight baseline, while using only 73% of its computational load on average. Evaluations of dynamic component usage ratios indicate that the MGT-DSN can appropriately allocate network resources according to the severity of input signal distortion.",
+    "arxiv_url": "https://arxiv.org/abs/2510.11395v4",
+    "arxiv_checked": true
+  },
+  "dynamicmwithdualstagesparsityandcrossscalestructuralcoherenceforgeneralizedindustrialanomalydetection": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dynapredictalternatingpredictiveandrealiterationforefficientdeepreinforcementlearningtraining": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dyndetectdynamicroutingforrobustmultimodalmediamanipulationdetectionandgrounding": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dypanetefficienteventdriveneyetrackingviadynamicpathadaptationandroifiltering": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "dywpesignalawaredynamicwaveletpositionalencodingfortimeseriestransformers": {
+    "abstract": "Existing positional encoding methods in transformers are fundamentally signal-agnostic, deriving positional information solely from sequence indices while ignoring the underlying signal characteristics. This limitation is particularly problematic for time series analysis, where signals exhibit complex, non-stationary dynamics across multiple temporal scales. We introduce Dynamic Wavelet Positional Encoding (DyWPE), a novel signal-aware framework that generates positional embeddings directly from input time series using the Discrete Wavelet Transform (DWT). Comprehensive experiments on ten diverse time series datasets demonstrate that DyWPE consistently outperforms state-of-the-art positional encoding methods, with particularly significant improvements on longer sequences and complex biomedical signals.",
+    "arxiv_url": "https://arxiv.org/abs/2509.14640v2",
+    "arxiv_checked": true
+  },
+  "e2camedgeenhancedprototypebasedclassactivationmapforweaklysupervisedmedicalimagesegmentation": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "e2eaecimplementinganendtoendneuralnetworklearningapproachforacousticechocancellation": {
+    "abstract": "We propose a novel neural network-based end-to-end acoustic echo cancellation (E2E-AEC) method capable of streaming inference, which operates effectively without reliance on traditional linear AEC (LAEC) techniques and time delay estimation. Our approach includes several key strategies: First, we introduce and refine progressive learning to gradually enhance echo suppression. Second, our model employs knowledge transfer by initializing with a pre-trained LAECbased model, harnessing the insights gained from LAEC training. Third, we optimize the attention mechanism with a loss function applied on attention weights to achieve precise time alignment between the reference and microphone signals. Lastly, we incorporate voice activity detection to enhance speech quality and improve echo removal by masking the network output when near-end speech is absent. The effectiveness of our approach is validated through experiments conducted on public datasets.",
+    "arxiv_url": "https://arxiv.org/abs/2601.16774v1",
+    "arxiv_checked": true
+  },
+  "e3mmdtapredictingdrugtargetaffinitybycombininge3fpfingerprintsandmultimodalfusion": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "earlypredictionmethodforlearnersatriskbasedonmultisourcefeaturefusion": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "easyturnintegratingacousticandlinguisticmodalitiesforrobustturntakinginfullduplexspokendialoguesystems": {
+    "abstract": "Full-duplex interaction is crucial for natural human-machine communication, yet remains challenging as it requires robust turn-taking detection to decide when the system should speak, listen, or remain silent. Existing solutions either rely on dedicated turn-taking models, most of which are not open-sourced. The few available ones are limited by their large parameter size or by supporting only a single modality, such as acoustic or linguistic. Alternatively, some approaches finetune LLM backbones to enable full-duplex capability, but this requires large amounts of full-duplex data, which remain scarce in open-source form. To address these issues, we propose Easy Turn, an open-source, modular turn-taking detection model that integrates acoustic and linguistic bimodal information to predict four dialogue turn states: complete, incomplete, backchannel, and wait, accompanied by the release of Easy Turn trainset, a 1,145-hour speech dataset designed for training turn-taking detection models. Compared to existing open-source models like TEN Turn Detection and Smart Turn V2, our model achieves state-of-the-art turn-taking detection accuracy on our open-source Easy Turn testset. The data and model will be made publicly available on GitHub.",
+    "arxiv_url": "https://arxiv.org/abs/2509.23938v1",
+    "arxiv_checked": true
+  },
+  "eats2enablingefficientandaccuratetrajectorysimilaritycomputationviaselftraining": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "ebadgsdeblurringgaussiansplattingwitheventdrivenbundleadjustment": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "ebcfstricterrorboundedcompressionofnumericalclimatedatawithdiscretenormalizingflows": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "ebevtrackestimatedbirdseyeviewformultiobjecttracking": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "ecgtransnetintrainterleadfeatureintegrationwithproxyguidedlearningfor12leadecgclassification": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "ecgagentondevicetoolcallingagentforecgmultiturndialogue": {
+    "abstract": "Recent advances in Multimodal Large Language Models have rapidly expanded to electrocardiograms, focusing on classification, report generation, and single-turn QA tasks. However, these models fall short in real-world scenarios, lacking multi-turn conversational ability, on-device efficiency, and precise understanding of ECG measurements such as the PQRST intervals. To address these limitations, we introduce ECG-Agent, the first LLM-based tool-calling agent for multi-turn ECG dialogue. To facilitate its development and evaluation, we also present ECG-Multi-Turn-Dialogue (ECG-MTD) dataset, a collection of realistic user-assistant multi-turn dialogues for diverse ECG lead configurations. We develop ECG-Agents in various sizes, from on-device capable to larger agents. Experimental results show that ECG-Agents outperform baseline ECG-LLMs in response accuracy. Furthermore, on-device agents achieve comparable performance to larger agents in various evaluations that assess response accuracy, tool-calling ability, and hallucinations, demonstrating their viability for real-world applications.",
+    "arxiv_url": "https://arxiv.org/abs/2601.20323v1",
+    "arxiv_checked": true
+  },
+  "echofrequencyawarehierarchicalencodingforvariablelengthsignals": {
+    "abstract": "Pre-trained foundation models have demonstrated remarkable success in audio, vision and language, yet their potential for general machine signal modeling with arbitrary sampling rates-covering acoustic, vibration, and other industrial sensor data-remains under-explored. In this work, we propose a novel foundation model ECHO that integrates an advanced band-split architecture with frequency positional embeddings, enabling spectral localization across arbitrary sampling configurations. Moreover, the model incorporates sliding patches to support inputs of variable length without padding or cropping, producing a concise embedding that retains both temporal and spectral fidelity and naturally extends to streaming scenarios. We evaluate our method on various kinds of machine signal datasets, including previous DCASE task 2 challenges (2020-2025), and widely-used industrial signal corpora. Experimental results demonstrate consistent state-of-the-art performance in machine signal anomaly detection and fault classification, confirming the effectiveness and generalization capability of the proposed model. We open-sourced ECHO on https://github.com/yucongzh/ECHO.",
+    "arxiv_url": "https://arxiv.org/abs/2508.14689v4",
+    "arxiv_checked": true
+  },
+  "echofakeareplayawaredatasetforpracticalspeechdeepfakedetection": {
+    "abstract": "The growing prevalence of speech deepfakes has raised serious concerns, particularly in real-world scenarios such as telephone fraud and identity theft. While many anti-spoofing systems have demonstrated promising performance on lab-generated synthetic speech, they often fail when confronted with physical replay attacks-a common and low-cost form of attack used in practical settings. Our experiments show that models trained on existing datasets exhibit severe performance degradation, with average accuracy dropping to 59.6% when evaluated on replayed audio. To bridge this gap, we present EchoFake, a comprehensive dataset comprising more than 120 hours of audio from over 13,000 speakers, featuring both cutting-edge zero-shot text-to-speech (TTS) speech and physical replay recordings collected under varied devices and real-world environmental settings. Additionally, we evaluate three baseline detection models and show that models trained on EchoFake achieve lower average EERs across datasets, indicating better generalization. By introducing more practical challenges relevant to real-world deployment, EchoFake offers a more realistic foundation for advancing spoofing detection methods.",
+    "arxiv_url": "https://arxiv.org/abs/2510.19414v2",
+    "arxiv_checked": true
+  },
+  "echoragatwostageframeworkforaudiotextretrievalandtemporalgrounding": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "echotrafficcrossmodalfeatureaugmentationfortraffictransformerpretraining": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "ecmenhancingcompressibilityofquantizedvisionencoderandllmforlargevisionlanguagemodels": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "economicallyconstrainedcycleconsistentgenerativenetworksforriskneutraldensityestimationcrisisrobustpricingandhedging": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "edbnetentropydualbranchnetworkforfewshottextclassification": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "edgecollaborativegaussiansplattingwithintegratedrenderingandcommunication": {
+    "abstract": "Gaussian splatting (GS) struggles with degraded rendering quality on low-cost devices. To address this issue, we present edge collaborative GS (ECO-GS), where each user can switch between a local small GS model to guarantee timeliness and a remote large GS model to guarantee fidelity. However, deciding how to engage the large GS model is nontrivial, due to the interdependency between rendering requirements and resource conditions. To this end, we propose integrated rendering and communication (IRAC), which jointly optimizes collaboration status (i.e., deciding whether to engage large GS) and edge power allocation (i.e., enabling remote rendering) under communication constraints across different users by minimizing a newly-derived GS switching function. Despite the nonconvexity of the problem, we propose an efficient penalty majorization minimization (PMM) algorithm to obtain the critical point solution. Furthermore, we develop an imitation learning optimization (ILO) algorithm, which reduces the computational time by over 100x compared to PMM. Experiments demonstrate the superiority of PMM and the real-time execution capability of ILO.",
+    "arxiv_url": "https://arxiv.org/abs/2510.22718v2",
+    "arxiv_checked": true
+  },
+  "edgeawarescalepredictionfor3dgaussiansplatting": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "edgeposeselectiveandadaptivediffusionfilteringforrealtimehumanposeestimationonedgedevices": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "edgespotefficientandhighperformancefewshotmodelforkeywordspotting": {
+    "abstract": "We introduce an efficient few-shot keyword spotting model for edge devices, EdgeSpot, that pairs an optimized version of a BC-ResNet-based acoustic backbone with a trainable Per-Channel Energy Normalization frontend and lightweight temporal self-attention. Knowledge distillation is utilized during training by employing a self-supervised teacher model, optimized with Sub-center ArcFace loss. This study demonstrates that the EdgeSpot model consistently provides better accuracy at a fixed false-alarm rate (FAR) than strong BC-ResNet baselines. The largest variant, EdgeSpot-4, improves the 10-shot accuracy at 1% FAR from 73.7% to 82.0%, which requires only 29.4M MACs with 128k parameters.",
+    "arxiv_url": "https://arxiv.org/abs/2601.16316v1",
+    "arxiv_checked": true
+  },
+  "editmemenhancingmultihopfactverificationviaeditablememory": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "editsenhancingdatasetdistillationwithimplicittextualsemantics": {
+    "abstract": "Dataset distillation aims to synthesize a compact dataset from the original large-scale one, enabling highly efficient learning while preserving competitive model performance. However, traditional techniques primarily capture low-level visual features, neglecting the high-level semantic and structural information inherent in images. In this paper, we propose EDITS, a novel framework that exploits the implicit textual semantics within the image data to achieve enhanced distillation. First, external texts generated by a Vision Language Model (VLM) are fused with image features through a Global Semantic Query module, forming the prior clustered buffer. Local Semantic Awareness then selects representative samples from the buffer to construct image and text prototypes, with the latter produced by guiding a Large Language Model (LLM) with meticulously crafted prompt. Ultimately, Dual Prototype Guidance strategy generates the final synthetic dataset through a diffusion model. Extensive experiments confirm the effectiveness of our method.Source code is available in: https://github.com/einsteinxia/EDITS.",
+    "arxiv_url": "https://arxiv.org/abs/2509.13858v2",
+    "arxiv_checked": true
+  },
+  "edngaussianedgedirecteddensificationwithcovariancenarrowingforblurrobust3dgaussiansplatting": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "edpotransenhanceddirectpreferenceoptimizationformachinetranslationbetweenlowresourcelanguageandchinesewithlimitedmonolingualdata": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "edugestureadatasetofteachershandgesturestowardpedagogicalintentions": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "eecgmilecgbasedemotionrecognitionviatimeawaremultipleinstancelearning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "eegandeyetrackingdrivendynamictargetspeakerextractionwithspontaneousattentionswitching": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "eegauditoryattentiondecoding2026challengeoverview": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "eegmotorimageryclassificationwiththreebranchfusionandmultiaxispositionalencoding": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "eegbasedvisualizationofbrainperceivedstimulationimages": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "eeglunetfastanddiscriminativeeegrepresentationlearninginludecomposedspace": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "eegseegraphinterpretingfunctionalconnectivitydisruptionsindementiasviasparseexplanatorydynamiceeggraphlearning": {
+    "abstract": "Robust and interpretable dementia diagnosis from noisy, non-stationary electroencephalography (EEG) is clinically essential yet remains challenging. To this end, we propose SeeGraph, a Sparse-Explanatory dynamic EEG-graph network that models time-evolving functional connectivity and employs a node-guided sparse edge mask to reveal the connections that drive diagnostic decisions, while remaining robust to noise and cross-site variability. SeeGraph comprises four components: (1) a dual-trajectory temporal encoder that models dynamic EEG with two streams, where node signals capture regional oscillations and edge signals capture interregional coupling; (2) a topology-aware positional encoder that derives graph-spectral Laplacian coordinates from the fused connectivity and augments node embeddings; (3) a node-guided sparse explanatory edge mask that gates the connectivity into a compact subgraph; and (4) a gated graph predictor that operates on the sparsified graph. The framework is trained using cross-entropy loss together with a sparsity regularizer on the mask, yielding noise-robust and interpretable diagnoses. The effectiveness of SeeGraph is validated on public and in-house EEG cohorts, including patients with neurodegenerative dementias and healthy controls, under both raw and noise-perturbed conditions. Its sparse, node-guided explanations highlight disease-relevant connections and align with established clinical findings on functional connectivity alterations, thereby offering transparent cues for neurological evaluation.",
+    "arxiv_url": "https://arxiv.org/abs/2603.16895v1",
+    "arxiv_checked": true
+  },
+  "eendsaaenrollmentlessmainspeakervoiceactivitydetectionusingselfattentionattractors": {
+    "abstract": "Voice activity detection (VAD) is essential in speech-based systems, but traditional methods detect only speech presence without identifying speakers. Target-speaker VAD (TS-VAD) extends this by detecting the speech of a known speaker using a short enrollment utterance, but this assumption fails in open-domain scenarios such as meetings or customer service calls, where the main speaker is unknown. We propose EEND-SAA, an enrollment-less, streaming-compatible framework for main-speaker VAD, which identifies the primary speaker without prior knowledge. Unlike TS-VAD, our method determines the main speaker as the one who talks more steadily and clearly, based on speech continuity and volume. We build our model on EEND using two self-attention attractors in a Transformer and apply causal masking for real-time use. Experiments on multi-speaker LibriSpeech mixtures show that EEND-SAA reduces main-speaker DER from 6.63% to 3.61% and improves F1 from 0.9667 to 0.9818 over the SA-EEND baseline, achieving state-of-the-art performance under conditions involving speaker overlap and noise.",
+    "arxiv_url": "https://arxiv.org/abs/2509.11957v1",
+    "arxiv_checked": true
+  },
+  "efbookcodebookbasedeegfnirsmultimodalfusionnetwork": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "effectofpropagationdelaysoncellfreemassivemimosystems": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "efficientandeffectiveuniversaladversarialattackagainstvisionlanguagepretrainingmodels": {
+    "abstract": "Vision-language pre-training (VLP) models, trained on large-scale image-text pairs, have become widely used across a variety of downstream vision-and-language (V+L) tasks. This widespread adoption raises concerns about their vulnerability to adversarial attacks. Non-universal adversarial attacks, while effective, are often impractical for real-time online applications due to their high computational demands per data instance. Recently, universal adversarial perturbations (UAPs) have been introduced as a solution, but existing generator-based UAP methods are significantly time-consuming. To overcome the limitation, we propose a direct optimization-based UAP approach, termed DO-UAP, which significantly reduces resource consumption while maintaining high attack performance. Specifically, we explore the necessity of multimodal loss design and introduce a useful data augmentation strategy. Extensive experiments conducted on three benchmark VLP datasets, six popular VLP models, and three classical downstream tasks demonstrate the efficiency and effectiveness of DO-UAP. Specifically, our approach drastically decreases the time consumption by 23-fold while achieving a better attack performance.",
+    "arxiv_url": "https://arxiv.org/abs/2410.11639v2",
+    "arxiv_checked": true
+  },
+  "efficientandglobalinteractionawareretrainingfreetokenpruningforvisiontransformers": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "efficientandscalabletobitgaussianprocessregressionformodelingairqualitydata": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "efficientaudiotransformerandaasistforenvironmentsounddeepfakedetectionintheesdd2026challenge": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "efficientaudiovisualinferenceviatokenclusteringandmodalityfusion": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "efficientcategorylevel6dposeestimationviaposeawarefeaturelearning": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
+  },
+  "efficientcnnsviapassivefilterpruning": {
+    "abstract": "Convolutional neural networks (CNNs) have shown state-of-the-art performance in various applications. However, CNNs are resource-hungry due to their requirement of high computational complexity and memory storage. Recent efforts toward achieving computational efficiency in CNNs involve filter pruning methods that eliminate some of the filters in CNNs based on the \\enquote{importance} of the filters. The majority of existing filter pruning methods are either \"active\", which use a dataset and generate feature maps to quantify filter importance, or \"passive\", which compute filter importance using entry-wise norm of the filters without involving data. Under a high pruning ratio where large number of filters are to be pruned from the network, the entry-wise norm methods eliminate relatively smaller norm filters without considering the significance of the filters in producing the node output, resulting in degradation in the performance. To address this, we present a passive filter pruning method where the filters are pruned based on their contribution in producing output by considering the operator norm of the filters. The proposed pruning method generalizes better across various CNNs compared to that of the entry-wise norm-based pruning methods. In comparison to the existing active filter pruning methods, the proposed pruning method is at least 4.5 times faster in computing filter importance and is able to achieve similar performance compared to that of the active filter pruning methods. The efficacy of the proposed pruning method is evaluated on audio scene classification and image classification using various CNNs architecture such as VGGish, DCASE21_Net, VGG-16 and ResNet-50.",
+    "arxiv_url": "https://arxiv.org/abs/2304.02319v1",
+    "arxiv_checked": true
+  },
+  "efficientdepressiondetectionfromspeechvialanguageindependentpromptdrivenreprogramming": {
+    "abstract": "",
+    "arxiv_url": "",
+    "arxiv_checked": true
   }
 }
