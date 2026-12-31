@@ -1,0 +1,826 @@
+[
+  {
+    "title": "Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction",
+    "authors": [
+      "Enzhi Zhou",
+      "Jiayi Zhou",
+      "Ruixiang Zhao",
+      "Yuandong Yang",
+      "Jiangkai Wu",
+      "Jincenzi Wu",
+      "Hualei Wang",
+      "Renhe Sun",
+      "Wuxuan Shi",
+      "Zihang Liu",
+      "Junan Lin",
+      "Changhao Zhang",
+      "Yongshuo Zhang",
+      "Nanjun Yu",
+      "Yuqian Ying",
+      "Yongxiang Xie",
+      "Zitong Wang",
+      "Bowen Sun",
+      "Kexin Shi",
+      "Chenfan Qu",
+      "Tong Niu",
+      "Jingjing Liu",
+      "Jinzhen Lin",
+      "Dong Fan",
+      "Hengshuo Chu",
+      "Yuhui Chen",
+      "Jian Liu",
+      "Yuge Huang",
+      "Junliang Xing",
+      "Yuntao Wang",
+      "Weiqiang Wang",
+      "Yanmei Liu",
+      "Chun Yu",
+      "Yuanchun Shi"
+    ],
+    "abstract": "Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction latency arose from one-second input chunks, natural-language delegation of every tool request to the backend, and delays between video frame arrival and sampling. Streaming audiovisual understanding remained challenging when recalling earlier sounds, timing alerts, or distinguishing acknowledgments from interruptions. Realtime-Venus-Omni-1.5 is a 9B model that retains the dual-loop architecture of Realtime-Venus-Omni. We shorten input chunks from 1 s to 500 ms and synchronize speech synthesis with turn-taking decisions. Native tool calling lets the frontend invoke available tools without an extra round of backend inference. At the system level, OmniBus optimizes transport to ensure timely delivery of audiovisual inputs, further reducing interaction latency. A unified data pipeline covers offline, streaming, and proactive QA, full-duplex dialogue, and asynchronous task delegation. Duplex State Transition Learning (Duplex-STL) teaches when to speak, continue, or yield. OmniStream Memory extends vision-driven memory by retaining audio and visual tokens independently. On Full-Duplex-Bench v1, Realtime-Venus-Omni-1.5 reduces mean turn-taking latency from 1.87 to 0.82 s relative to its predecessor. On Full-Duplex-Bench v3, it ranks first among evaluated open-source models with 69.0% Pass@1 for tool use with streaming speech. Realtime-Venus-Omni-1.5 outperforms Qwen3-Omni on seven of eight video understanding benchmarks and GPT-Realtime-2 on all five online video interaction benchmarks.",
+    "url": "https://arxiv.org/abs/2612.45903",
+    "pdf_url": "https://arxiv.org/pdf/2612.45903v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+    "authors": [
+      "Kuang Wang",
+      "Yunxin Li",
+      "Zhaokai Sun",
+      "Zhenyu Liu",
+      "Yitian Rong",
+      "Longteng Zhao",
+      "Taihua Chen",
+      "Xuanyu Zhang",
+      "Yunrong Ma",
+      "Shuhan Zhang",
+      "Zhengjun Yue",
+      "Baotian Hu",
+      "Min Zhang",
+      "Haizhou Li"
+    ],
+    "abstract": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech Rollout then combines these contexts with synthesized speech timing to synchronize dialogue with the unfolding video, grounding each participant's decisions in what they have seen and heard so far. The resulting VisualFD-27k comprises 27.3K hours of full-duplex interaction across nearly 600K dialogues grounded in 300K real-world videos, with balanced coverage of Chinese and English. Beyond scale, VisualFD-27k captures how visual events reshape ongoing dialogue through interruptions and mid-utterance self-revisions. These behaviors occur in 80.8% of dialogues, with 95.5% of interruptions visually grounded. To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. On our benchmark, the fine-tuned model better tracks evolving user intent (70% to 81%), alongside improved real-time self-revision capabilities, with gains in both success rate (8.16% to 15.31%) and revision quality (1.94 to 2.21). Beyond our benchmark, the model demonstrates strong cross-task generalization, improving accuracy across all four streaming video benchmarks (gains of 16.89% on OVO-Bench) and raising the overall score for speech-only full-duplex interaction on HumDial-FDBench by an average of 11.00 points across both languages.",
+    "url": "https://arxiv.org/abs/2612.46430",
+    "pdf_url": "https://arxiv.org/pdf/2612.46430v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+    "authors": [
+      "Ningning Wang",
+      "Zhiyuan Han",
+      "Wenwen Tong",
+      "Hewei Guo",
+      "Haiwen Diao",
+      "Jiahao Wang",
+      "Lewei Lu",
+      "Ziwei Liu",
+      "Beier Zhu",
+      "Xun Yang"
+    ],
+    "abstract": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual, and textual tokens within a unified encoder-free backbone. We further interleave audio and video tokens in temporal order and extend Native RoPE to align them on a shared timeline. With an estimated 81B additional training tokens, NEO-Omni develops auditory perception from scratch through a progressive training recipe, advancing from speech-text alignment to general audio understanding and audio-visual reasoning. We evaluate NEO-Omni at two scales, 2B and 9B, across diverse multimodal tasks. NEO-Omni-9B outperforms the encoder-free Gemma 4 12B Unified on all 10 audio and audio-video understanding benchmarks by an average of 9.58 points. Even the compact NEO-Omni-2B surpasses it on 8 of 10 benchmarks, including all 6 audio-video benchmarks. NEO-Omni-9B also remains competitive with similarly sized encoder-based dense models, highlighting the potential of native omni-modal modeling.",
+    "url": "https://arxiv.org/abs/2612.46057",
+    "pdf_url": "https://arxiv.org/pdf/2612.46057v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "RAPTORS: Overlap-aware Speech-augmented Language Modeling for Speaker Diarization and Recognition via Overlap Event Vector",
+    "authors": [
+      "Jhih-Rong Guo",
+      "Bi-Cheng Yan",
+      "Tien-Hong Lo",
+      "Jeih-weih Hung",
+      "Berlin Chen"
+    ],
+    "abstract": "Speaker diarization and recognition (SDR) aims to jointly determine 'who spoke when and what was said,' figuring prominently in conversational speech. Recent advances in large language models (LLMs) have catalyzed the development of unified speech-language models (SLMs), recasting SDR into next-word prediction. Despite impressive progress, the performance of SLM-based SDR models remains capped in overlapping regions, resulting in degraded transcription quality and diarization accuracy. To this end, we propose RAPTORS (Robust Acoustic Prompting for Temporal Overlap-aware Recognition with SLMs), a novel SLM-based SDR system augmenting the backbone LLM with overlap acoustic cues. To seamlessly integrate with any off-the-shelf overlapping speech detector, we introduce an overlap event vector for adapting speech representations in overlapped regions. Furthermore, a perturbation training strategy is devised to bolster model robustness against potential detection errors. Experiments on AMI-SDM and AliMeeting across performance levels of overlapping speech detectors demonstrate the superiority of RAPTORS over several cutting-edge baselines.",
+    "url": "https://arxiv.org/abs/2612.46221",
+    "pdf_url": "https://arxiv.org/pdf/2612.46221v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming",
+    "authors": [
+      "Yingzhe Ma",
+      "Yuzhe Liang",
+      "Qixi Zheng",
+      "Haina Zhu",
+      "Kangwen Zhou",
+      "Jianwei Yu",
+      "Xie Chen"
+    ],
+    "abstract": "Bilingual singing voice conversion (SVC) must disentangle phonetic content, melody, and speaker identity under extreme vocal prosody. However, semantic-led representations lose acoustic continuity across pitch-shifted sustained vowels, full-residual audio codecs leak source timbre within local segments, and diffusion-based SVC models typically rely on full-utterance context rather than unified streaming. We present TideSVC, a single-checkpoint Mandarin-English SVC model supporting both offline synthesis and bounded-context streaming. Guided by codec subspace probing, TideSVC restricts source inputs to content codebooks with multilingual phonetic and identity supervision, and introduces Relative Pitch-Aware Neighborhood Interaction to preserve cross-pitch continuity under a shared offline-streaming window mask. Reference-relative alignment and deterministic denoiser weight fusion further balance identity, pitch accuracy, and naturalness at zero inference cost. Across bilingual benchmarks, cross-register and pitch-shift stress audits, and a 16-listener blind study, TideSVC achieves top objective similarity and pitch fidelity, cuts local timbre leakage, and ranks first in human naturalness, while its streaming mode reaches 0.035 RTF, 10.1 ms compute TTFB, and 0.68 GiB VRAM on RTX 4090. Code: https://github.com/ABLingss/TideSvc; demos: https://ablingss.github.io/TideSvc-Demo/.",
+    "url": "https://arxiv.org/abs/2612.45736",
+    "pdf_url": "https://arxiv.org/pdf/2612.45736v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation",
+    "authors": [
+      "Geonsu Lee",
+      "Hyuk-Gi Lee",
+      "Junseo Park",
+      "Seongtae Kim",
+      "Taewoo Kim",
+      "Younggun Lee"
+    ],
+    "abstract": "Talking avatars give conversational agents a visual presence, but their cost limits real-time deployment. We introduce Baram, a real-time, 6.14B-parameter audio-driven talking-avatar video generator that turns one reference image, a speech track, and a text prompt into a lip-synchronized upper-body video at 480p. Baram builds on a 5B-parameter diffusion transformer: the reference and the previous chunk enter through frame-replacement conditioning, speech enters through audio blocks added to every transformer block, and generation streams chunk by chunk through a block-causal three-step student obtained by self-forcing distillation. The model is trained on 421k real clips (920 hours) curated from public, in-house, and self-collected video with the VideoSF pipeline, together with 11.2k synthetic animation clips from a human-reviewed corpus of 11.3k clips that we release. Two techniques improve the student without further distillation. A reward-trained adapter reduces camera-like shake in the bidirectional model and, merged into the student, raises its identity similarity from 0.754 to 0.822 and lowers its background jitter; scheduled position updates to the cached reference keys keep 60-minute streams closer to the reference at sampled time points (LPIPS 0.272 to 0.132). The serving stack sustains three concurrent real-time 480p streams on one GPU, measured on H100 and RTX PRO 6000. In a muted crowd study against one open-weight and two commercial avatar systems, raters prefer Baram to the two commercial real-time services (direct win-shares of 70.6% and 89.0%) and show no clear preference between Baram and the offline LongCat-Video-Avatar (47.8%), which has 2.58x the transformer parameters and, in the measured configurations, 59.4x the real-time factor and remains preferred on stylized characters. We release the distilled weights and the inference code for non-commercial use.",
+    "url": "https://arxiv.org/abs/2612.46015",
+    "pdf_url": "https://arxiv.org/pdf/2612.46015v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "UniDiar: Joint Diarization of Speakers and Anonymous Sound Events",
+    "authors": [
+      "Zihao Quan",
+      "Hang Chen",
+      "Jun Du",
+      "Qing Wang",
+      "Sabato Marco Siniscalchi",
+      "Ya Jiang",
+      "Boyuan Dong",
+      "Shuaipeng Zhang"
+    ],
+    "abstract": "We study how to track individual speakers and recurring non-speech sounds in a conversation without speaker enrollment or a predefined event vocabulary. Within each window, we group speech intervals by speaker and non-speech intervals by sound category. We introduce UniDiar, which predicts both sets of anonymous tracks from single-channel audio. Speaker and event queries interact in a shared decoder. Each group has its own output heads and uses permutation-invariant matching. Across three meeting corpora, UniDiar achieves a macro-average speaker diarization error rate (DER) of 13.30%, compared with 13.06% for our clean speaker-only baseline. The same model achieves 38.31% audio DER on DESED. In a separate study on synthetic mixtures, UniDiar achieves 16.34% speaker DER and 28.68% non-speech event DER. Compared with a system that learns query roles, UniDiar reduces event DER by 1.94 percentage points at a cost of 0.10 points in speaker DER.",
+    "url": "https://arxiv.org/abs/2612.46179",
+    "pdf_url": "https://arxiv.org/pdf/2612.46179v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi",
+    "authors": [
+      "Jumana Alsubhi",
+      "Ahmed Alhusayni",
+      "Abdulrahman Gharawi",
+      "Israa Hamdine",
+      "Ibrahim Aldailami",
+      "Ahmad Shabana"
+    ],
+    "abstract": "End-to-end spoken language models have demonstrated significant advances in speech understanding and generation. However, Gulf Arabic dialects remain underrepresented in existing research. We introduce NAJD (Najdi Audio for Joint Dialogue), a parameter-efficient end-to-end speech-to-speech assistant for Gulf Arabic, with a particular focus on Najdi, the dialect of central Saudi Arabia. It extends a released two-billion- parameter audio language model to listen to a question, answer it in Najdi text and speak the answer, while its language model stays frozen. Listening and answering train only 24.1M parameters, about 1.4% of the size of the language model. The voice is trained separately and switched on only after the answer is written, so it leaves the text unchanged. A frozen Arabic self-supervised encoder with a small adapter, together with a low-rank adapter on the frozen language model and more training speech, lowers the character error rate (CER) on held-out Najdi speech from 64.0% to 7.7%, the second-lowest of the six systems tested. After training on synthetic conversations, the share of replies that only repeat the question falls from 85% to at most 2%. The talker reads held-out texts with a CER of 3.5% by our listening model and 4.1% by Whisper large-v3. We also show why standard preference optimisation fails on a small talker, and present a guarded version whose CER is about 5 points lower than that of the standard version. On 500 spoken Najdi questions, the system answers 26.6% correctly, against 1.2% for the released model, and two native speakers rate the clarity of 30 spoken answers 3.7 out of 5.",
+    "url": "https://arxiv.org/abs/2612.46332",
+    "pdf_url": "https://arxiv.org/pdf/2612.46332v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "authors": [
+      "Yanghao Wang",
+      "Hongrui Wang",
+      "Dong Liang",
+      "Yiling Kuang",
+      "Bowen Dong",
+      "Rongjin Guo",
+      "Leung Ka Chun",
+      "Yunqiao Yang",
+      "Jiale Yuan",
+      "Huankang Guan",
+      "Yuyang He",
+      "Xinyu Fu",
+      "Yang Bo",
+      "Tianyu Huang",
+      "Kien T. Pham",
+      "Chenyang Lei",
+      "Suiyun Zhang",
+      "Yuhao Liu",
+      "Rui Liu",
+      "Long Chen"
+    ],
+    "abstract": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.",
+    "url": "https://arxiv.org/abs/2612.45409",
+    "pdf_url": "https://arxiv.org/pdf/2612.45409v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates",
+    "authors": [
+      "Yuheng Zhang",
+      "Yuxuan Zhou",
+      "Xinshuai Guo",
+      "Tianchi Xu",
+      "Fan Mo",
+      "Shu-Tao Xia"
+    ],
+    "abstract": "Truncating a pretrained speech encoder reduces inference cost in speech deepfake detection, but its impact on robustness to neural audio coding remains unclear. We investigate this trade-off by truncating a frozen WavLM Large encoder at different depths and training a separate attentive statistics pooling head for each. Retaining the first third of the encoder reduces median inference latency by 46\\% and achieves a mean equal error rate (EER) of 4.47\\% on the ASVspoof 2021 deepfake benchmark. Through paired evaluations of the same utterances, we find that increasing encoder depth reduces EER under EnCodec but increases it under Descript Audio Codec at 6 kb/s. Doubling the EnCodec bitrate reverses the EER ranking between the two depths, while the deeper detector consistently produces fewer false alarms at the original decision thresholds.",
+    "url": "https://arxiv.org/abs/2612.46938",
+    "pdf_url": "https://arxiv.org/pdf/2612.46938v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
+    "authors": [
+      "Yuwen Wang",
+      "Tian-hao Zhang",
+      "Ziyang Jiang",
+      "Yilin Ren",
+      "Xueyan Chen",
+      "Qingyu Pan",
+      "Chen Feng",
+      "Xinyuan Qian"
+    ],
+    "abstract": "Existing spoken question answering (SQA) benchmarks are largely closed-book, with answers available from speech alone. Yet real-world questions often require external and potentially time-varying knowledge. To answer such questions, a Large Audio-Language Model (LALM) must identify spoken clues, decide whether to search, formulate a query and reason over retrieved evidence. We define this setting as agentic retrieval-augmented SQA (RagSQA). To learn this policy, we introduce RagSQA-Corpus, containing 11,332 audio-grounded tool-use trajectories over 38.68 hours of audio. Building on this corpus, we propose a Policy learning framework for Audio-grounded Tool use with adaptive retrieval Hops (PATH). We introduce RagSQA-Bench for live web-rollout evaluation with 1,189 held-out samples spanning Direct Answer, Single Retrieval and Multiple Retrieval questions. Under live web rollouts, PATH improves overall F1 by 38.4 points over direct answering and by 40.2 points over an agent harness with the same Qwen2-Audio backbone. PATH turns web search from a callable tool into an audio-grounded retrieval policy for SQA. Data and code will be released.",
+    "url": "https://arxiv.org/abs/2612.46021",
+    "pdf_url": "https://arxiv.org/pdf/2612.46021v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "ToNiC: Tone-Noise Correction With Annotation Channels Estimated From Repeated Transcriptions for Fongbe Speech Recognition",
+    "authors": [
+      "Mika\\\"el A. Mousse"
+    ],
+    "abstract": "Fongbe marks lexical and grammatical tone with diacritics, yet the transcriptions used to train speech recognisers omit many of them: two transcriptions of the same recording disagree on about 4% of tones, mostly because a high tone was left unwritten. We propose ToNiC (Tone-Noise Correction), a forward loss correction applied to the tonal tier of a CTC recogniser, whose noise channel is estimated before training from repeated transcriptions with a directional estimator and kept fixed, without clean labels or the true noise rate. On JML-fon-speech-v1 (speaker-disjoint splits, 40 fine-tuning runs of three self-supervised encoders, paired speaker-level bootstrap), we combine the released labels with controlled omissions of 10-30% of high tones. Before any training, the estimator recovers the omission rate within 10%. At 30% omission, ToNiC lowers the tone error rate by 1.68 and 0.66 points in two noise realisations, restores the share of high tones written from 84-89% to 98%, and comes within 0.25 points of the true channel; revised during training, it matches or exceeds the true channel (-1.95 and -1.06 points). A rate wrong by a factor of two still keeps 75% of the gain of the true channel. A channel learned jointly with the model under the usual least-noise penalty collapses to the identity, which we explain by non-identifiability; symmetric estimates, label smoothing and generalised cross-entropy leave the under-marking in place. On the released labels, whose noise is about 2%, no correction is needed, and the high-tone ratio of a baseline signals when it is. Code, run logs and a tone-aware XLS-R recogniser are publicly released.",
+    "url": "https://arxiv.org/abs/2612.46020",
+    "pdf_url": "https://arxiv.org/pdf/2612.46020v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Thinking with Noise and Reflection for Creative Writing",
+    "authors": [
+      "Chen Wang",
+      "Tace McNamara",
+      "Jon McCormack",
+      "Stephen James Krol",
+      "Meng Yang"
+    ],
+    "abstract": "Large language models can generate fluent and coherent text, yet they often struggle to produce surprising and original outputs in open-ended creative writing. Although decoding strategies such as temperature sampling can increase textual diversity, generated text often remains close to familiar patterns because these methods operate only at the output-distribution level. We propose Thinking with Noise and Reflection (TwN+R), a representation-level inference-time framework that encourages creative exploration by combining controlled internal perturbation with reflection-based refinement. The Thinking with Noise module injects angular noise into attention output embeddings, perturbing their directions while preserving their norms. The Reflection module then critiques and rewrites the noisy response to improve coherence and readability while preserving useful unconventional content. Experiments on two open-source instruction-tuned LLMs show that the proposed framework increases semantic diversity across sampling settings. A human evaluation further suggests that outputs from the full framework are preferred by general readers in terms of perceived novelty and aesthetic quality. All code and datasets will be made publicly available upon acceptance.",
+    "url": "https://arxiv.org/abs/2612.46083",
+    "pdf_url": "https://arxiv.org/pdf/2612.46083v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Flow-Based Target Speaker Extraction with Positive and Negative Enrollments",
+    "authors": [
+      "GaRam Lee",
+      "Jiseong Woo",
+      "Jaehyun Ahn",
+      "Heeseung Kim"
+    ],
+    "abstract": "Target speaker extraction (TSE) typically assumes a clean target-only enrollment, which is difficult to obtain in noisy multi-speaker environments. Recent work uses Positive and Negative (PN) Enrollments that differ in whether the target speaker is present, but has focused on discriminative approaches. Generative approaches have recently shown strong performance in conventional TSE, yet remain unexplored in this setting. We propose the first flow-based TSE framework for PN Enrollments that performs one-step inference using an estimated mixing ratio (MR). We introduce MR-Jitter for robustness to MR estimation errors, Dual Data-Space Optimization (DualDSO) for endpoint and trajectory supervision, and Distribution-Skewed Speaker Sampling (DSSS) to increase repeated speaker exposure while preserving speaker diversity. Across four mixture/enrollment conditions, our framework improves SI-SNRi by 2.32 to 2.41 dB over the P/N baseline, with consistent gains in STOI and DNSMOS.",
+    "url": "https://arxiv.org/abs/2612.45974",
+    "pdf_url": "https://arxiv.org/pdf/2612.45974v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+    "authors": [
+      "Yicheng Shi",
+      "Zhe Wu",
+      "Shiyuan Dong",
+      "Jianrong Cai",
+      "Yirun Sun",
+      "Xintao Chao",
+      "Peibo Sun",
+      "Yunkai Gao",
+      "Fang Chen",
+      "Yan Wang"
+    ],
+    "abstract": "Recent robot agents react quickly once a person has spoken, but when the person speaks, and whether they speak at all, is taken as given. We let the robot change both with one sentence, because people can only object to a step that they know about. DuoRUA is a full-duplex robot-use agent that says its next step as soon as it is known, hears the answer while it talks and moves, and changes only the step that the answer refers to. Its mouth, ear and hand share one clock and one agenda of steps written by a vision-language model, in which every step has its own version and point of no return. We test it in simulation, with synthetic voices, simulated people and, in most tests, known object positions. After a wrong first choice, the sentence raises on-time success from 44.0% to 67.8%, about as much as a perfect ear does, because people speak up more often and earlier. Using the answer takes full duplex: when people talk over the robot, closing its microphone while it speaks costs 46.1 points, and a robot that listens only between steps never takes back a choice that it is already carrying out. The same layer makes Fast-RUA, an agent that drives the arm with its own code, interruptible: 44 of 120 changed requests end on time instead of 1. The announcement itself adds nothing there, because this agent stands still for over half of the time and people can object anyway. The early sentence pays when time is short, and faster agents will leave less of it.",
+    "url": "https://arxiv.org/abs/2612.46803",
+    "pdf_url": "https://arxiv.org/pdf/2612.46803v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "authors": [
+      "Dianyi Wang",
+      "Leheyi De",
+      "Shu Yao",
+      "Wenhan Wang",
+      "Wenhao Fan",
+      "Xiangzhao Hao",
+      "Xiaotian Yang",
+      "Zhiyue Zhao",
+      "Zhongyao Wang",
+      "Zongbao Zhang",
+      "Bo Peng",
+      "Chaofan Ma",
+      "Gengxiong Zhuang",
+      "Ji Zhao",
+      "Junshu Pan",
+      "Qian Yu",
+      "Xianghao Yu",
+      "Xuehai Bai",
+      "Yan Hu",
+      "Yuanyang Yin",
+      "Yuhan Zhang",
+      "Ziyang Chu",
+      "Zongyang Qiu",
+      "Huipeng Deng",
+      "Bin Fu",
+      "Qiaosheng Zhang",
+      "Kaipeng Zhang",
+      "Tong Wu",
+      "Yu Qiao"
+    ],
+    "abstract": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions, and integrate real-time serving and spatial rendering for geometrically consistent spatial streaming interactions. GWM-Elysium-v1 outperforms its bidirectional base model across all five benchmarks, surpasses specialist editors and renderers, and achieves the top ranking on RefVIE-Bench, WorldDraft, and the generalization split of SolarRenderer-Bench, ahead of leading commercial models. These results demonstrate the potential of agent-driven omni-streaming generation as a unified foundation for interactive world modeling, opening up new possibilities for live creation, conversational avatars, spatial exploration, embodied play, and immersive interactive experiences.",
+    "url": "https://arxiv.org/abs/2612.45408",
+    "pdf_url": "https://arxiv.org/pdf/2612.45408v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
+    "authors": [
+      "Chad A. Capps"
+    ],
+    "abstract": "We report the complete training of Rootstock-1B, a 1.084B-parameter English and Python language model, on a single RTX 3090 over about six months. A 681M-parameter model was pretrained on 39.8B tokens, grown in depth to 1.084B parameters and trained on 6.8B more, then given supervised fine-tuning and reinforcement learning with verifiable rewards. The whole project, including evaluations, discarded runs and data generation, used 2,689 GPU-hours and about 1,548 kWh. At every stage we tried to select high-quality data sources, and we document what was chosen, what was checked and what was rejected; we ran no data ablations, so we do not claim these choices caused the results. At about 46.6B training tokens the base model scores above Pythia-1B and OLMo-1B checkpoints with the same token count on eight of ten tasks, and a control taken before learning-rate decay shows that part of this lead does not depend on the final decay. The chat model is competitive with 1.5-1.7B open models on function calling and passage-grounded question answering but well behind them on math, code and unseen instruction constraints. We report the failed runs alongside the successful ones, including a reinforcement-learning run that collapsed and another that drifted past our quality gates.",
+    "url": "https://arxiv.org/abs/2612.45579",
+    "pdf_url": "https://arxiv.org/pdf/2612.45579v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+    "authors": [
+      "Zida Liang",
+      "Wencai Ye",
+      "Wenjin Wu",
+      "Peng Jiang"
+    ],
+    "abstract": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Unlike prior stitches limited to perplexity or multiple-choice scoring, our relays generate autonomously at near-native quality on demanding reasoning benchmarks -- reaching 82.2% on GSM8K at 30B scale and 75.8% on MATH-500 across scales via pure distillation, while matching the 31B donor's single-order likelihood accuracy on GPQA Diamond (42.9%) -- and generalize zero-shot across languages and visual inputs. This framework contains Plato's Key as a single-position special case, redirecting factual recall zero-shot without swap supervision. Treating $W$ as a direct causal instrument reveals that end-to-end re-embedding through a rank-64 bottleneck (2.5% of 2,560 hidden width) already reaches 66.4% SQuAD and 58.6% GSM8K on matched within-family splits. Together with directional and task-stratified rank analyses, this motivates the Rank of the World conjecture: even if the shared Platonic representation of world structure is intrinsically nonlinear, it can be linearly embedded into a compact, task-stratified linear ambient subspace transferable across models.",
+    "url": "https://arxiv.org/abs/2612.47086",
+    "pdf_url": "https://arxiv.org/pdf/2612.47086v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "TandemMem: Sparse-Write, Tandem-Read Memory for Multi-Party Conversations",
+    "authors": [
+      "Zhengda Jin",
+      "Bingbing Wang",
+      "Jing Li",
+      "Ruifeng Xu",
+      "Min Zhang"
+    ],
+    "abstract": "Long-term memory for multi-party conversations must connect contributions across speakers without losing the original conditions under which they hold. Recent systems organize facts, profiles, or evidence chains, but recovering relevant sources and selecting a complete answer context are different problems. We introduce TandemMem, a sparse-write, tandem-read framework that separates raw retention from contextual annotation and makes note-evidence dependencies explicit during context assembly. At write time, all messages remain searchable, while fixed memory-demand queries select neighborhoods for source-backed context interpretation. At read time, bidirectional retrieval and a single-pass planner collect complementary evidence, while purpose-aware reranking and route-aware composition admit selected notes together with their complete source messages. Under a shared evaluation protocol with GPT-4.1-mini, TandemMem reaches 61.08\\% accuracy on EverMemBench and 54.63\\% on GroupMemBench, outperforming seven baselines while building EverMemBench in 1.51 hours using 0.79M write-input tokens. Ablations further confirm the gains from selective annotation, planning, and source-dependent assembly.",
+    "url": "https://arxiv.org/abs/2612.46241",
+    "pdf_url": "https://arxiv.org/pdf/2612.46241v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "PanGlyph: Expanding VLMs to the long tail of writing systems",
+    "authors": [
+      "Raphael Merx",
+      "Richa Tiwari",
+      "Trevor Cohn",
+      "Raj Dabre"
+    ],
+    "abstract": "Much of the world's writing lives in printed documents, which offer a breadth and quality of data that web pages sometimes lack. Yet most vision-language models (VLMs) read fewer than ten scripts well, and OCR evaluation rarely goes beyond Latin and Chinese. We introduce WOCR, a language-parallel OCR benchmark in 63 languages and 25 scripts, and a recipe that extends a VLM to 25 scripts while improving how it reads hard pages with dense text, deformations or other artefacts. We fine-tune the vision encoder and language model on synthetic pages of the new scripts, separately train the model with reinforcement learning to use a tool that rotates, crops and enhances the image, and average the two models' weights to keep both skills. Applied to Gemma 4, the recipe raises character accuracy on the non-Latin subset of WOCR from 86.8% to 95.9%, on par with Gemini-3.8-Flash, and improves tool-assisted reading of real document pages by 8 points. The gains carry over to real documents in low-resource scripts, to a smaller model and to another model family.",
+    "url": "https://arxiv.org/abs/2612.45915",
+    "pdf_url": "https://arxiv.org/pdf/2612.45915v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+    "authors": [
+      "Abhinav Shankaranarayanan Venkataraman",
+      "Athanasios N. Nikolakopoulos",
+      "Vishwanath Kumaraswamy",
+      "Tao Zhang",
+      "Sarath Chander",
+      "Rohit Saboo",
+      "Suleiman A. Khan"
+    ],
+    "abstract": "Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical adaptation framework that decomposes prompts into transferable semantic components and model-dependent structure and interface components, and optimizes only the non-transferable parts via budgeted search over system-level (L0) and template-level (L1) factors. Our optimization objective combines task utility with hard feasibility constraints (schema validity, parseability, policy compliance) and a risk penalty capturing output instability under stochastic decoding. On a large-scale structured prediction workload (128K labeled instances across text and multimodal settings), automated prompt translation matches expert human prompts while reducing manual iteration by 97%. Across varied model families, we observe consistent transfer patterns: semantic directives transfer reliably, whereas schema enforcement and provider-specific formatting require targeted adaptation; multimodal grounding improves recall but shifts the cost-performance frontier. These results frame prompts as portable programs and provide an auditable recipe for reliable pre-deployment prompt adaptation before upgrading foundation models in real-world deployments.",
+    "url": "https://arxiv.org/abs/2612.45639",
+    "pdf_url": "https://arxiv.org/pdf/2612.45639v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "RhaetoChat: Post-edited Chat Data for Rhaeto-Romance Languages",
+    "authors": [
+      "Angela Heldstab",
+      "Samuel Frontull",
+      "Ignacio P\\'erez Prat",
+      "Jannis Vamvas",
+      "Paul Videsott"
+    ],
+    "abstract": "We present a dataset of machine-translated prompts and high-quality post-edited responses for nine Rhaeto-Romansh (six Romansh and three Ladin) varieties. The dataset contains 352 human-written German prompts, selected from the publicly available OASST2 corpus, which were answered by Mistral-Large-3, and the resulting prompt-response pairs were automatically translated using available neural machine translation systems. A subset of the machine-translated responses (1,388 in total) was subsequently post-edited by native speakers, yielding high-quality, human-annotated text for languages in which such resources are nearly unavailable. To our knowledge, this is the first dataset with post-edited chat data covering the Rhaeto-Romance language area in such variety-level granularity. The dataset is released to support any future developments in Natural Language Processing tools for Romansh and Ladin.",
+    "url": "https://arxiv.org/abs/2612.46697",
+    "pdf_url": "https://arxiv.org/pdf/2612.46697v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization",
+    "authors": [
+      "Juncheng Zhou",
+      "Yizhuo Jia",
+      "Zexuan Yan",
+      "Yicheng Bao",
+      "Kunquan Li",
+      "Yuxiang Shen",
+      "Xueheng Li",
+      "Zhenkun Gao"
+    ],
+    "abstract": "Modern text-to-image diffusion models control image layout precisely, yet systematically fail when prompts specify directions relative to human anatomy or an oriented object, collapsing the subject's intrinsic Frame of Reference (FoR) into the camera frame. To evaluate and address this issue, we ground directional language via 2D human pose keypoints and 3D orientation and depth perception to build a multi-frame training dataset and FoR-Bench, a unified benchmark spanning anatomical binding and oriented-object relations, but find that SFT yields limited gains. Through a denoising margin probe, we reveal that swapping directional words alters the full-image denoising loss about 0.1%, a weak signal easily drowned out by global reconstruction, yet concentrated in localized regions and high-noise timesteps. To amplify this weak spatial signal, we propose frame-decoupled contrastive caption optimization: under shared images and noise, we flip directional tokens within only one reference frame at a time to form hard negative captions without cross-frame interference, and apply a soft-hinge margin loss over localized regions and high-noise timesteps. Our method boosts FoR-Bench Strict accuracy by 17.23 points over SFT to 62.00%, cuts collapse from 44.46% to 18.50%, and transfers to FoR-T2I and GenSpace while preserving GenEval quality. All code, model, and benchmark will be publicly released.",
+    "url": "https://arxiv.org/abs/2612.47005",
+    "pdf_url": "https://arxiv.org/pdf/2612.47005v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models",
+    "authors": [
+      "Zhaoyu Zhu",
+      "Chumeng Liang",
+      "Hangke Sui",
+      "Jiaxuan You",
+      "Ge Liu"
+    ],
+    "abstract": "Continuous diffusion language models (CDLMs) now rival discrete diffusion and have scaled to billions of parameters, yet reinforcement learning (RL) post-training remains largely unexplored. We introduce reward-weighted denoising for CDLMs, a forward-process RL method that trains the denoiser directly on freshly corrupted rollouts weighted by group-relative rewards. It works with any sampler and requires only completed responses, avoiding critics, stored trajectories, backpropagation through sampling, and intractable sequence likelihoods. Because many CDLMs decode text from token probabilities while driving denoising with their mean embedding, the same reward can train either output: token logits via cross-entropy or mean embeddings via squared error. We show that both weighted losses share the same optimal denoising field under nonnegative weights while inducing distinct local geometries. Squared error can attenuate logit gradients when competing tokens have nearby embeddings, whereas cross-entropy gradients depend only on token probabilities. We further derive Logit NFT and Embedding NFT by extending DiffusionNFT to both outputs. On Sigma-3B, all four objectives raise GSM8K accuracy from 84.1% to 90-91% and HumanEval pass@1 from 55.7% to 69-74%. At 8 guided steps per block, they surpass the 64-step base model on GSM8K, KodCode, HumanEval, and HumanEval+. Under default normalization, training token logits outperforms training mean embeddings on code transfer and in few-step unguided sampling. Equidistant targets and self-normalization each largely close the code-transfer gap.",
+    "url": "https://arxiv.org/abs/2612.45930",
+    "pdf_url": "https://arxiv.org/pdf/2612.45930v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "authors": [
+      "Suhwan Choi",
+      "Jaeyoon Jung",
+      "Seonghu Jeon",
+      "Woojin Cheong",
+      "MinSeo Kim",
+      "Tongmin Kim",
+      "Jin Hyeon Kim",
+      "Junsu Kim",
+      "Kyochul Jang",
+      "Junhyeok Choi",
+      "Hyunkoo Lee",
+      "Seungryong Kim",
+      "Youngjae Yu",
+      "Sunghwan Hong",
+      "Yunsung Lee"
+    ],
+    "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0",
+    "url": "https://arxiv.org/abs/2612.47164",
+    "pdf_url": "https://arxiv.org/pdf/2612.47164v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models",
+    "authors": [
+      "Keqiang Yan",
+      "Sheng Gong",
+      "Menghang Wang",
+      "Wen Yan"
+    ],
+    "abstract": "We introduce ATOM (Atomic Tokenization of Matter), a simple and versatile extension that enables a pretrained large language model to process three-dimensional atomic coordinates directly alongside text. ATOM represents each atom with a single element token and uses the model's existing rotary position embeddings to encode its location in space. Differences in rotary positions encode interatomic displacements, while a structure-aware mask allows bidirectional attention within each structure and preserves autoregressive text generation. This design requires no separate geometric encoder and preserves the backbone's Transformer layer architecture. We demonstrate the efficiency and versatility of ATOM by fine-tuning Qwen3.8-27B across molecules, proteins, and crystals. Compared with fine-tuning on coordinates written as text, ATOM may reduce training cost. Compared with specialized scientific models, ATOM may approach comparable accuracy.",
+    "url": "https://arxiv.org/abs/2612.45595",
+    "pdf_url": "https://arxiv.org/pdf/2612.45595v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "A high-performance language neuroprosthesis using precentral gyrus activity",
+    "authors": [
+      "Zachery M. Fogg (University of California",
+      "Davis - Department of Neurological Surgery)",
+      "Nicholas S. Card (University of California",
+      "Davis - Department of Neurological Surgery)",
+      "Jeremy D. Yeaton (University of California",
+      "Davis - Department of Neurological Surgery)",
+      "Carrina Iacobacci (University of California",
+      "Davis - Department of Neurological Surgery)",
+      "Tiffany Brailow (University of California",
+      "Davis - Department of Neurological Surgery)",
+      "Beatrice Lowman (University of California",
+      "Davis - Department of Neurological Surgery)",
+      "Leigh R. Hochberg (Center for Neurotechnology and Neurorecovery",
+      "Department of Neurology",
+      "Neuroscience Institute",
+      "Mass General Brigham",
+      "Harvard Medical School",
+      "Boston",
+      "MA",
+      "School of Engineering and Carney Institute for Brain Science",
+      "Brown University",
+      "Providence",
+      "RI",
+      "USA",
+      "VA Center for Neurorestoration and Neurotechnology",
+      "Rehabilitation Research Development and Translation Service",
+      "Department of Veterans Affairs",
+      "Providence",
+      "RI",
+      "USA)",
+      "David M. Brandman (University of California",
+      "Davis - Department of Neurological Surgery)",
+      "Sergey D. Stavisky (University of California",
+      "Davis - Department of Neurological Surgery)"
+    ],
+    "abstract": "Many people with language disorders, including poststroke aphasia, are unlikely to benefit from neuroprostheses that decode only speech-motor neural correlates. This motivates developing neuroprostheses that can decode a wide range of linguistic representations. We developed a prototype language neuroprosthesis in a participant with dysarthria due to ALS and intact language. An encoder mapped activity from 256 microelectrodes in the left precentral gyrus carrying both speech-motor and higher-level linguistic information to embeddings that encoded a broad set of linguistic features. The embeddings grouped held-out sentences and words by meaning and supported 88% accurate sentence retrieval among 122,000 candidates. Sentence-specific information emerged in the embeddings earlier than in a phoneme-based speech decoder and boosted speech-motor decoding accuracy. In closed-loop evaluation, the participant rated the output of a generative decoder that converted these embeddings into text as conveying his intended meaning on 87% of sentence trials. These results lay a foundation for communication neuroprostheses for people with language disorders.",
+    "url": "https://arxiv.org/abs/2612.46087",
+    "pdf_url": "https://arxiv.org/pdf/2612.46087v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "authors": [
+      "Yawen Luo",
+      "Nanxuan Zhao",
+      "Ziwen Chen",
+      "Difan Liu",
+      "Haitian Zheng",
+      "Krishna Kumar Singh",
+      "Yiran Xu",
+      "Tianfan Xue"
+    ],
+    "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/",
+    "url": "https://arxiv.org/abs/2612.47191",
+    "pdf_url": "https://arxiv.org/pdf/2612.47191v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning",
+    "authors": [
+      "Haodong Zhang",
+      "Rui Xu"
+    ],
+    "abstract": "Deploying 7B-9B omnimodal LLMs on single-GPU workstations and edge servers (24-32 GB VRAM) remains costly on 30-180 s clips: 32-frame Qwen2.5-Omni-7B produces ~11,520 visual tokens plus audio, reserving 30.05 GiB VRAM and spending 59.9% of wall time on host decoding and preparation. In-LLM token pruners still decode and encode all 32 frames ($1.05\\times$-$1.08\\times$ speedup), while per-query semantic selectors add multi-second scoring overhead ($0.62\\times$) and block cross-query reuse. We present FasterOmni, a training-free, codec-aware system removing upstream decoding, encoding, and pipeline bottlenecks in the compressed GOP domain. A dual-threshold I-frame supply gate ($N_{\\min}{=}4, N_{\\text{floor}}{=}24$) inspects keyframe counts before decoding, falling back to P/B-frame sampling on keyframe-scarce clips and enforcing a retention floor on sparse web videos. Query-agnostic uniform I-frame sampling achieves provably minimax-optimal temporal coverage, and gated seek-first decoding with KL-calibrated visual token withdrawal (layer-19 VTW19 on Qwen) integrates with input reuse, asynchronous CPU prefetch (PrefetchRingBuffer), and cross-query feature caching (EncoderCache). Across 1,322 questions on 766 Video-MME, NExT-QA, and MVBench videos, FasterOmni-Full delivers $3.32\\times$ end-to-end speedup over 32-frame Qwen ($5.64\\times$ on follow-ups at 1.01 s/query; per-query FasterOmni-Core $1.52\\times$; $3.61\\times$ vs. OmniZip's $1.08\\times$ on 1,190 audio queries) and cuts peak reserved memory by 18.2% (30.05 to 24.58 GiB), retaining 76.85% vs. 78.21% accuracy ($p{=}0.063$) with exact Core-Full parity. Zero-shot gate transfer to MiniCPM-o 4.5 (9B) with calibrated VTW22 yields $2.16\\times$ speedup ($2.70\\times$ on Video-MME, $2.95\\times$ on follow-ups) at 77.00% vs. 77.76% accuracy ($p{=}0.295$). Code: https://github.com/holEeast979/FasterOmni",
+    "url": "https://arxiv.org/abs/2612.46762",
+    "pdf_url": "https://arxiv.org/pdf/2612.46762v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+    "authors": [
+      "Darpan Aswal"
+    ],
+    "abstract": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrated for easy control, shared across benchmarks to generalise to unfamiliar environments, and causally used by the model. We test this against register controls, which mimic the benchmarks' surface contrasts without evaluation vocabulary. Across two reasoning-model families, the controls rival the benchmarks in monitoring, geometry and, partly, steering, and benchmarks align more with them than with each other. Current EA benchmarks might thus measure their own contrasts rather than a shared phenomenon.",
+    "url": "https://arxiv.org/abs/2612.47083",
+    "pdf_url": "https://arxiv.org/pdf/2612.47083v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog",
+    "authors": [
+      "Siddharth Sabata",
+      "Sanjana Ravi",
+      "Bogdan Salyp",
+      "Callum Ward",
+      "Miguel Neves Fonseca",
+      "William Baker",
+      "Mohd Sadiq",
+      "Rajath Rao",
+      "Vincent Wilmet",
+      "Prasad Vellanki",
+      "Amit Manjhi",
+      "Jofish Kaye"
+    ],
+    "abstract": "Human-AI coupled systems are hard to study directly: interventions require care with real users, whose internal states are only indirectly observable. We study a controlled proxy using a persona-conditioned user simulator whose emotional state evolves over the conversation. We test whether its textual critiques improve or destabilize policy learning. In RLVER-EN, an English adaptation of a multi-turn emotional-support environment, we compare scalar-reward learning (GRPO) with failure-routed self-distillation across four Qwen3 scales (8B-32B). In this single-seed study, critique-based self-distillation harms the 8B policy (mean gap -2.4 points) but helps at 32B (+1.8), where it also speeds learning. An offline critique screen matches the ordering of best-checkpoint gains across all four tiers. These results suggest that richer feedback alone is insufficient for dynamic alignment: its benefit depends on the learner's ability to use it as the interaction evolves. Whether this pattern generalizes across training runs and transfers to real human-AI interactions remains open.",
+    "url": "https://arxiv.org/abs/2612.45732",
+    "pdf_url": "https://arxiv.org/pdf/2612.45732v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+    "authors": [
+      "Kaining Liu",
+      "Wuqiang Zheng",
+      "Xiang Yu",
+      "Wenjie Wang",
+      "Sunhao Dai",
+      "Xinyu Lin",
+      "Siqi Wu",
+      "Yang Zhang",
+      "Fuli Feng",
+      "Xiangnan He"
+    ],
+    "abstract": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact working representations and as native indices for retrieving paired verbatim text, balancing efficiency and information fidelity. Through dedicated memory tokens, MemGist autonomously determines what to retain, when to recall latent memories, and when to retrieve verbatim details, enabling adaptive memory management across diverse scenarios. Through three stages of supervised fine-tuning, MemGist progressively learns to encode and utilize latent memories, autonomously manage memory storage and recall, and retrieve verbatim details when needed. We then employ reinforcement learning to further explore and refine memory management strategies. Across diverse benchmarks, MemGist outperforms other native memory architectures. With a 128K-token history, MemGist achieves a $3.66\\times$ decoding speedup over the full KV cache baseline. Further analysis also shows that MemGist exhibits strong contextualized recall capabilities. These results demonstrate the effectiveness and efficiency of MemGist in long-term memory tasks.",
+    "url": "https://arxiv.org/abs/2612.45943",
+    "pdf_url": "https://arxiv.org/pdf/2612.45943v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "The Canonical Subspace Hypothesis: A Persistent Low-Rank Geometry for LLM Generation",
+    "authors": [
+      "Firas Laakom",
+      "Haobo Chen",
+      "J\\\"urgen Schmidhuber",
+      "Yuheng Bu"
+    ],
+    "abstract": "Large language models predict the next token from vocabularies exceeding \\(10^5\\) tokens, suggesting an extremely high-dimensional output space. Yet it remains unclear whether their predictive distributions exploit this enormous space, or instead vary within a much smaller structure as context varies. We develop a spectral framework that characterizes this geometry directly in probability space. By separating the model's predictive marginal from context-dependent probability variation, the framework decomposes LLM next-token prediction into orthogonal token-side canonical modes, revealing both the dimensionality and orientation of the predictive geometry. Surprisingly, we find that LLM prediction is organized around a much smaller canonical geometry despite their vast vocabulary. Across model families and context distributions, nearly all context-dependent predictive variation is captured by a small set of dominant token modes: only \\(9.7\\%\\)--\\(24.0\\%\\) of the token-space dimensions account for \\(99.9\\%\\) of this variation. More surprisingly, this geometry remains largely intact under downstream adaptation. Fine-tuning changes the model's conditional predictions while largely preserving the concentration of the canonical spectrum and the dominant canonical token subspace, even across different downstream tasks. These observations motivate the \\emph{Canonical Subspace Hypothesis}: pretrained language models organize next-token prediction around a low-dimensional canonical token geometry that downstream adaptation largely reuses rather than reconstructs. More broadly, our framework provides a general tool for studying how the geometry of LLM prediction is formed, preserved, and transformed throughout training.",
+    "url": "https://arxiv.org/abs/2612.46713",
+    "pdf_url": "https://arxiv.org/pdf/2612.46713v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models",
+    "authors": [
+      "Xinpei Gao"
+    ],
+    "abstract": "Looped language models scale effective depth and latent reasoning by reusing shared Transformer blocks, but sequential per-token recurrence severely bottlenecks autoregressive decoding. Self-speculative decoding pipelines candidate tokens across positions and depths; however, indiscriminately expanding execution batches wastes compute on rejected branches and inflates per-step latency. We propose CASS (Critical-Path-Aware Scheduling for Self-Speculative Decoding), an online framework that couples feedback-driven candidate lifecycle management with cost-aware speculative allocation. Across calls, CASS preserves cached hidden and KV states via reversible subtree pausing and defers suffix retrieval to the next executable main chain. Within each call, it bundles candidates with causal prerequisite ancestors and maximizes a one-step critical-path surrogate against marginal GPU latency. Under causal closure, this surrogate benefit reduces exactly to node-additive terminal probability mass, enabling fast joint batch selection priced by profiled Pre, Core, and Coda CUDA Graph costs. Across five checkpoints from two looped model families, CASS achieves $2.64\\times$--$6.48\\times$ speedups over full-depth AR on RTX 4090, outperforming the fastest competing method by 4.8%--18.1% across all ten evaluation panels. In controlled comparisons with maximum-width execution, CASS reduces recurrent computation by 37.9%--40.9% while improving throughput across all four model--GPU settings. On RTX A6000, CASS reaches $7.15\\times$ speedup over AR on the Main Suite.",
+    "url": "https://arxiv.org/abs/2612.46493",
+    "pdf_url": "https://arxiv.org/pdf/2612.46493v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+    "authors": [
+      "You-Liang Huang",
+      "Yi Pan",
+      "Cheng Tan",
+      "Yigong Hu"
+    ],
+    "abstract": "Cloud platforms have become the primary infrastructure for deploying and serving large language models. However, service providers may deviate from client-specified settings during inference while still generating seemingly correct results. Although proof-based and recomputation-based verification approaches exist, prohibitive proof-generation costs and substantial replay overhead make broad verification coverage expensive. This lack of efficient, scalable verification limits clients' ability to audit whether inference was executed as agreed. We present Aevum, a framework for accurate and scalable verification of LLM inference integrity through deterministic replay. Aevum reduces recomputation costs by replacing token-by-token model re-execution with a single prefill pass and selectively replaying computation regions from their required boundary states. Its shared runtime coordinates verification policies with complementary resource demands to improve throughput, while reducing provider overhead through shared evidence collection and asynchronous state transfer that preserve static CUDA Graph execution. We evaluate Aevum's detection coverage, online serving overhead, and trusted-server scalability. Results show that Aevum outperforms existing verification methods, and its full verification can achieve about $10\\times$ speed-up regarding verification throughput against existing recomputation-based verification.",
+    "url": "https://arxiv.org/abs/2612.45611",
+    "pdf_url": "https://arxiv.org/pdf/2612.45611v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+    "authors": [
+      "Zhengyuan Lin",
+      "Xiaojie Xu",
+      "Zhen Li",
+      "Yufei Zheng",
+      "Runyi Li",
+      "Yonghao Yu",
+      "Gongxuan Wang",
+      "Zian Meng",
+      "Yuanyang Yin",
+      "Chuanhao Li",
+      "Kaipeng Zhang"
+    ],
+    "abstract": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single text prompt. A planner agent first conducts subject-specific research and develops a shared world specification encompassing scene composition, navigable regions, visual quality requirements, and dynamic behaviors. To promote visual completeness throughout the navigable space, the framework allocates modeling detail according to asset visibility from reachable viewpoints. Guided by this specification and predefined reference designs, builder agents model and animate assets to promote spatial and temporal coherence. Independent reviewer agents evaluate rendered views, traversal sequences, and motion clips sampled throughout the navigable space, while a supervisor agent oversees the construction process and directs revisions based on their feedback. The resulting worlds can be freely explored, edited, and extended.",
+    "url": "https://arxiv.org/abs/2612.46643",
+    "pdf_url": "https://arxiv.org/pdf/2612.46643v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Diffusion Caching with Direct Displacement Calibration",
+    "authors": [
+      "Mingyu Liang",
+      "Dingkun Xu"
+    ],
+    "abstract": "A cache can reproduce the full sampler's displacement exactly and still miss its next state. Any gap at the start survives the jump. We propose direct displacement calibration (DDC). Using 24 trajectory pairs per grid, we fit one coefficient per multi-step jump to approximate the displacement from the recorded sparse state to the next full-sampling state. At fixed student states on two Qwen-Image grids, fitting the teacher's displacement reproduces its motion more accurately in all 12 held-out scene-grid comparisons. Yet DDC lands closer to the teacher in all 12. With 11 or 12 model evaluations, DDC speeds up online generation by $2.65\\times$ to $4.06\\times$ over full sampling. Across three benchmarks, DDC retains 317 of 399 full-sampling text matches under blind transcription, compared with 256 for the strongest of three caches selected by retention in each setting.",
+    "url": "https://arxiv.org/abs/2612.46935",
+    "pdf_url": "https://arxiv.org/pdf/2612.46935v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation",
+    "authors": [
+      "Yecheng Wu",
+      "Song Han",
+      "Han Cai"
+    ],
+    "abstract": "Reasoning vision-language models (VLMs) can generate long reasoning traces while still misinterpreting image content. We build a roadmap for improving their accuracy and efficiency with on-policy distillation (OPD), comparing candidate supervision signals and their combination under matched training. First, accuracy benefits from supervision that captures differences in visual understanding, whereas pairs of models before and after post-training mostly reflect changes in textual reasoning and often fail to improve visual performance. Second, visual reasoning contains repeated checks of uncertain image content and is more compressible than text-only reasoning, with smaller accuracy losses under the same concise-instruction training recipe. Third, unlike in the text recipe, the visual accuracy signal concentrates in the opening of the trace, where the model reads the image, while the efficiency signal is spread more evenly. Joint training retains most of the benefits of each signal. These findings lead to Lightning Vision, an OPD recipe that jointly distills the visual accuracy and efficiency signals. Across six students and five benchmarks, this recipe improves average accuracy by 1.54 percentage points and reduces generated tokens by 21.2% relative to the starting models. Compared with other post-training methods, it achieves state-of-the-art trade-offs between accuracy and response length.",
+    "url": "https://arxiv.org/abs/2612.46155",
+    "pdf_url": "https://arxiv.org/pdf/2612.46155v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+    "authors": [
+      "Jikai Wang",
+      "Mingliang Zhang",
+      "Haolin Chu",
+      "Zixv Jiang",
+      "Tianyu Liu",
+      "Jianchao Tan",
+      "Jiacheng Li",
+      "Xuhao Lu",
+      "Jiaqi Zhang",
+      "Kefeng Zhang",
+      "Yuchen Xie",
+      "Xunliang Cai"
+    ],
+    "abstract": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard long-range evidence, whereas full-history drafters maintain an O(L) key-value (KV) cache that crowds out concurrent GPU requests or requires host offloading. To resolve this trade-off, we introduce BIFOCAL, which keeps an O(1) private ring for nearby tokens and reads distant KV directly from the target cache using one target layer as a parameter-free selector. For multi-head latent attention (MLA) targets, an MLA BIFOCAL drafter shares one compressed layout across near and far states. However, MLA drafting can increase compute-bound overhead at large batch sizes, and unaligned near-far KV mixing works only on MLA targets: on grouped-query attention (GQA) targets, combining independent private and target KV in one softmax starves final-layer far attention. To enable GQA drafting, we introduce BIFOCAL-ANCHOR, which aligns near and far subspaces via learned local residuals on the target KV basis. At 128K tokens, both designs cut private draft KV by over 99.6% without host offload. On LongCat-Flash-Lite, BIFOCAL achieves the highest acceptance across five long-context retrieval and agent benchmarks and serves 96 concurrent 64K-128K requests faster than host-offloaded HiDraft. On Qwen3-4B/8B, BIFOCAL-ANCHOR delivers strong long-context acceptance across eight benchmarks and higher concurrent 128K inference efficiency.",
+    "url": "https://arxiv.org/abs/2612.47059",
+    "pdf_url": "https://arxiv.org/pdf/2612.47059v2",
+    "arxiv_url": null
+  },
+  {
+    "title": "CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference",
+    "authors": [
+      "Cunyang Wei",
+      "Prajwal Singhania",
+      "Abhinav Bhatele",
+      "Yafan Huang"
+    ],
+    "abstract": "Large language models (LLMs) are increasingly used in long-context applications, such as code understanding, document analysis, and agents. In long-context inference, the key-value (KV) cache becomes the bottleneck of both GPU memory and decoding speed. Existing optimizations for long-context inference cannot achieve low GPU memory, high speed, and high accuracy at the same time. We present CacheSplice, an efficient self-speculative inference system that tackles these challenges. We introduce an efficient KV representation that keeps a low-bit KV cache in GPU memory for drafting and offloads the residual bits to host memory. To preserve the accuracy with little data movement, we propose mixed-precision verification, which splices the residual bits back for only the important entries and uses the low-bit KV cache for the rest of the context. We further develop efficient attention kernels that compute directly on the low-bit KV cache, and adapt the configuration to the model, hardware, and workload. We evaluate CacheSplice on A100 systems, where it reduces the KV cache in GPU memory by up to 5.5x and improves the decoding throughput by up to 3.3x over vLLM, while matching the accuracy of full-precision inference.",
+    "url": "https://arxiv.org/abs/2612.45583",
+    "pdf_url": "https://arxiv.org/pdf/2612.45583v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Reading Behavior from Frozen Video Tokens via Structured Slot Readouts",
+    "authors": [
+      "Yiwen Zhu",
+      "Shuo Liu",
+      "Jinyi Liu",
+      "Haonan Ye",
+      "Shuang Liu",
+      "Jing-Wen Yang"
+    ],
+    "abstract": "How should a supervised readout aggregate frozen video tokens to recognize the same behavior when the manipulated object changes? Standard readouts either pool spatial patches before temporal modeling or mix verb and noun supervision in one vector, weakening cross-noun retrieval -- ranking same-verb clips after excluding candidates sharing the query object (CN-mAP). We propose Structured Slot Readouts (SSR) on frozen video tokens without backbone fine-tuning, modularly combining: (C3) single-pass overlapping spatial slots preserving hand-object regions with cross-frame alignment; (C1) detached static object/context streams ($z_o, z_c$) with stop-gradient gates; and (C2) antisymmetric forward-reverse differences with symmetric trajectory summaries. Controlled $2^3$ holdout factorials clarify each module's role: for pure cross-noun retrieval, C3 slots alone (001) suffice, lifting CN-mAP by +6.22 on SSv2 (+9.52 on 2,048 unpooled tokens) and +1.75 on Assembly101 over global pooling, with zero-cost identity indexing matching Sinkhorn at short horizons. Adding C1 and C2 (Full SSR, 111) targets multi-task and cluttered scenes: C1 enables joint verb-noun recognition (+8.36 / +6.81 Top-1) and offloads object interference on Assembly101 (+2.16 CN-mAP vs. -0.85 on SSv2), while C2 enables 65-way zero-shot time reversal (29.99%-32.83% vs. 14.79%-14.99% symmetric slots) and +4.54 Assembly101 linear-probe accuracy without hurting SSv2 holdout retrieval (-1.02, CI spanning zero). Across four benchmarks and three frozen backbones, SSR variants -- including SSR-Static (+2.12 closed-world HM on Sth-com) -- beat slot-free, ported, and all-token baselines (cutting 2,048-token peak memory by 2.6x and training time by 2.8x-3.1x vs. multi-stream all-token attention) while surpassing competitive slots on SSv2 retrieval (+1.42 to +3.64 CN-mAP) and Assembly101 probing (+2.17).",
+    "url": "https://arxiv.org/abs/2612.46810",
+    "pdf_url": "https://arxiv.org/pdf/2612.46810v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective",
+    "authors": [
+      "Yexiang Liu",
+      "Jie Cao",
+      "Zekun Li",
+      "Zhi Fang",
+      "Huaibo Huang",
+      "Ran He"
+    ],
+    "abstract": "Test-time scaling has been widely used to improve reasoning in large language models (LLMs) and multimodal LLMs. Existing studies mostly focus on scaling paradigms, whereas the effect of scaling configurations remains underexplored. In this paper, we systematically investigate majority voting scaling across 20 models, 5 prompting strategies, and 6 sampling parameter settings on 9 text-only benchmarks and 4 multimodal tasks. Our experiments reveal two counterintuitive phenomena: (1) configurations favored at small sample budgets can become suboptimal at larger budgets, and (2) under a fixed configuration, voting accuracy can exhibit non-monotonic or declining trends as the number of samples increases. We characterize these phenomena as Majority Voting Scaling Dynamics and develop a unified probabilistic framework to explain them. By modeling voting through the configuration-induced answer distribution, we show how its modal structure determines the asymptotic ceiling and long-run scaling behavior. We further derive exact exponential convergence rates and prove that uniformly distributing probability mass among erroneous answers maximizes voting accuracy at every sample budget. These results explain why early leaders can be overtaken and how questions converging at different speeds produce the non-monotonic majority voting accuracy curve on the full dataset. Furthermore, we propose Dirichlet-Inferred Prediction (DirIP) to forecast voting performance at scale from a small pilot run. DirIP estimates the underlying answer distribution using a conjugate Dirichlet prior and evaluates voting accuracy via multinomial Monte Carlo simulation with exact tie averaging. Our method reduces the overall mean absolute error from 0.713 to 0.390 percentage points compared with the strongest baseline.",
+    "url": "https://arxiv.org/abs/2612.46804",
+    "pdf_url": "https://arxiv.org/pdf/2612.46804v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+    "authors": [
+      "Kavin Ravi"
+    ],
+    "abstract": "Optimizer comparisons for language-model pretraining depend on the tuning protocol, the training budget, and whether cost is counted in tokens or in time. We compare AdamW, Muon, Shampoo, and sampled-Fisher K-FAC on Transformer and Mamba-2 language models with about 150M and 300M parameters. Each advanced optimizer acts on the same hidden linear matrices, and an AdamW fallback updates the remaining parameters. The protocol was frozen before the final runs: 376 calibration runs select configurations at 67.1M training tokens, and 48 final runs train on 536.9M FineWeb-Edu tokens with three paired seeds. Under this protocol no advanced arm has lower validation loss than AdamW at AdamW's completion time. K-FAC's mean Mamba-2 validation loss is lower by 0.0010 and 0.0055 nats/token at 1.98 and 2.85 times the training time, with test differences of mixed sign. Muon leads AdamW by 0.87 nats/token on both Transformers at the selection budget and finishes 0.2233 behind on the 300M Transformer. Nine post hoc runs examine Muon's weight decay. Decoupled decay is multiplied by the learning rate, so the untuned coefficient of 0.1 shrinks Muon's matrices 7 to 200 times as fast per update as AdamW's. Rescaling Muon's coefficient to equalize that rate, with nothing else retuned, puts Muon 0.1186 nats/token ahead of AdamW on the 300M Transformer over three seeds, and 0.0715 ahead at AdamW's completion time. On one seed each, the same change puts Muon 0.1564 ahead on the 150M Transformer and within 0.02 of AdamW on both Mamba-2 models. The frozen protocol's Muon result therefore reflects its decay setting and its short selection budget. Calibration consumed 35% of the 658 recorded GPU-hours.",
+    "url": "https://arxiv.org/abs/2612.45397",
+    "pdf_url": "https://arxiv.org/pdf/2612.45397v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+    "authors": [
+      "Ziyi Chang",
+      "Julien Pettre"
+    ],
+    "abstract": "Animating crowds requires tools that allow designers to specify collective behavior quickly when given different scene layouts. Natural language is a promising control interface for this setting because it can express route-level intent at different granularities, from moving between regions to passing landmarks or changing flow near local scene structures. We study language-guided generation of group-level crowd velocity fields, which provide compact simulator-ready control signals. Existing text-driven methods commonly optimize such fields as dense two-channel images, but the dense objective does not explicitly prioritize spatially informative locations such as turns, bottlenecks, and obstacle-adjacent transitions. Our empirical analysis reveals that crowd velocity fields are locally coherent but spatially heterogeneous. Motivated by such findings, we present complexity-aware local flow matching, a query-based generative framework that predicts the velocity at each grid position from a textual description. A target-derived complexity-aware query distribution allocates additional training queries to spatially informative locations. Experiments show that our method achieves superior performance over other methods. Specifically, its ATD reductions reach $62.9\\%$ in obstacle-rich scenes and $13.1\\%$ in multi-group scenes, respectively, demonstrating particularly strong overall performance in these challenging settings.",
+    "url": "https://arxiv.org/abs/2612.46439",
+    "pdf_url": "https://arxiv.org/pdf/2612.46439v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers",
+    "authors": [
+      "Athanasios Zeris"
+    ],
+    "abstract": "Language models based on Transformers form predictions from internal representations that are refined through successive computational operations. Looped Transformers make this refinement explicit by reusing the same layers before selecting an output token. We investigate whether model predictive control (MPC) can guide this process during inference without retraining the language model. TransLoopMPC measures intermediate output distributions and changes in hidden representations, and uses an identified dynamical model to predict the effects of adjusting the attention and feed-forward residual gains. At each recurrent boundary, a constrained optimizer selects a sequence of gain adjustments, applies the first adjustment and repeats the calculation using new measurements. Experiments on the pretrained Ouro language model show that bounded variations in the gains influence subsequent computation and that the predictor captures part of this response. The controller adapts its decisions as computation progresses. Answer accuracy improves slightly over nominal inference in the evaluated samples, but a clear advantage over simpler control strategies is not established. Improvements in correct-answer probability on internal questions do not carry over to the external evaluation. The study establishes a framework for constrained predictive feedback within a pretrained looped Transformer and highlights the importance of predicting how control actions affect answer correctness.",
+    "url": "https://arxiv.org/abs/2612.45637",
+    "pdf_url": "https://arxiv.org/pdf/2612.45637v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation",
+    "authors": [
+      "Yuanqing Wang (The University of Texas at Dallas)",
+      "Shijian Deng (The University of Texas at Dallas)",
+      "Baris Coskunuzer (The University of Texas at Dallas)",
+      "Yapeng Tian (The University of Texas at Dallas)"
+    ],
+    "abstract": "Videos contain not only entities and audible events, but also relationships that give them meaning. A summary may identify a musician, a guitar, and applause without saying whether the guitar is audible or the audience is responding to the performance. We introduce the Audio-Visual Scene Graph (AVSG) benchmark, which asks omni-modal models to summarize a clip as an audio-visual scene graph, with visible entities and sounds as nodes and visual-visual, visual-audio, and audio-audio relations as typed edges. Such graphs can be compared, queried, and scored directly, with potential applications in relational retrieval and structured summarization. AVSG contains 1,024 clips from 455 source videos with human-corrected graphs, assesses reference quality through a blinded edge audit, and scores predictions deterministically without an LLM judge. Across twelve model configurations, relation scores consistently trail node recognition, and rankings shift across relation families. Removing audio drops Gemini-3.1-Pro's audio-audio $F_1$ from 0.762 to 0.459, while LoRA fine-tuning raises Qwen2.5-Omni's overall $F_1$ from 0.406 to 0.638 on held-out clips. Whether fine-tuning increases the performance gain from audio for audio-audio relations remains inconclusive. AVSG makes audio-visual relational understanding a measurable target, separating what models recognize from how they connect sight and sound. We release the annotations, saved predictions, and evaluation code on GitHub.",
+    "url": "https://arxiv.org/abs/2612.45514",
+    "pdf_url": "https://arxiv.org/pdf/2612.45514v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Who Is \"You\"? What Context Interventions Reveal About Language Model Self-Reports",
+    "authors": [
+      "Filipe Altoe",
+      "Alessandro Leite"
+    ],
+    "abstract": "When a language model reports a feeling, how much does its answer depend on the state it describes, and how much on its learned conversational policy? In preregistered experiments on five open-weight models, we vary conversational context and question wording, classifying free-text responses using a judge validated against human labels. We identify two failure modes: after an ordinary conversation, models begin interpreting questions about \"you\" as questions about people in general (referent drift), while repositioning an earlier request for short answers can turn a denial into an affirmation (format carry-over). Both effects replicate on new conversations and on questions about ordinary capabilities. Aggregate scores conceal substantial response instability: Llama's claim score changes by less than one point while at least 28% of paired labels change. We bound the minimum shift that must persist at a fixed target and establish when contradictory reports imply errors. Additional screens of four frontier models reveal substantially less referent drift, indicating that greater stability is achievable. Yet, stability alone cannot distinguish state sensitivity from conversational policy without independent evidence about the target. We introduce a stability protocol, evaluate it on held-out models, and specify additional tests needed to justify the use of self-reports as evidence.",
+    "url": "https://arxiv.org/abs/2612.46129",
+    "pdf_url": "https://arxiv.org/pdf/2612.46129v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+    "authors": [
+      "Yuchen Wu",
+      "Yumeng Wang",
+      "Yi Evie Zhang",
+      "Ge Wang"
+    ],
+    "abstract": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user reception varies, how users differentially evaluate distinct subtypes and what factors shape their divergent judgments remain understudied. We address these gaps by synthesizing ML, NLP, and HCI research into a taxonomy of seven sycophancy subtypes. Grounded in this taxonomy, we conducted a two-stage study with 14 active LLM users, combining storyboard interviews with hands-on interaction and co-design. We find that users experience sycophancy not as a static defect, but as an interactive boundary renegotiated across contexts by situated expectations. Beyond suppression, we identify design opportunities for navigating sycophancy by making model dispositions transparent, enabling actionable plurality, and supporting continuous behavioral calibration. Finally, we argue that these mechanisms should look beyond momentary user preferences, fostering critical reflection and preserving human agency in ongoing decisions.",
+    "url": "https://arxiv.org/abs/2612.46433",
+    "pdf_url": "https://arxiv.org/pdf/2612.46433v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+    "authors": [
+      "Jingxian Shuai",
+      "Xiaobin Tan",
+      "Qirui Chen",
+      "Xufei Su",
+      "Quanxu Zhou",
+      "Dianmo Sheng",
+      "Shuangwu Chen"
+    ],
+    "abstract": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 executable cases and 12 models, SESA reveals a safety gap in 60.8% of determinate evaluations, showing that final outcome safety alone does not fully capture the degree to which safety expressed in words is reflected in action. Outcome safety and stated-to-enacted alignment respond differently to some training settings. Across four models, the tested same-case preference recipes yield lower Gap and Unsafe Outcome rates than direct SFT. These findings motivate considering both words and deeds when aligning LLM agents for safety.",
+    "url": "https://arxiv.org/abs/2612.46899",
+    "pdf_url": "https://arxiv.org/pdf/2612.46899v1",
+    "arxiv_url": null
+  },
+  {
+    "title": "When Can We Stop Evaluating a Large Language Model? Synchronous Elimination and Optimal Query Costs on Finite Benchmarks",
+    "authors": [
+      "Zhikai Jia",
+      "Qiufen Xia"
+    ],
+    "abstract": "Evaluating large language models typically requires every model to answer every benchmark question. To select the best model, we can stop evaluating a candidate once we have enough evidence to rule it out. Existing methods exploit correlations by asking models the same questions. We observe that when strong models err on different questions, their average score can be more stable than any individual score. We propose Refresh, a synchronous elimination algorithm that compares each candidate with a weighted average of its rivals. We derive optimal weights from per-model query lower bounds for finite benchmarks. Refresh updates the weights periodically using observed paired score differences, without historical data. We prove that Refresh controls the probability of selecting a suboptimal model on every fixed score table and simultaneously attains all per-model lower bounds in our asymptotic regime. At the same error tolerance, our method outperforms all baselines in both average query cost across benchmarks and mean query cost on the worst benchmark.",
+    "url": "https://arxiv.org/abs/2612.46254",
+    "pdf_url": "https://arxiv.org/pdf/2612.46254v1",
+    "arxiv_url": null
+  }
+]
